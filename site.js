@@ -50,6 +50,7 @@
     if (event.key === "Escape") closeMenu(true);
   });
 
+  let restoreVideo;
   document.querySelectorAll(".video-facade").forEach((facade) => {
     facade.addEventListener("click", () => {
       const id = facade.dataset.videoId;
@@ -66,9 +67,10 @@
       frame.referrerPolicy = "strict-origin-when-cross-origin";
       frame.allowFullscreen = true;
 
-      const host = facade.parentElement;
-      host.classList.add("video-playing");
+      // Stop the other player before starting this one, without loading the YouTube API.
+      restoreVideo?.();
       facade.replaceWith(frame);
+      restoreVideo = () => frame.replaceWith(facade);
       frame.focus();
     });
   });
@@ -86,11 +88,15 @@
 
   if (dialog && dialogImage && dialogCaption) {
     document.querySelectorAll("[data-lightbox]").forEach((trigger) => {
-      trigger.addEventListener("click", () => {
+      trigger.addEventListener("click", (event) => {
+        if (trigger.matches("a")) {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+          event.preventDefault();
+        }
         const preview = trigger.querySelector("img");
         lightboxOpener = trigger;
         dialogImage.src = trigger.dataset.lightbox;
-        dialogImage.alt = preview?.alt || "ClipTurn screenshot";
+        dialogImage.alt = preview?.alt || trigger.dataset.caption || "ClipTurn screenshot";
         dialogCaption.textContent = trigger.dataset.caption || dialogImage.alt;
         dialog.showModal();
         dialog.focus({ preventScroll: true });
