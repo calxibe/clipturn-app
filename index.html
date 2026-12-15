@@ -3,34 +3,35 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ClipTurn — Free Video Rotator for Windows 11 &amp; 10</title>
+    <title>ClipTurn – Video Converter &amp; Rotator for Windows 11 &amp; 10</title>
     <meta
       name="description"
-      content="Rotate MP4, MOV and other videos on Windows 11 and 10. Free from Microsoft Store. Right-click rotation, batch processing and local verification—no uploads."
+      content="Right-click to rotate videos on Windows 11 and 10. Convert to MP4, MOV, MKV, WebM or AVI. ClipTurn verifies the result on your PC."
     />
     <link rel="canonical" href="https://clipturn.app/" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1022" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="ClipTurn" />
-    <meta property="og:title" content="ClipTurn — Free Video Rotator for Windows 11 &amp; 10" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="ClipTurn – Video Converter &amp; Rotator for Windows 11 &amp; 10" />
     <meta
       property="og:description"
-      content="Rotate MP4, MOV and other videos on Windows 11 and 10. Free from Microsoft Store, with right-click rotation, batch processing and no video uploads."
+      content="Rotate. Convert. Verify. Work with one video or a whole batch on your Windows PC. Free from Microsoft Store."
     />
     <meta property="og:url" content="https://clipturn.app/" />
     <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
-    <meta property="og:image:alt" content="ClipTurn video rotator for Windows 11 and Windows 10" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ClipTurn — Free Video Rotator for Windows 11 &amp; 10" />
+    <meta name="twitter:title" content="ClipTurn – Video Converter &amp; Rotator for Windows 11 &amp; 10" />
     <meta
       name="twitter:description"
-      content="Rotate MP4, MOV and other videos on Windows 11 and 10. Free from Microsoft Store, with right-click rotation, batch processing and no video uploads."
+      content="Rotate. Convert. Verify. Work with one video or a whole batch on your Windows PC. Free from Microsoft Store."
     />
     <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -45,7 +46,7 @@
             "@id": "https://clipturn.app/#website",
             "url": "https://clipturn.app/",
             "name": "ClipTurn",
-            "alternateName": "ClipTurn Video Rotator",
+            "alternateName": "ClipTurn – Video Converter & Rotator",
             "inLanguage": "en",
             "publisher": { "@id": "https://clipturn.app/#publisher" }
           },
@@ -63,10 +64,11 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "@id": "https://clipturn.app/#software",
-        "name": "ClipTurn",
+        "name": "ClipTurn – Video Converter & Rotator",
+        "alternateName": "ClipTurn",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Windows 11, Windows 10",
-        "description": "Free video rotation for Windows 11 and Windows 10. Rotate MP4, MOV and other supported videos from File Explorer or in a batch, with local processing and verification before replacement.",
+        "description": "Rotate, convert or do both in one step on Windows 11 and Windows 10. ClipTurn processes and verifies individual files and batches locally.",
         "downloadUrl": "https://apps.microsoft.com/detail/9PGB9JVBRGLB",
         "isAccessibleForFree": true,
         "offers": {
@@ -173,95 +175,219 @@
     <header class="site-header">
       <div class="shell nav-shell">
         <a class="brand-link" href="/" aria-label="ClipTurn home">
-          <img class="brand-mark" src="assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
           <span class="brand-name">Clip<span>Turn</span></span>
         </a>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Open navigation"
-        >
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
           <span class="menu-lines" aria-hidden="true"></span>
         </button>
-
         <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          <a href="#how">How it works</a>
-          <a href="pricing.html">Pricing</a>
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
           <a href="guides.html">Guides</a>
           <a href="manual.html">Manual</a>
-          <a href="changelog.html">Changelog</a>
-          <a
-            class="nav-download"
-            href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            Microsoft Store
-          </a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="shell hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">Free video rotator for Windows 11 and 10</p>
-            <h1 id="hero-title">Rotate a video like you <span class="turn-word">rotate a photo.</span></h1>
-            <p class="hero-lede">
-              Right-click an MP4 or MOV in File Explorer to rotate it. ClipTurn checks the result
-              on your PC before replacing the original.
-            </p>
-            <div class="hero-actions">
-              <a
-                class="button button-primary"
-                href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-                target="_blank"
-                rel="noopener"
-              >
-                <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                Get it from Microsoft Store
-              </a>
-              <a class="button button-secondary" href="#how">See how it works</a>
+      <section class="studio" aria-labelledby="hero-title">
+        <div class="shell studio-grid">
+          <div class="studio-copy">
+            <p class="signature">Rotate. Convert. Verify.</p>
+            <h1 id="hero-title">Rotate videos <span>with a <em>right-click.</em></span></h1>
+            <p class="studio-lede">Fix sideways videos in File Explorer with minimal quality loss. Rotate and convert in one step. ClipTurn checks every result before saving.</p>
+            <div class="studio-actions">
+              <a class="button get-app" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Get ClipTurn free</a>
+              <a class="watch" href="#overview"><svg class="glyph glyph-play" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg> Watch demo <span>0:27</span></a>
             </div>
-            <p class="hero-note" aria-label="Product highlights">
-              <span>No account</span>
-              <span>12 languages</span>
-              <span>No uploads</span>
-            </p>
+            <p class="platform">Windows 11 &amp; 10 <span>·</span> x64 &amp; ARM64 <span>·</span> 12 languages</p>
           </div>
-
-          <figure class="hero-visual" id="overview">
-            <div class="video-wrap">
+          <div class="preview" role="group" aria-label="Try rotating a sample video">
+            <div class="scene">
+              <video src="assets/video/fjord.mp4" poster="assets/video/fjord.webp" width="960" height="540" controls playsinline muted preload="none" aria-label="Silent sample of a sailboat on a fjord at sunset"></video>
+              <div class="transport" hidden>
+                <button type="button" data-play aria-label="Play sample"><svg class="glyph glyph-play" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg class="glyph glyph-pause" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14m8-14v14"/></svg></button>
+                <time>0:00</time>
+                <input type="range" aria-label="Sample position in seconds" min="0" max="5" step="0.01" value="0" />
+                <time>0:05</time>
+                <button type="button" data-full aria-label="Enter full screen"><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg></button>
+              </div>
+            </div>
+            <div class="turns" hidden>
+              <button type="button" data-angle="-90" aria-label="Rotate left by 90 degrees"><svg class="glyph glyph-left" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 3 7M3 4v7h7"/></svg> Rotate left</button>
+              <button type="button" data-angle="90" aria-label="Rotate right by 90 degrees"><svg class="glyph glyph-right" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 9 0 1 0-3 7M21 4v7h-7"/></svg> Rotate right</button>
+              <button type="button" data-angle="180" aria-label="180° rotation"><svg class="glyph glyph-half" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 0 1 17-3M3 4v7h7m11 2a9 9 0 0 1-17 3m17 4v-7h-7"/></svg> 180°</button>
+              <button type="button" data-angle="0" aria-label="Reset sample rotation" title="Reset rotation"><svg class="glyph glyph-reset" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v6h6M5.2 10a7.5 7.5 0 1 1 2 8"/></svg></button>
+              <output class="sr-only">Original orientation</output>
+            </div>
+          </div>
+        </div>
+      </section>
+      <nav class="shortcuts" aria-label="Explore ClipTurn">
+        <div class="shell">
+          <a href="#how"><svg class="glyph glyph-turn" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 0 1 15-5l2 2M20 2v5h-5M21 14a9 9 0 0 1-15 5l-2-2M4 22v-5h5M10 9l5 3-5 3z"/></svg> <span><strong>Rotate videos</strong>One clip or a whole folder</span></a>
+          <a href="#convert"><svg class="glyph glyph-convert" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17m-5-5 5 5-5 5M21 17H4m5 5-5-5 5-5"/></svg> <span><strong>Convert videos</strong>MP4, MOV, MKV, WebM, AVI</span></a>
+          <a href="#why"><svg class="glyph glyph-save" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2 6 3 9 3v6q0 7-9 11-9-4-9-11V5q4.5 0 9-3zM8 12l3 3 5-6"/></svg> <span><strong>Verified results</strong>Picture, timing and audio</span></a>
+          <a href="formats.html"><svg class="glyph glyph-offline" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V6q0-2 2-2zM8 22h8m-4-4v4M9 11l2 2 4-4"/></svg> <span><strong>45 input file types</strong>225 built-in decoders</span></a>
+        </div>
+      </nav>
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="shell feature-pair">
+          <div>
+            <p class="eyebrow">Video rotation</p>
+            <h2 class="section-heading" id="how-title">From sideways to upright</h2>
+            <ol class="steps">
+              <li>Select one or more videos in File Explorer.</li>
+              <li>Right-click and open <strong>ClipTurn</strong>. Choose left, right or 180°.</li>
+              <li>Check the result for each file. A successful Explorer rotation replaces the file and has no undo.</li>
+            </ol>
+            <p>Want a preview or a backup? Open the app first. To keep the original, use <a href="#convert">Convert</a> with a turn.</p>
+            <a class="more" href="manual.html#file-explorer">File Explorer instructions <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </div>
+          <div class="showcase">
+            <div class="shot-nav" aria-label="Screenshots"><a href="#rotate-1">Preview</a><a href="#rotate-2">Batch</a><a href="#rotate-3">Copies</a></div>
+            <figure id="rotate-1"><a class="shot" href="assets/screenshots/2.3.1/store-01-rotate.png" data-lightbox="assets/screenshots/2.3.1/store-01-rotate.png" data-caption="Preview the angle before saving a rotation.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-01-rotate-480-8e104cfd5901.avif 480w, assets/screenshots/previews/store-01-rotate-768-eda91c81c59f.avif 768w, assets/screenshots/previews/store-01-rotate-1152-3217c9aed8af.avif 1152w, assets/screenshots/previews/store-01-rotate-1452-7db019c7d086.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-01-rotate-480-86282035cd63.webp 480w, assets/screenshots/previews/store-01-rotate-768-21e9594c5aaa.webp 768w, assets/screenshots/previews/store-01-rotate-1152-06a48edab69a.webp 1152w, assets/screenshots/previews/store-01-rotate-1452-b66442bc3b84.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-01-rotate.png" alt="Preview the angle before saving a rotation." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>Preview the angle before saving a rotation.</figcaption></figure>
+            <figure id="rotate-2"><a class="shot" href="assets/screenshots/2.3.1/store-07-batch.png" data-lightbox="assets/screenshots/2.3.1/store-07-batch.png" data-caption="Apply one direction to a list of videos.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-07-batch-480-faefcee6d0a5.avif 480w, assets/screenshots/previews/store-07-batch-768-a553cc2a286d.avif 768w, assets/screenshots/previews/store-07-batch-1152-f8e73a1e6aae.avif 1152w, assets/screenshots/previews/store-07-batch-1452-de96d189852e.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-07-batch-480-e324f84afd90.webp 480w, assets/screenshots/previews/store-07-batch-768-41e48b81271a.webp 768w, assets/screenshots/previews/store-07-batch-1152-f83b476526b8.webp 1152w, assets/screenshots/previews/store-07-batch-1452-d93f280c4eda.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-07-batch.png" alt="Apply one direction to a list of videos." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>Apply one direction to a list of videos.</figcaption></figure>
+            <figure id="rotate-3"><a class="shot" href="assets/screenshots/2.3.1/store-08-copies.png" data-lightbox="assets/screenshots/2.3.1/store-08-copies.png" data-caption="Review separate FFV1 copies before you approve them.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-08-copies-480-b4f1a4959445.avif 480w, assets/screenshots/previews/store-08-copies-768-2ca2a1ca66de.avif 768w, assets/screenshots/previews/store-08-copies-1152-cd57eddc7e43.avif 1152w, assets/screenshots/previews/store-08-copies-1452-4f809d55aab9.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-08-copies-480-9f41127471b2.webp 480w, assets/screenshots/previews/store-08-copies-768-ba00bde7a360.webp 768w, assets/screenshots/previews/store-08-copies-1152-2a70f02aa6dc.webp 1152w, assets/screenshots/previews/store-08-copies-1452-dd1588593b62.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-08-copies.png" alt="Review separate FFV1 copies before you approve them." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>Review separate FFV1 copies before you approve them.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+      <section class="section section-soft" id="convert" aria-labelledby="review-title">
+        <div class="shell feature-pair reversed">
+          <div>
+            <p class="eyebrow">Video conversion</p>
+            <h2 class="section-heading" id="review-title">Change the format. Keep the original.</h2>
+            <p>Save MP4, MOV, MKV, WebM or AVI. Add a turn in the same export to avoid encoding the picture twice.</p>
+            <ul class="ticks">
+              <li>Copy compatible tracks or convert just the audio.</li>
+              <li>Compare frames, review subtitles and check which recording dates and GPS tags will carry over.</li>
+              <li>Choose HEVC, set a bitrate or convert HDR to SDR. Save a profile for the next batch.</li>
+            </ul>
+            <a class="more" href="convert-video.html">How to convert a video <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+            <a class="more" href="formats.html#compare">Compare output codecs <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </div>
+          <div class="showcase">
+            <div class="shot-nav" aria-label="Screenshots"><a href="#convert-1">Compare</a><a href="#convert-2">Tracks</a><a href="#convert-3">Quality</a><a href="#convert-4">Review</a></div>
+            <figure id="convert-1"><a class="shot" href="assets/screenshots/2.3.1/store-03-before-after.png" data-lightbox="assets/screenshots/2.3.1/store-03-before-after.png" data-caption="Compare a frame before and after a turn.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-03-before-after-480-293159b6fe05.avif 480w, assets/screenshots/previews/store-03-before-after-768-deec04d26e2b.avif 768w, assets/screenshots/previews/store-03-before-after-1152-a5b3ccbf8e9c.avif 1152w, assets/screenshots/previews/store-03-before-after-1452-a707d6823cec.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-03-before-after-480-167da571e3b7.webp 480w, assets/screenshots/previews/store-03-before-after-768-22807e9f31eb.webp 768w, assets/screenshots/previews/store-03-before-after-1152-d5b2ebd586bb.webp 1152w, assets/screenshots/previews/store-03-before-after-1452-4ad5d206aa74.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-03-before-after.png" alt="Compare a frame before and after a turn." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>Compare a frame before and after a turn.</figcaption></figure>
+            <figure id="convert-2"><a class="shot" href="assets/screenshots/2.3.1/store-05-tracks.png" data-lightbox="assets/screenshots/2.3.1/store-05-tracks.png" data-caption="Choose which audio tracks to keep.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-05-tracks-480-2de983ec0d31.avif 480w, assets/screenshots/previews/store-05-tracks-768-283f61f020f8.avif 768w, assets/screenshots/previews/store-05-tracks-1152-4ef89331fccb.avif 1152w, assets/screenshots/previews/store-05-tracks-1452-c30a1dab9ce0.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-05-tracks-480-b040b2cc1632.webp 480w, assets/screenshots/previews/store-05-tracks-768-91ab0f94cec7.webp 768w, assets/screenshots/previews/store-05-tracks-1152-04ed22e21703.webp 1152w, assets/screenshots/previews/store-05-tracks-1452-16244b1a583d.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-05-tracks.png" alt="Choose which audio tracks to keep." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>Choose which audio tracks to keep.</figcaption></figure>
+            <figure id="convert-3"><a class="shot" href="assets/screenshots/2.3.1/store-06-settings.png" data-lightbox="assets/screenshots/2.3.1/store-06-settings.png" data-caption="Set quality, encoding and parallel jobs.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-06-settings-480-146ebb89972c.avif 480w, assets/screenshots/previews/store-06-settings-768-0b9916f37740.avif 768w, assets/screenshots/previews/store-06-settings-1152-2718dca74bcd.avif 1152w, assets/screenshots/previews/store-06-settings-1452-67a56eb6bd78.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-06-settings-480-8eb10ff2553b.webp 480w, assets/screenshots/previews/store-06-settings-768-576206fd7b52.webp 768w, assets/screenshots/previews/store-06-settings-1152-300633796a04.webp 1152w, assets/screenshots/previews/store-06-settings-1452-7664c7d5ea80.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-06-settings.png" alt="Set quality, encoding and parallel jobs." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>Set quality, encoding and parallel jobs.</figcaption></figure>
+            <figure id="convert-4"><a class="shot" href="assets/screenshots/2.3.1/store-04-review.png" data-lightbox="assets/screenshots/2.3.1/store-04-review.png" data-caption="See which tracks will be copied or encoded.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-04-review-480-c79941ac41db.avif 480w, assets/screenshots/previews/store-04-review-768-f4d77cc31900.avif 768w, assets/screenshots/previews/store-04-review-1152-c86e5cb7c9cd.avif 1152w, assets/screenshots/previews/store-04-review-1452-26cfb2540baf.avif 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-04-review-480-aa6d04d898da.webp 480w, assets/screenshots/previews/store-04-review-768-c5bcd8bed32b.webp 768w, assets/screenshots/previews/store-04-review-1152-0a88a27a9492.webp 1152w, assets/screenshots/previews/store-04-review-1452-c8a332b5af68.webp 1452w" sizes="(min-width: 1276px) 620px, (min-width: 961px) 50vw, (min-width: 720px) 680px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-04-review.png" alt="See which tracks will be copied or encoded." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a><figcaption>See which tracks will be copied or encoded.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="why" aria-labelledby="details-title">
+        <div class="shell quality">
+          <div>
+            <p class="eyebrow">Quality and verification</p>
+            <h2 class="section-heading" id="details-title">How much detail can you keep?</h2>
+            <p>ClipTurn checks the picture, timing and retained tracks on your PC. If it can’t verify a rotation, it stops before replacing the original.</p>
+            <a class="more" href="tested-formats.html">See results for 99 test videos <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </div>
+          <dl>
+            <div><dt>Display-only rotation</dt><dd>Keeps the encoded picture intact. The player must read the orientation flag.</dd></div>
+            <div><dt>Lossless physical rotation</dt><dd>Turns the actual image without losing detail on eligible AVI files and selected FFV1, AV1 or VP9 copies.</dd></div>
+            <div><dt>Physical rotation with re-encoding</dt><dd>Most phone videos need this. Some detail can be lost. ClipTurn targets the source quality, even if the file grows.</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="section format-band" id="limits" aria-labelledby="archive-title">
+        <div class="shell">
+          <div>
+            <p class="eyebrow" id="limits-title">Formats and codecs</p>
+            <h2 class="section-heading" id="archive-title">From phone clips to old recordings</h2>
+            <p>Right-click seven file types. Open 38 more in ClipTurn to save a separate copy. The codec, tracks and condition of each file determine what’s possible.</p>
+            <a class="more" href="formats.html">Explore all 45 file types and 225 decoders <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </div>
+          <dl>
+            <div><dt>File Explorer</dt><dd>MP4 · M4V · MOV · MKV · WebM · AVI · WMV</dd></div>
+            <div><dt>More in the app</dt><dd>QuickTime, DV, MPEG, DVD segments, Windows TV recordings, screen captures and more</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="section" id="overview" aria-labelledby="demo-title">
+        <div class="shell">
+          <p class="eyebrow" id="demo">Video guides</p>
+          <h2 class="section-heading" id="demo-title">See ClipTurn in action</h2>
+          <div class="films" id="batch-title">
+            <figure><div class="video-wrap">
               <button
                 class="video-facade"
                 type="button"
                 data-video-id="sEMcO51w1EE"
                 data-video-title="How to Rotate a Sideways Video on Windows 11 &amp; 10 | ClipTurn"
-                aria-label="Play the ClipTurn overview on YouTube, 27 seconds"
+                aria-label="Play the ClipTurn overview on YouTube, 0:27"
               >
                 <span class="video-facade-frame">
                   <picture>
                     <source
                       type="image/avif"
                       srcset="assets/video/overview-poster-480.avif 480w, assets/video/overview-poster-768.avif 768w, assets/video/overview-poster-1280.avif 1280w"
-                      sizes="(min-width: 1220px) 564px, (min-width: 1021px) calc((100vw - 92px) / 2), (min-width: 660px) 618px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)"
+                      sizes="(min-width: 1220px) 575px, (min-width: 761px) 46vw, 92vw"
                     />
                     <source
                       type="image/webp"
                       srcset="assets/video/overview-poster-480.webp 480w, assets/video/overview-poster-768.webp 768w, assets/video/overview-poster-1280.webp 1280w"
-                      sizes="(min-width: 1220px) 564px, (min-width: 1021px) calc((100vw - 92px) / 2), (min-width: 660px) 618px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)"
+                      sizes="(min-width: 1220px) 575px, (min-width: 761px) 46vw, 92vw"
                     />
                     <img
                       src="assets/video/overview-poster.jpg"
                       width="1280"
                       height="720"
                       alt="Sideways video? Rotate it on Windows with ClipTurn."
-                      fetchpriority="high"
+                      loading="lazy"
                     />
                   </picture>
                   <span class="video-play" aria-hidden="true">
@@ -271,138 +397,10 @@
                 </span>
               </button>
             </div>
-            <figcaption>
-              <span>YouTube loads on play</span>
-              <a
-                href="assets/screenshots/store-03-rotate-video-dark.png"
-                data-lightbox="assets/screenshots/store-03-rotate-video-dark.png"
-                data-caption="ClipTurn in dark mode with the preview seek bar, full-screen button and rotation controls."
-              >View app screenshot</a>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="proof-strip" aria-label="ClipTurn at a glance">
-        <div class="shell proof-grid">
-          <div class="proof-item">
-            <span class="proof-icon" aria-hidden="true">↻</span>
-            <div><strong>Physical rotation</strong><span class="proof-description">The picture itself is turned</span></div>
-          </div>
-          <div class="proof-item">
-            <span class="proof-icon" aria-hidden="true">⋯</span>
-            <div><strong>Explorer commands</strong><span class="proof-description">Right-click and rotate</span></div>
-          </div>
-          <div class="proof-item">
-            <span class="proof-icon" aria-hidden="true">✓</span>
-            <div><strong>Independent checks</strong><span class="proof-description">Candidate verified first</span></div>
-          </div>
-          <div class="proof-item">
-            <span class="proof-icon" aria-hidden="true">7</span>
-            <div><strong>7 Explorer file types</strong><span class="proof-description">Including MP4, MOV and MKV</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="how-title">
-        <div class="shell">
-          <div class="section-header" id="how">
-            <p class="eyebrow">How it works</p>
-            <h2 class="section-heading" id="how-title">Rotate from File Explorer</h2>
-            <p class="section-intro">
-              ClipTurn adds clear left and right rotation commands to File Explorer. Successful automatic
-              rotations keep the original name and location. When a separate copy is needed, ClipTurn
-              asks you to review it first.
-            </p>
-          </div>
-
-          <div class="workflow-card">
-            <!-- Despite loading="lazy" this sits inside Chrome's ~1250px prefetch
-                 threshold on a phone, so it really is fetched during first paint. -->
-            <picture>
-              <source type="image/avif" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-475b5d507105.avif 480w, assets/screenshots/previews/store-01-explorer-flyout-768-cee9070122d6.avif 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-c4086077dbf5.avif 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-420f48b98486.avif 1920w" sizes="(min-width: 1220px) 1178px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-              <source type="image/webp" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-ef40983305f7.webp 480w, assets/screenshots/previews/store-01-explorer-flyout-768-a1a41413e057.webp 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-7a0eb1c041a1.webp 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-b137df3c2ad0.webp 1920w" sizes="(min-width: 1220px) 1178px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-              <img width="1920" height="1080" decoding="async" src="assets/screenshots/store-01-explorer-flyout.png" alt="Three steps in File Explorer: right-click a video, ClipTurn rotates it, and the verified result appears" loading="lazy" />
-            </picture>
-            <div class="workflow-steps">
-              <article class="workflow-step">
-                <span class="step-number">1</span>
-                <div><h3>Choose a direction</h3><p>Right-click a supported video and select rotate left or right. In the app you can also turn it 180&deg;, in one save.</p></div>
-              </article>
-              <article class="workflow-step">
-                <span class="step-number">2</span>
-                <div><h3>Let ClipTurn decide</h3><p>The app chooses a compatible processing path for that exact file.</p></div>
-              </article>
-              <article class="workflow-step">
-                <span class="step-number">3</span>
-                <div><h3>Use the verified result</h3><p>The source is replaced only after the candidate passes its checks.</p></div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-soft" aria-labelledby="why-title">
-        <div class="shell">
-          <div class="section-header" id="why">
-            <p class="eyebrow">Why ClipTurn</p>
-            <h2 class="section-heading" id="why-title">Rotate the video itself</h2>
-            <p class="section-intro">
-              Some tools only change a display hint and hope every player, editor, and website reads it.
-              ClipTurn physically rotates the stored image so the result travels with the file.
-            </p>
-          </div>
-
-          <div class="feature-grid">
-            <article class="feature-card">
-              <span class="feature-mark" aria-hidden="true">90°</span>
-              <h3>A real turn</h3>
-              <p>
-                The video picture is physically rotated left or right. The result is not dependent on
-                another app honoring an orientation flag.
-              </p>
-            </article>
-            <article class="feature-card">
-              <span class="feature-mark" aria-hidden="true">A</span>
-              <h3>Automatic decisions</h3>
-              <p>
-                No codec lists, bitrate guesses, quality sliders, or output-format questions. ClipTurn
-                evaluates the file and chooses the safe path it can prove.
-              </p>
-            </article>
-            <article class="feature-card">
-              <span class="feature-mark" aria-hidden="true">≋</span>
-              <h3>Preservation with proof</h3>
-              <p>
-                When supported, ClipTurn keeps the source codec, audio, metadata, subtitles, extra
-                soundtracks, colour information, and HDR.
-              </p>
-            </article>
-            <article class="feature-card">
-              <span class="feature-mark" aria-hidden="true">✓</span>
-              <h3>Honest refusals</h3>
-              <p>
-                If a faithful candidate cannot be produced and independently verified, ClipTurn explains
-                why and leaves the source unchanged.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="demo-title">
-        <div class="shell">
-          <div class="section-header" id="demo">
-            <p class="eyebrow">Step-by-step tutorial · 1:26</p>
-            <h2 class="section-heading" id="demo-title">Rotate one video or a whole batch</h2>
-            <p class="section-intro">
-              Follow along in File Explorer and ClipTurn. See how to preview a turn, check batch
-              results and review the options for saving a separate copy.
-            </p>
-          </div>
-          <div class="video-wrap">
+            <figcaption>Right-click rotation · 0:27</figcaption></figure>
+            <figure><div class="video-wrap">
             <button
-              class="video-facade"
+              class="video-facade" aria-label="Play the batch rotation tutorial on YouTube"
               type="button"
               data-video-id="-_kdhLjnPy0"
               data-video-title="ClipTurn Tutorial | Rotate Videos from File Explorer &amp; Batch Rotate v1.0.2"
@@ -415,7 +413,7 @@
                       assets/video/tutorial-poster-768.avif   768w,
                       assets/video/tutorial-poster-1280.avif 1280w
                     "
-                    sizes="(min-width: 1220px) 1158px, calc(100vw - 62px)"
+                    sizes="(min-width: 1220px) 575px, (min-width: 761px) 46vw, 92vw"
                   />
                   <source
                     type="image/webp"
@@ -423,7 +421,7 @@
                       assets/video/tutorial-poster-768.webp   768w,
                       assets/video/tutorial-poster-1280.webp 1280w
                     "
-                    sizes="(min-width: 1220px) 1158px, calc(100vw - 62px)"
+                    sizes="(min-width: 1220px) 575px, (min-width: 761px) 46vw, 92vw"
                   />
                   <img
                     src="assets/video/tutorial-poster.jpg"
@@ -437,171 +435,20 @@
                   <svg viewBox="0 0 24 24" width="34" height="34" focusable="false"><path d="M8 5.4v13.2L19 12z" fill="currentColor" /></svg>
                 </span>
               </span>
-              <span class="video-facade-label">
-                <b>Watch the ClipTurn tutorial</b>
-                <em>1:26 · YouTube loads only when you press play</em>
-              </span>
+
             </button>
           </div>
+            <figcaption>Preview and batch rotation · 1:26</figcaption></figure>
+          </div>
+          <p class="film-note">These tours show earlier versions. YouTube loads when you press play.</p>
         </div>
       </section>
 
-      <section class="section section-soft" aria-labelledby="batch-title">
-        <div class="shell media-grid">
-          <div class="media-copy">
-            <p class="eyebrow">One file or a whole folder</p>
-            <h2 id="batch-title">Rotate several files in one go</h2>
-            <p>
-              Add multiple videos, choose the turn, and let every file finish with its own result. A video
-              that needs a reviewed copy does not hide or stop what happened to the others.
-            </p>
-            <ul class="plain-list">
-              <li>Drag supported videos anywhere onto the app window.</li>
-              <li>Preview a single file before saving when you want to check the direction.</li>
-              <li>Review completed work and clear explanations in Recent Jobs.</li>
-            </ul>
-          </div>
-          <div class="media-card">
-            <button
-              class="screenshot-button"
-              type="button"
-              data-lightbox="assets/screenshots/store-04-batch-rotate.png"
-              data-caption="Batch Rotate gives every video an independent result and holds conversion choices for review."
-              aria-label="View larger: ClipTurn Batch Rotate screenshot"
-            >
-              <picture>
-                <source type="image/avif" srcset="assets/screenshots/previews/store-04-batch-rotate-480-6da02a3ba5aa.avif 480w, assets/screenshots/previews/store-04-batch-rotate-768-e4bb05128856.avif 768w, assets/screenshots/previews/store-04-batch-rotate-1152-4837a7a27001.avif 1152w, assets/screenshots/previews/store-04-batch-rotate-1452-4e61362747b7.avif 1452w" sizes="(min-width: 1220px) 621px, (min-width: 1021px) 55vw, (min-width: 900px) 858px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-                <source type="image/webp" srcset="assets/screenshots/previews/store-04-batch-rotate-480-18fb61867ca9.webp 480w, assets/screenshots/previews/store-04-batch-rotate-768-f861188c167c.webp 768w, assets/screenshots/previews/store-04-batch-rotate-1152-a439b03d3bf5.webp 1152w, assets/screenshots/previews/store-04-batch-rotate-1452-a15c890b85e3.webp 1452w" sizes="(min-width: 1220px) 621px, (min-width: 1021px) 55vw, (min-width: 900px) 858px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-                <img width="1452" height="968" decoding="async" src="assets/screenshots/store-04-batch-rotate.png" alt="ClipTurn Batch Rotate showing four verified rotations and three files ready for copy review" loading="lazy" />
-              </picture>
-              <span class="zoom-label" aria-hidden="true">View larger</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="review-title">
-        <div class="shell media-grid reverse">
-          <div class="media-copy">
-            <p class="eyebrow">A safe way forward</p>
-            <h2 id="review-title">Review every change before a copy is created.</h2>
-            <p>
-              When ClipTurn cannot make a faithful replacement, it stops with the original untouched and
-              shows only the separate-copy choices this PC proved it can start for that exact source.
-            </p>
-            <ul class="plain-list">
-              <li>Eligible MP4, M4V, MOV and MKV files can keep the encoded picture in a display-orientation copy.</li>
-              <li>Selected AV1, VP9 and archival recordings can become lossless, physically rotated copies.</li>
-              <li>Eligible SDR video can become a physically rotated, high-quality H.264 MP4.</li>
-              <li>Batch Rotate groups the recommended choices and their exact trade-offs into one review.</li>
-            </ul>
-          </div>
-          <div class="media-card">
-            <button
-              class="screenshot-button"
-              type="button"
-              data-lightbox="assets/screenshots/store-09-reviewed-copies.png"
-              data-caption="ClipTurn shows what each recommended copy will preserve or change before you approve the batch."
-              aria-label="View larger: ClipTurn reviewed copies screenshot"
-            >
-              <picture>
-                <source type="image/avif" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-fd07713f6f2c.avif 480w, assets/screenshots/previews/store-09-reviewed-copies-768-fde1c511c3a2.avif 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-b8b3f0671068.avif 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-ad2729387489.avif 1452w" sizes="(min-width: 1220px) 621px, (min-width: 1021px) 55vw, (min-width: 900px) 858px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-                <source type="image/webp" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-95cd6bd4edd2.webp 480w, assets/screenshots/previews/store-09-reviewed-copies-768-3cf1054f5c53.webp 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-fd048f4e3ab8.webp 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-7ecdd7032903.webp 1452w" sizes="(min-width: 1220px) 621px, (min-width: 1021px) 55vw, (min-width: 900px) 858px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-                <img width="1452" height="968" decoding="async" src="assets/screenshots/store-09-reviewed-copies.png" alt="ClipTurn review dialog showing the FFV1 and display-only copy choices" loading="lazy" />
-              </picture>
-              <span class="zoom-label" aria-hidden="true">View larger</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-soft" aria-labelledby="details-title">
-        <div class="shell media-grid">
-          <div class="media-copy">
-            <p class="eyebrow">Show your work</p>
-            <h2 id="details-title">Verification you can inspect.</h2>
-            <p>
-              ClipTurn records local verification details for the exact file it checked—including file
-              identity, picture geometry, stream preservation, and the result of the physical rotation.
-            </p>
-            <ul class="plain-list">
-              <li>Verification receipts stay on your device.</li>
-              <li>System Capabilities shows the decoders and encoders detected on that PC.</li>
-              <li>Any unavoidable codec or format change is named clearly.</li>
-            </ul>
-          </div>
-          <div class="media-card">
-            <button
-              class="screenshot-button"
-              type="button"
-              data-lightbox="assets/screenshots/store-08-file-details.png"
-              data-caption="File details show the checks recorded for the exact video."
-              aria-label="View larger: ClipTurn verification details screenshot"
-            >
-              <picture>
-                <source type="image/avif" srcset="assets/screenshots/previews/store-08-file-details-480-5415ea1b16a7.avif 480w, assets/screenshots/previews/store-08-file-details-768-5d7833c1dc24.avif 768w, assets/screenshots/previews/store-08-file-details-1152-adae8824bd70.avif 1152w, assets/screenshots/previews/store-08-file-details-1452-14d0d38a1239.avif 1452w" sizes="(min-width: 1220px) 621px, (min-width: 1021px) 55vw, (min-width: 900px) 858px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-                <source type="image/webp" srcset="assets/screenshots/previews/store-08-file-details-480-d395c80453a1.webp 480w, assets/screenshots/previews/store-08-file-details-768-0b42ec5f09c9.webp 768w, assets/screenshots/previews/store-08-file-details-1152-0779449a00c7.webp 1152w, assets/screenshots/previews/store-08-file-details-1452-16a1ce5457c9.webp 1452w" sizes="(min-width: 1220px) 621px, (min-width: 1021px) 55vw, (min-width: 900px) 858px, (min-width: 621px) calc(100vw - 42px), calc(100vw - 30px)" />
-                <img width="1452" height="968" decoding="async" src="assets/screenshots/store-08-file-details.png" alt="ClipTurn file details showing verified rotation, metadata, and audio checks" loading="lazy" />
-              </picture>
-              <span class="zoom-label" aria-hidden="true">View larger</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <section class="section truth-band" aria-labelledby="limits-title">
-        <div class="shell">
-          <div class="section-header" id="limits">
-            <p class="eyebrow">Clear limits, before surprises</p>
-            <h2 class="section-heading" id="limits-title">What “preserve” really means.</h2>
-            <p class="section-intro">
-              ClipTurn is designed to protect the file, not oversell the result. These are the important
-              boundaries to know before you rotate.
-            </p>
-          </div>
-
-          <div class="limits-grid">
-            <article class="limit-card">
-              <span class="limit-mark">1</span>
-              <div><h3>How much quality does a turn cost?</h3><p>Most phone videos need a re-encode for a physical turn. Each lossy encode can lose detail. A display-only copy keeps the original encoded video.</p></div>
-            </article>
-            <article class="limit-card">
-              <span class="limit-mark">2</span>
-              <div><h3>Some physical turns are lossless</h3><p>ClipTurn can rearrange packed AVI pixels, turn Motion JPEG coefficients, or save a verified FFV1, AV1 or VP9 Profile 1 copy of eligible footage.</p></div>
-            </article>
-            <article class="limit-card">
-              <span class="limit-mark">3</span>
-              <div><h3>Successful Explorer turns replace the file</h3><p>There is no persistent Explorer backup and no undo after success. In-app backup is optional and off by default.</p></div>
-            </article>
-            <article class="limit-card">
-              <span class="limit-mark">4</span>
-              <div><h3>Which codecs are included?</h3><p>ClipTurn ships libvpx, libaom, FFmpeg with ffprobe, and libjpeg-turbo. HEVC and other Windows media paths can depend on installed components and drivers. <a href="manual.html#included-codecs">See what each codec handles</a>.</p></div>
-            </article>
-          </div>
-
-          <div class="formats" aria-label="File types registered in File Explorer">
-            <span class="format-pill">MP4</span>
-            <span class="format-pill">M4V</span>
-            <span class="format-pill">MOV</span>
-            <span class="format-pill">MKV</span>
-            <span class="format-pill">WebM</span>
-            <span class="format-pill">WMV</span>
-            <span class="format-pill">AVI</span>
-          </div>
-          <p class="formats-evidence">
-            These seven file types have Explorer commands. Open MPG, MPEG, MOD, and TOD inside the app
-            for an eligible reviewed H.264 MP4 copy.
-            <a href="manual.html#formats">Read the format limits</a> or
-            <a href="tested-formats.html">see the 99 real videos tested end to end</a>.
-          </p>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="faq-title">
+      <section class="section section-soft" aria-labelledby="faq-title">
         <div class="shell">
           <div class="section-header" id="faq">
-            <p class="eyebrow">The practical questions</p>
-            <h2 class="section-heading" id="faq-title">Before you make the turn.</h2>
+            <p class="eyebrow">FAQ</p>
+            <h2 class="section-heading" id="faq-title">Common questions</h2>
           </div>
 
           <div class="faq-list">
@@ -629,62 +476,22 @@
         </div>
       </section>
 
-      <section class="section section-soft" aria-labelledby="rotation-guides-title">
-        <div class="shell">
-          <div class="section-header">
-            <p class="eyebrow">Step-by-step help</p>
-            <h2 class="section-heading" id="rotation-guides-title">How to rotate your video.</h2>
-            <p class="section-intro">
-              Fix a sideways clip, choose a method for your file, or turn several videos together.
-              These guides explain the steps and the limits of each option.
-            </p>
-          </div>
-          <div class="manual-route-grid manual-route-grid-cards">
-            <article>
-              <span>Start here</span>
-              <h3>Rotate a video on Windows</h3>
-              <ol>
-                <li>Compare ClipTurn, Clipchamp and VLC.</li>
-                <li>Choose 90° left, right or 180°.</li>
-                <li>Check that the rotation is saved.</li>
-              </ol>
-              <a href="rotate-video-windows.html">How to rotate a video on Windows</a>
-            </article>
-            <article>
-              <span>MP4 files</span>
-              <h3>Rotate an MP4 without surprises</h3>
-              <ol>
-                <li>Understand lossless display rotation.</li>
-                <li>Know when the picture must be re-encoded.</li>
-                <li>Keep the audio and metadata when supported.</li>
-              </ol>
-              <a href="rotate-mp4.html">How to rotate an MP4 file</a>
-            </article>
-            <article>
-              <span>Multiple files</span>
-              <h3>Batch rotate a folder of videos</h3>
-              <ol>
-                <li>Add several files or a folder.</li>
-                <li>Apply a shared direction.</li>
-                <li>Review each video's result.</li>
-              </ol>
-              <a href="batch-rotate-videos.html">How to batch rotate videos</a>
-            </article>
-          </div>
-          <p class="formats-evidence">
-            More help: <a href="rotate-mov-file.html">rotate MOV and iPhone video</a>,
-            <a href="rotate-video-taken-sideways.html">fix sideways footage</a>, or
-            <a href="guides.html">browse all video rotation guides</a>.
-          </p>
+      <section class="section" aria-labelledby="rotation-guides-title">
+        <div class="shell quick-links">
+          <h2 class="section-heading" id="rotation-guides-title">Guides</h2>
+          <a class="more" href="rotate-mp4.html">Rotate an MP4 <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          <a class="more" href="batch-rotate-videos.html">Rotate a folder <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          <a class="more" href="convert-video.html#audio">Convert AC-3 to AAC <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          <a class="more" href="video-quality-experiment.html">Compare ten saves <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          <a class="more" href="guides.html">All 35 guides <svg class="glyph glyph-arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
         </div>
       </section>
-
       <section class="cta-section" aria-labelledby="cta-title">
         <div class="shell">
           <div class="cta-card">
             <div>
-              <h2 id="cta-title">Your sideways video already knows where it belongs.</h2>
-              <p>Turn it from File Explorer or open ClipTurn for a preview and batch controls.</p>
+              <h2 id="cta-title">Ready to rotate or convert?</h2>
+              <p>Your videos stay on your PC. No uploads or ClipTurn account.</p>
             </div>
             <a
               class="button button-primary"
@@ -703,7 +510,7 @@
         <div class="shell">
           <div class="section-header center">
             <p class="eyebrow">More from FixQuotes</p>
-            <h2 class="section-heading small" id="promote-title">More useful tools from FixQuotes.</h2>
+            <h2 class="section-heading small" id="promote-title">Other apps</h2>
             <p class="section-intro">
               Explore more apps and browser extensions for code, browsing, sharing, and notes.
             </p>
@@ -765,10 +572,10 @@
               src="assets/brand/clipturn-lockup-on-dark.svg"
               width="1600"
               height="400"
-              alt="ClipTurn"
+              alt="ClipTurn – Video Converter &amp; Rotator"
               loading="lazy"
             />
-            <p>A focused app for physical, verifiable video rotation on Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
             <p class="footer-copyright">
               © 2026 FixQuotes, Norway. All rights reserved.
             </p>
@@ -779,6 +586,7 @@
               <li><a href="/" aria-current="page">Home</a></li>
               <li><a href="manual.html">User manual</a></li>
               <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
               <li><a href="tested-formats.html">Tested formats</a></li>
               <li><a href="changelog.html">Changelog</a></li>
             </ul>
@@ -853,13 +661,15 @@
       </div>
     </footer>
 
-    <dialog class="lightbox" id="image-lightbox" aria-label="Screenshot preview" aria-describedby="lightbox-caption" tabindex="-1">
+    <dialog class="lightbox" id="image-lightbox" aria-label="Screenshot preview" aria-describedby="lightbox-caption">
       <figure class="lightbox-figure">
-        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
-        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+        <div class="lightbox-stage"></div>
+        <figcaption class="lightbox-caption" id="lightbox-caption" aria-live="polite"></figcaption>
+        <button class="lightbox-close" type="button" aria-label="Close screenshot" autofocus>×</button>
       </figure>
     </dialog>
 
+    <script src="preview.js" defer></script>
     <script src="site.js" defer></script>
   </body>
 </html>

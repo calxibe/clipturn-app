@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How much quality do ten video conversions cost?</title>
+    <meta
+      name="description"
+      content="Compare ten H.264 encodes with ten stream copies. Slide across a matched frame, zoom in and download clips and per-frame quality measurements."
+    />
+    <link rel="canonical" href="https://clipturn.app/video-quality-experiment.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How much quality do ten video conversions cost?" />
+    <meta
+      property="og:description"
+      content="Compare ten H.264 encodes with ten stream copies. Slide across a matched frame, zoom in and download clips and per-frame quality measurements."
+    />
+    <meta property="og:url" content="https://clipturn.app/video-quality-experiment.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How much quality do ten video conversions cost?" />
+    <meta name="twitter:description" content="Compare ten H.264 encodes with ten stream copies. Slide across a matched frame, zoom in and download clips and per-frame quality measurements." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How much quality do ten video conversions cost?",
+                "item": "https://clipturn.app/video-quality-experiment.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How much quality do ten video conversions cost?",
+            "description": "Compare ten H.264 encodes with ten stream copies. Slide across a matched frame, zoom in and download clips and per-frame quality measurements.",
+            "url": "https://clipturn.app/video-quality-experiment.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Codecs & quality"
+          },
+          {
+            "@type": "HowTo",
+            "name": "How we measured quality",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Start from the silent source",
+                "text": "Use the 960 × 540 MP4 at 24 fps above. Treat this already encoded file as generation zero. No grading or resizing was applied."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Make ten encodes",
+                "text": "Select MP4 · H.264 + AAC, Re-encode video and audio, No rotation, standard quality and 900 kb/s video. Use each saved output for the next pass. The input has no audio."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Make ten independent copy steps",
+                "text": "Restart at generation zero. Use Keep original codecs with MOV, then MP4. Repeat the pair five times using the previous copy."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Compare every pass with generation zero",
+                "text": "We checked the timestamps of all 120 frames. For the scores we aligned presentation times to the start and compared every frame with the corresponding original frame."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is a score of 89.62 the same as losing 10.38% of quality?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. The score is a model output. It depends on the scene, viewing assumptions, resolution and reference."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Should I save a lossless intermediate between edits?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "When a project needs intermediate files, a suitable lossless codec can avoid repeated lossy encoding. A single final export from the original is simpler where possible."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How much quality do ten video conversions cost?</h1>
+          <p>We saved the same five seconds ten times. One path encoded the previous result each time. The other copied the streams between containers. Only the copies kept all 120 encoded video packets unchanged.</p>
+          <div class="topic-links"><a href="#compare">Inspect the original and the export</a> <a href="#results">What changed after each save?</a><a href="guides.html?category=quality#library">Codecs &amp; quality</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#compare">Inspect the original and the export</a></li>
+              <li><a href="#results">What changed after each save?</a></li>
+              <li><a href="#copy">Proof of an unchanged picture</a></li>
+              <li><a href="#method">How we measured quality</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="compare">
+            <h2>Inspect the original and the export</h2>
+            <figure class="lab-view" data-frame-compare="[{&quot;label&quot;:&quot;Original&quot;,&quot;name&quot;:&quot;Fjord&quot;,&quot;img&quot;:&quot;source-h264-0&quot;,&quot;options&quot;:[[&quot;10 encodes&quot;,&quot;encode-h264-10&quot;,&quot;VMAF 89.62 · 886,907 bytes · 1.043 s&quot;],[&quot;1 encode&quot;,&quot;encode-h264-1&quot;,&quot;VMAF 94.32 · 566,631 bytes · 1.21 s&quot;],[&quot;2 encodes&quot;,&quot;encode-h264-2&quot;,&quot;VMAF 92.28 · 551,962 bytes · 1.038 s&quot;],[&quot;5 encodes&quot;,&quot;encode-h264-5&quot;,&quot;VMAF 90.87 · 928,828 bytes · 1.025 s&quot;],[&quot;10 stream copies&quot;,&quot;remux-h264-10&quot;,&quot;VMAF 98.33 · 965,513 bytes · 0.494 s&quot;]]}]">
+              <div class="lab-controls" hidden>
+                <label>Scene<select data-scene></select></label>
+                <label>Left<select data-baseline></select></label>
+                <label>Right<select data-version></select></label>
+                <label>Detail<select data-zoom><option value="50 50 1">Full frame</option><option value="50 50 3">Centre ×3</option><option value="22 45 3">Left ×3</option><option value="76 70 3">Right ×3</option><option value="42 88 4">Bottom ×4</option></select></label>
+              </div>
+              <div class="lab-labels"><span data-origin>Original</span><span data-choice>10 encodes</span></div>
+              <div class="lab-picture">
+                <img width="960" height="540" src="assets/quality/source-h264-0.png" alt="Original frame of a sailboat at sunset beside the same frame after processing." decoding="async" />
+                <div class="lab-mask"><img width="960" height="540" src="assets/quality/encode-h264-10.png" alt="Processed version of the same frame" decoding="async" /></div>
+                <span class="lab-line" aria-hidden="true"></span>
+                <input hidden type="range" aria-label="Compare images. Move right to show more of the left image" min="0" max="100" value="50" />
+              </div>
+              <figcaption><span class="lab-readout" aria-live="polite">VMAF 89.62 · 886,907 bytes · 1.043 s</span>
+                <span class="lab-files"><a data-left href="assets/quality/source-h264-0.png">Left frame</a><a data-right href="assets/quality/encode-h264-10.png">Right frame</a></span>
+              </figcaption>
+              <p class="plan-note lab-help" hidden>Drag the divider or use the arrow keys. Choose a detail for a closer look.</p>
+            </figure>
+            <p>These PNGs show frame 60 at 2.5 seconds. Try Bottom ×4 for water reflections, then switch from ten encodes to ten copies. The numbers below the image refer to the whole clip.</p>
+          </section>
+
+          <section class="manual-topic" id="results">
+            <h2>What changed after each save?</h2>
+            <figure class="metric-plot"><figcaption>VMAF compared with the source</figcaption>
+            <svg viewBox="0 0 630 242" role="img" aria-label="Mean VMAF starts at 98.33. Copying stays level. H.264 re-encoding falls from 94.32 after one pass to 89.62 after ten.">
+            <g fill="currentColor" font-size="16"><path d="M48 192H598" stroke="currentColor" opacity=".16"/><text x="37" y="197" text-anchor="end">88</text><path d="M48 153H598" stroke="currentColor" opacity=".16"/><text x="37" y="158" text-anchor="end">91</text><path d="M48 114H598" stroke="currentColor" opacity=".16"/><text x="37" y="119" text-anchor="end">94</text><path d="M48 75H598" stroke="currentColor" opacity=".16"/><text x="37" y="80" text-anchor="end">97</text><path d="M48 36H598" stroke="currentColor" opacity=".16"/><text x="37" y="41" text-anchor="end">100</text><path d="M48 57.76H598" stroke="currentColor" stroke-dasharray="7 5" stroke-width="2"/><polyline points="48,57.76 103,109.80 158,136.30 213,143.92 268,149.85 323,154.64 378,159.38 433,162.94 488,165.65 543,168.34 598,170.94" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="48" cy="57.76" r="4" fill="currentColor"/><text x="48" y="220" text-anchor="middle">0</text><circle cx="103" cy="109.80" r="4" fill="currentColor"/><text x="103" y="220" text-anchor="middle">1</text><circle cx="158" cy="136.30" r="4" fill="currentColor"/><text x="158" y="220" text-anchor="middle">2</text><circle cx="213" cy="143.92" r="4" fill="currentColor"/><text x="213" y="220" text-anchor="middle">3</text><circle cx="268" cy="149.85" r="4" fill="currentColor"/><text x="268" y="220" text-anchor="middle">4</text><circle cx="323" cy="154.64" r="4" fill="currentColor"/><text x="323" y="220" text-anchor="middle">5</text><circle cx="378" cy="159.38" r="4" fill="currentColor"/><text x="378" y="220" text-anchor="middle">6</text><circle cx="433" cy="162.94" r="4" fill="currentColor"/><text x="433" y="220" text-anchor="middle">7</text><circle cx="488" cy="165.65" r="4" fill="currentColor"/><text x="488" y="220" text-anchor="middle">8</text><circle cx="543" cy="168.34" r="4" fill="currentColor"/><text x="543" y="220" text-anchor="middle">9</text><circle cx="598" cy="170.94" r="4" fill="currentColor"/><text x="598" y="220" text-anchor="middle">10</text></g></svg>
+            <div><span>H.264 encode</span><span>Stream copy</span> <small>Passes from source</small></div></figure>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Download</th><th scope="col">Size</th><th scope="col">VMAF</th><th scope="col">SSIM</th><th scope="col">PSNR dB</th><th scope="col">Job time</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/samples/fjord-upright.mp4" download>Source</a></th><td>965.5 kB</td><td>98.33</td><td>1.00000</td><td>∞</td><td>—</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-1.mp4" download>Pass 1</a></th><td>566.6 kB</td><td>94.32</td><td>0.98678</td><td>44.67</td><td>1.21 s</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-2.mp4" download>Pass 2</a></th><td>552.0 kB</td><td>92.28</td><td>0.98267</td><td>43.15</td><td>1.038 s</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-5.mp4" download>Pass 5</a></th><td>928.8 kB</td><td>90.87</td><td>0.97904</td><td>42.06</td><td>1.025 s</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-10.mp4" download>Pass 10</a></th><td>886.9 kB</td><td>89.62</td><td>0.97584</td><td>41.14</td><td>1.043 s</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/remux-h264-10.mp4" download>Copy 10</a></th><td>965.5 kB</td><td>98.33</td><td>1.00000</td><td>∞</td><td>0.494 s</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="plan-note">Time is for the indicated pass only. ∞ means the decoded pixels matched exactly. <a href="assets/quality/results.csv" download>All pass results and hashes</a> · <a href="assets/quality/frames.csv" download>Per-frame scores</a> (CSV). The files also include HEVC and AV1 controls.</p>
+            <p>The first encode dropped 4.00 VMAF points relative to the source baseline. The next nine together cost another 4.70. The tenth file was larger than the first despite a lower score. If you need a different setting, start again from the original.</p>
+          </section>
+
+          <section class="manual-topic" id="copy">
+            <h2>Proof of an unchanged picture</h2>
+            <p>The ten copies alternated between MOV and MP4. On every pass the SHA-256 of each compressed video packet matched the source in order. Decoded 8-bit 4:2:0 frames also matched. The final file was 16 bytes larger because container bytes can change independently.</p>
+            <p>VMAF scored even the source against itself at 98.33. Use packet and pixel comparisons to establish identity. Rounded similarity scores alone cannot prove it.</p>
+          </section>
+
+          <section class="manual-topic" id="method">
+            <h2>How we measured quality</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Start from the silent source</h3><p>Use the 960 × 540 MP4 at 24 fps above. Treat this already encoded file as generation zero. No grading or resizing was applied.</p></div></li>
+              <li><div><h3>Make ten encodes</h3><p>Select MP4 · H.264 + AAC, Re-encode video and audio, No rotation, standard quality and 900 kb/s video. Use each saved output for the next pass. The input has no audio.</p></div></li>
+              <li><div><h3>Make ten independent copy steps</h3><p>Restart at generation zero. Use Keep original codecs with MOV, then MP4. Repeat the pair five times using the previous copy.</p></div></li>
+              <li><div><h3>Compare every pass with generation zero</h3><p>We checked the timestamps of all 120 frames. For the scores we aligned presentation times to the start and compared every frame with the corresponding original frame.</p></div></li>
+            </ol>
+            <p>We ran ClipTurn 2.3.1 on Windows 11 x64 with a Core Ultra 9 285K and a GeForce RTX 5080. H.264 used NVENC. Job times include starting the worker and verifying the result. Other encoders, settings and scenes can produce different results.</p>
+            <p>We used FFmpeg 6.1.1 and <a href="https://ffmpeg.org/ffmpeg-filters.html#libvmaf">libvmaf</a> with model vmaf_v0.6.1, pooling all 120 frames at native resolution. VMAF estimates perceived similarity. SSIM compares local structure. PSNR reports signal error in decibels. Higher is generally closer for the same source. None is a percentage of quality retained.</p>
+            <details class="guide-players"><summary>Repeat the scores with FFmpeg</summary><p>Use an FFmpeg build with libvmaf. Run these commands in the folder with the original and the tenth encode. The processed file is the first input.</p><pre class="guide-command"><code>ffmpeg -i encode-h264-10.mp4 -i fjord-upright.mp4 -lavfi &quot;libvmaf=model=version=vmaf_v0.6.1&quot; -f null -</code></pre><pre class="guide-command"><code>ffmpeg -i encode-h264-10.mp4 -i fjord-upright.mp4 -lavfi &quot;ssim&quot; -f null -</code></pre><pre class="guide-command"><code>ffmpeg -i encode-h264-10.mp4 -i fjord-upright.mp4 -lavfi &quot;psnr&quot; -f null -</code></pre></details>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Is a score of 89.62 the same as losing 10.38% of quality?</h3><p>No. The score is a model output. It depends on the scene, viewing assumptions, resolution and reference.</p>
+            <h3>Should I save a lossless intermediate between edits?</h3><p>When a project needs intermediate files, a suitable lossless codec can avoid repeated lossy encoding. A single final export from the original is simpler where possible.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="legacy-video-to-mp4.html?source=mjpeg#compare">Old formats before and after</a> · <a href="video-codec-comparison.html">Compare 24 codec tests</a> · <a href="remux-vs-reencode.html">Check copied packets</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+    <script src="comparison.js" defer></script>
+  </body>
+</html>

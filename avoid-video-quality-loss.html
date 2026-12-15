@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to convert video without losing quality</title>
+    <meta
+      name="description"
+      content="Work out which tracks need to change. Compare a display turn, a stream copy, an audio-only export and a single video encode."
+    />
+    <link rel="canonical" href="https://clipturn.app/avoid-video-quality-loss.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to convert video without losing quality" />
+    <meta
+      property="og:description"
+      content="Work out which tracks need to change. Compare a display turn, a stream copy, an audio-only export and a single video encode."
+    />
+    <meta property="og:url" content="https://clipturn.app/avoid-video-quality-loss.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to convert video without losing quality" />
+    <meta name="twitter:description" content="Work out which tracks need to change. Compare a display turn, a stream copy, an audio-only export and a single video encode." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to convert video without losing quality",
+                "item": "https://clipturn.app/avoid-video-quality-loss.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to convert video without losing quality",
+            "description": "Work out which tracks need to change. Compare a display turn, a stream copy, an audio-only export and a single video encode.",
+            "url": "https://clipturn.app/avoid-video-quality-loss.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Convert video"
+          },
+          {
+            "@type": "HowTo",
+            "name": "Check for hidden reasons to encode",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Start from the best source",
+                "text": "Use the original camera file whenever possible. Leave maximum height, frame rate, bitrate and size target unset if you want a stream copy."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Review each stream",
+                "text": "Check the target container and copy rules. Adding a physical turn, rendering subtitles or tone mapping requires new picture data."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Keep an independent master",
+                "text": "Save a separate copy and play it where it will be used. Keep the original for later edits or a different export."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can a lossless codec undo an earlier lossy export?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FFV1 can store the decoded samples it receives. Any information already discarded by an earlier encode is absent from those samples."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to convert video without losing quality</h1>
+          <p>The first question is what your player rejects. A silent film, a sideways picture and an unsupported file extension call for different changes.</p>
+          <div class="topic-links"><a href="#decision">Change only what is necessary</a> <a href="#case">The cost of a second save</a><a href="guides.html?category=convert#library">Convert video</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#decision">Change only what is necessary</a></li>
+              <li><a href="#case">The cost of a second save</a></li>
+              <li><a href="#review">Check for hidden reasons to encode</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="decision">
+            <h2>Change only what is necessary</h2>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">What you need</th><th scope="col">Choose in ClipTurn</th><th scope="col">What stays intact</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Different container</th><td>Keep original codecs and a different MP4, MOV, MKV or WebM target</td><td>All compatible encoded streams. Container timing or metadata can change.</td></tr>
+                  <tr><th scope="row">H.264 picture works, AC-3 sound fails</th><td>Convert audio only → MP4, No rotation</td><td>The original video packets. AAC replaces the sound.</td></tr>
+                  <tr><th scope="row">Picture must change, sound works</th><td>Keep original audio and a compatible target</td><td>The audio packets. The picture is encoded.</td></tr>
+                  <tr><th scope="row">Correct orientation in a player that reads it</th><td>A reviewed display copy where offered</td><td>The encoded picture. Test the destination before relying on the flag.</td></tr>
+                  <tr><th scope="row">Physical turn and new codec</th><td>Set the angle and final profile together in Convert</td><td>One video encode instead of saving an intermediate file.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="case">
+            <h2>The cost of a second save</h2>
+            <p>For our five-second boat scene we encoded at a requested 900 kb/s. The first H.264 copy scored 94.32 VMAF against the source. Encoding that copy again scored 92.28. Rewrapping the original ten times preserved every video packet.</p>
+            <p>Try the <a href="video-quality-experiment.html#compare">frame slider</a>. Inspect the mast, the horizon and the light on the water at the same magnification. A high score can hide a defect in one small region.</p>
+          </section>
+
+          <section class="manual-topic" id="review">
+            <h2>Check for hidden reasons to encode</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Start from the best source</h3><p>Use the original camera file whenever possible. Leave maximum height, frame rate, bitrate and size target unset if you want a stream copy.</p></div></li>
+              <li><div><h3>Review each stream</h3><p>Check the target container and <a href="formats.html#copy">copy rules</a>. Adding a physical turn, rendering subtitles or tone mapping requires new picture data.</p></div></li>
+              <li><div><h3>Keep an independent master</h3><p>Save a separate copy and play it where it will be used. Keep the original for later edits or a different export.</p></div></li>
+            </ol>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Can a lossless codec undo an earlier lossy export?</h3><p>No. FFV1 can store the decoded samples it receives. Any information already discarded by an earlier encode is absent from those samples.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="remux-vs-reencode.html">Compare copied packets</a> · <a href="video-codec-comparison.html">Choose a delivery codec</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+  </body>
+</html>

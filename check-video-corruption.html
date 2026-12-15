@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to check whether a video file is corrupted</title>
+    <meta
+      name="description"
+      content="Separate a changed file, a decoding error and an unsupported stream. Run a read-only comparison before touching the original."
+    />
+    <link rel="canonical" href="https://clipturn.app/check-video-corruption.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to check whether a video file is corrupted" />
+    <meta
+      property="og:description"
+      content="Separate a changed file, a decoding error and an unsupported stream. Run a read-only comparison before touching the original."
+    />
+    <meta property="og:url" content="https://clipturn.app/check-video-corruption.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to check whether a video file is corrupted" />
+    <meta name="twitter:description" content="Separate a changed file, a decoding error and an unsupported stream. Run a read-only comparison before touching the original." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to check whether a video file is corrupted",
+                "item": "https://clipturn.app/check-video-corruption.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to check whether a video file is corrupted",
+            "description": "Separate a changed file, a decoding error and an unsupported stream. Run a read-only comparison before touching the original.",
+            "url": "https://clipturn.app/check-video-corruption.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Troubleshooting"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can I detect a missing ending with a successful decode?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A file can end cleanly before the expected scene. Compare the duration and final event with another recording or a known reference."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to check whether a video file is corrupted</h1>
+          <p>A checksum can answer “did the file change?” A decoder can answer “can I read these streams?” Neither alone can tell you whether the camera recorded the whole event.</p>
+          <div class="topic-links"><a href="#bytes">Compare two copies in Windows</a> <a href="#decode">Check the entire picture and sound</a><a href="guides.html?category=fix#library">Troubleshooting</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#bytes">Compare two copies in Windows</a></li>
+              <li><a href="#decode">Check the entire picture and sound</a></li>
+              <li><a href="#result">Read the evidence</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="bytes">
+            <h2>Compare two copies in Windows</h2>
+            <p>If you have a trusted original, compare it with the copy using PowerShell. Replace the two example paths with the actual files. The command only reads the video files.</p>
+            <pre class="guide-command"><code>Get-FileHash -Algorithm SHA256 -LiteralPath .\card\clip.mp4, .\backup\clip.mp4</code></pre>
+            <p>A mismatch means the bytes differ. Check the filename and whether someone edited the header. Our <a href="rotate-mp4.html#two-ways">seven-byte example</a> gives two different hashes for exactly the same compressed video. A match can also describe two copies of a damaged source.</p>
+          </section>
+
+          <section class="manual-topic" id="decode">
+            <h2>Check the entire picture and sound</h2>
+            <p>If FFmpeg is installed, run a full decode to the null output. The maps select all video tracks and any audio tracks. Nothing is written back to the source.</p>
+            <pre class="guide-command"><code>ffmpeg -v error -xerror -i clip.mp4 -map 0:v -map 0:a? -f null -</code></pre>
+            <p>Read the first error and check the exit status. A missing decoder, denied access or an unreadable drive can stop this test without proving corruption. A clean run does not validate every timestamp, chapter or subtitle. <a href="https://ffmpeg.org/ffmpeg.html">FFmpeg option reference</a>.</p>
+          </section>
+
+          <section class="manual-topic" id="result">
+            <h2>Read the evidence</h2>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Observation</th><th scope="col">Likely next check</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">A trusted original decodes. Its copy differs and fails.</th><td>Make a fresh copy from the trusted source, then compare digests.</td></tr>
+                  <tr><th scope="row">Both copies stop at the same packet.</th><td>Check another original or capture. Record the affected stream and timestamp.</td></tr>
+                  <tr><th scope="row">A full decode works but export stops.</th><td>Check track compatibility, timing, the output encoder and verification messages.</td></tr>
+                  <tr><th scope="row">A one-frame clip will not seek.</th><td>Check duration. Our HQX sample was 0.04 seconds long and had no second frame. It converted successfully.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="plan-note">ClipTurn 2.3.1 on Windows 11 x64 · <a href="assets/samples/preview-and-export-2.3.1.csv" download>49 archive and format tests (CSV)</a>. The notes identify original, prepared and generated samples.</p>
+            <p>If the only surviving file is a damaged AVI, check the <a href="manual.html#avi-recovery">recovered copy option</a>. For specific FFV1 or Indeo 3 errors, ClipTurn can save an MP4 after you approve the warning. A damaged area may freeze or a picture may repeat. Keep the AVI even if the MP4 plays through.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Can I detect a missing ending with a successful decode?</h3><p>A file can end cleanly before the expected scene. Compare the duration and final event with another recording or a known reference.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="video-plays-but-wont-convert.html">Decode versus export</a> · <a href="preserve-family-videos.html">Save an inventory</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+  </body>
+</html>

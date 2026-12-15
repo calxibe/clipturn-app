@@ -1,6 +1,6 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" role="img" aria-labelledby="title desc">
-  <title id="title">ClipTurn - Video Rotator</title>
-  <desc id="desc">ClipTurn poster artwork with the app mark and wordmark</desc>
+  <title id="title">ClipTurn – Video Converter &amp; Rotator</title>
+  <desc id="desc">Rotate. Convert. Verify.</desc>
   <defs>
     <linearGradient id="posterBackground" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#18223f"/>
@@ -47,9 +47,9 @@
         font-size="88" font-weight="600" fill="url(#posterWordmark)" letter-spacing="-2">ClipTurn</text>
   <text x="360" y="826" text-anchor="middle"
         font-family="Segoe UI Variable Text, Segoe UI, system-ui, sans-serif"
-        font-size="23" font-weight="500" fill="#9fb5da" letter-spacing="6">VIDEO ROTATOR</text>
+        font-size="26" font-weight="500" fill="#b6c9ed" letter-spacing="2.5">VIDEO CONVERTER &amp; ROTATOR</text>
   <line x1="210" y1="872" x2="510" y2="872" stroke="#70e1f5" stroke-opacity="0.6" stroke-width="2"/>
   <text x="360" y="934" text-anchor="middle"
         font-family="Segoe UI Variable Text, Segoe UI, system-ui, sans-serif"
-        font-size="28" font-weight="400" fill="#dbe6ff">Rotate video. Keep what matters.</text>
+        font-size="28" font-weight="400" fill="#dbe6ff">Rotate. Convert. Verify.</text>
 </svg>

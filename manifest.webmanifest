@@ -1,7 +1,7 @@
 {
-  "name": "ClipTurn",
+  "name": "ClipTurn – Video Converter & Rotator",
   "short_name": "ClipTurn",
-  "description": "Physical video rotation for Windows 11 and Windows 10.",
+  "description": "Rotate. Convert. Verify. Process videos locally on Windows 11 and Windows 10.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f7f9ff",

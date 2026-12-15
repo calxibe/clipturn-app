@@ -3,6 +3,27 @@
   const navigation = document.querySelector(".site-nav");
   const header = menuButton?.closest(".site-header");
 
+  // Keep the real column headers for assistive technology. On small screens
+  // each wide guide row shows its own labels, drawn from those same headers.
+  document.querySelectorAll(".guide-grid table").forEach((table) => {
+    const columns = table.tHead?.rows[0]?.cells;
+    if (!columns || columns.length < 3) return;
+    const rows = Array.from(table.tBodies[0].rows);
+    if (rows.some(row => row.cells.length !== columns.length)) return;
+    for (const row of rows) {
+      for (const cell of row.cells) {
+        const label = document.createElement("span");
+        label.className = "guide-label";
+        label.setAttribute("aria-hidden", "true");
+        label.textContent = columns[cell.cellIndex].textContent;
+        const value = document.createElement("span");
+        value.append(...cell.childNodes);
+        cell.append(label, value);
+      }
+    }
+    table.classList.add("guide-stack");
+  });
+
   const closeMenu = (returnFocus = false) => {
     if (!menuButton || !navigation) return;
     if (returnFocus && menuButton.getAttribute("aria-expanded") === "true" &&
@@ -76,37 +97,51 @@
   });
 
   const dialog = document.querySelector("#image-lightbox");
-  const dialogImage = dialog?.querySelector("img");
-  const dialogCaption = dialog?.querySelector("figcaption");
-  let lightboxOpener = null;
+  const stage = dialog?.querySelector(".lightbox-stage");
+  const caption = dialog?.querySelector("figcaption");
 
-  const closeLightbox = () => {
-    if (!dialog?.open) return;
-    dialog.close();
-    lightboxOpener?.focus();
-  };
-
-  if (dialog && dialogImage && dialogCaption) {
-    document.querySelectorAll("[data-lightbox]").forEach((trigger) => {
-      trigger.addEventListener("click", (event) => {
-        if (trigger.matches("a")) {
-          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
-          event.preventDefault();
-        }
+  if (dialog && stage && caption) {
+    let opener;
+    let pending;
+    for (const trigger of document.querySelectorAll("[data-lightbox]")) {
+      trigger.addEventListener("click", async (event) => {
+        if (trigger.matches("a") && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) return;
         const preview = trigger.querySelector("img");
-        lightboxOpener = trigger;
-        dialogImage.src = trigger.dataset.lightbox;
-        dialogImage.alt = preview?.alt || trigger.dataset.caption || "ClipTurn screenshot";
-        dialogCaption.textContent = trigger.dataset.caption || dialogImage.alt;
+        if (!preview || !dialog.showModal) return;
+        event.preventDefault();
+        opener = trigger;
+
+        // Size the dialog from the declared original dimensions, even on a cold cache.
+        const width = Number(preview.getAttribute("width")) || preview.naturalWidth || 1452;
+        const height = Number(preview.getAttribute("height")) || preview.naturalHeight || 968;
+        dialog.style.setProperty("--shot-width", width + "px");
+        dialog.style.setProperty("--shot-ratio", width / height);
+        const small = new Image();
+        small.alt = preview.alt || trigger.dataset.caption || "ClipTurn screenshot";
+        small.src = preview.currentSrc || preview.src;
+        stage.replaceChildren(small);
+        caption.textContent = trigger.dataset.caption || small.alt;
         dialog.showModal();
-        dialog.focus({ preventScroll: true });
+
+        // Keep the preview visible while decoding. A previous request may finish after a new click.
+        const full = new Image();
+        pending = full;
+        full.alt = small.alt;
+        full.src = trigger.dataset.lightbox;
+        try {
+          await full.decode();
+          if (pending === full && dialog.open) stage.replaceChildren(full);
+        } catch {
+          if (pending === full && dialog.open) caption.textContent += " Full-size image unavailable.";
+        }
       });
-    });
-
-    dialog.addEventListener("click", closeLightbox);
-
+    }
+    dialog.addEventListener("click", () => dialog.close());
     dialog.addEventListener("close", () => {
-      dialogImage.removeAttribute("src");
+      if (dialog.open) return;
+      pending = null;
+      stage.replaceChildren();
+      opener?.focus({ preventScroll: true });
     });
   }
 })();

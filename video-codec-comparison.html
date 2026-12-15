@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>H.264 vs H.265 vs AV1 vs VP9 in 24 real exports</title>
+    <meta
+      name="description"
+      content="Compare 24 exports across three scenes and two bitrate settings. Inspect matched frames, actual file sizes, elapsed times and quality scores."
+    />
+    <link rel="canonical" href="https://clipturn.app/video-codec-comparison.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="H.264 vs H.265 vs AV1 vs VP9 in 24 real exports" />
+    <meta
+      property="og:description"
+      content="Compare 24 exports across three scenes and two bitrate settings. Inspect matched frames, actual file sizes, elapsed times and quality scores."
+    />
+    <meta property="og:url" content="https://clipturn.app/video-codec-comparison.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="H.264 vs H.265 vs AV1 vs VP9 in 24 real exports" />
+    <meta name="twitter:description" content="Compare 24 exports across three scenes and two bitrate settings. Inspect matched frames, actual file sizes, elapsed times and quality scores." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "H.264 vs H.265 vs AV1 vs VP9 in 24 real exports",
+                "item": "https://clipturn.app/video-codec-comparison.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "H.264 vs H.265 vs AV1 vs VP9 in 24 real exports",
+            "description": "Compare 24 exports across three scenes and two bitrate settings. Inspect matched frames, actual file sizes, elapsed times and quality scores.",
+            "url": "https://clipturn.app/video-codec-comparison.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Codecs & quality"
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to repeat the test",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Download a source",
+                "text": "For every trial, reopen the same source. Choose No rotation and Re-encode video and audio. Select a target codec and enter 900 or 1800 kb/s. Leave height and FPS unchanged."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Compare like frames",
+                "text": "Confirm 120 frames in order. We checked timestamps to within 0.51 ms of the 24 fps grid to allow WebM rounding, then aligned by frame index for scoring."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Check the output",
+                "text": "Measure the file bytes and compare the same region. Test in the intended player and inspect the final second."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which codec won the test?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The choice depends on the constraint. For the fjord at 900 kb/s, AV1 had the highest VMAF, VP9 had the smallest file and HEVC completed fastest on this test PC."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why is a requested bitrate different from file size divided by time?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Encoder rate control, frame complexity and container overhead affect the output. Short clips give the encoder little time to approach an average."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">H.264 vs H.265 vs AV1 vs VP9 in 24 real exports</h1>
+          <p>AV1 made the smallest file in our static text test and the largest file on the moving pattern at 900 kb/s. Try the same codec on another scene before settling on a preset.</p>
+          <div class="topic-links"><a href="#compare">Compare the same frame</a> <a href="#trials">All 24 files and results</a><a href="guides.html?category=quality#library">Codecs &amp; quality</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#compare">Compare the same frame</a></li>
+              <li><a href="#trials">All 24 files and results</a></li>
+              <li><a href="#read">What the numbers reveal</a></li>
+              <li><a href="#method">How to repeat the test</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="compare">
+            <h2>Compare the same frame</h2>
+            <figure class="lab-view" data-frame-compare="[{&quot;name&quot;:&quot;Fjord&quot;,&quot;label&quot;:&quot;Source&quot;,&quot;img&quot;:&quot;source-h264-0&quot;,&quot;options&quot;:[[&quot;H.264 · 900 kb/s&quot;,&quot;encode-h264-1&quot;,&quot;VMAF 94.32 · 566,631 bytes · 1.21 s&quot;],[&quot;HEVC · 900 kb/s&quot;,&quot;encode-hevc-1&quot;,&quot;VMAF 94.45 · 556,271 bytes · 1.086 s&quot;],[&quot;AV1 · 900 kb/s&quot;,&quot;encode-av1-1&quot;,&quot;VMAF 95.80 · 532,599 bytes · 3.848 s&quot;],[&quot;VP9 · 900 kb/s&quot;,&quot;reference-900-vp9&quot;,&quot;VMAF 93.62 · 483,449 bytes · 4.541 s&quot;],[&quot;H.264 · 1800 kb/s&quot;,&quot;reference-1800-h264&quot;,&quot;VMAF 97.22 · 1,081,451 bytes · 1.104 s&quot;],[&quot;HEVC · 1800 kb/s&quot;,&quot;reference-1800-hevc&quot;,&quot;VMAF 96.80 · 1,098,881 bytes · 1.139 s&quot;],[&quot;AV1 · 1800 kb/s&quot;,&quot;reference-1800-av1&quot;,&quot;VMAF 97.14 · 1,044,172 bytes · 4.811 s&quot;],[&quot;VP9 · 1800 kb/s&quot;,&quot;reference-1800-vp9&quot;,&quot;VMAF 95.74 · 866,313 bytes · 4.849 s&quot;]]},{&quot;name&quot;:&quot;Small text&quot;,&quot;label&quot;:&quot;Source&quot;,&quot;img&quot;:&quot;text&quot;,&quot;options&quot;:[[&quot;H.264 · 900 kb/s&quot;,&quot;text-900-h264&quot;,&quot;VMAF 97.25 · 112,691 bytes · 1.006 s&quot;],[&quot;HEVC · 900 kb/s&quot;,&quot;text-900-hevc&quot;,&quot;VMAF 96.87 · 145,619 bytes · 1.002 s&quot;],[&quot;AV1 · 900 kb/s&quot;,&quot;text-900-av1&quot;,&quot;VMAF 97.43 · 45,147 bytes · 1.611 s&quot;],[&quot;VP9 · 900 kb/s&quot;,&quot;text-900-vp9&quot;,&quot;VMAF 97.34 · 91,449 bytes · 1.604 s&quot;],[&quot;H.264 · 1800 kb/s&quot;,&quot;text-1800-h264&quot;,&quot;VMAF 97.49 · 108,349 bytes · 1.006 s&quot;],[&quot;HEVC · 1800 kb/s&quot;,&quot;text-1800-hevc&quot;,&quot;VMAF 97.10 · 152,038 bytes · 1.001 s&quot;],[&quot;AV1 · 1800 kb/s&quot;,&quot;text-1800-av1&quot;,&quot;VMAF 97.43 · 45,241 bytes · 1.611 s&quot;],[&quot;VP9 · 1800 kb/s&quot;,&quot;text-1800-vp9&quot;,&quot;VMAF 97.34 · 91,998 bytes · 1.791 s&quot;]]},{&quot;name&quot;:&quot;Moving pattern&quot;,&quot;label&quot;:&quot;Source&quot;,&quot;img&quot;:&quot;motion&quot;,&quot;options&quot;:[[&quot;H.264 · 900 kb/s&quot;,&quot;motion-900-h264&quot;,&quot;VMAF 99.94 · 709,315 bytes · 1.158 s&quot;],[&quot;HEVC · 900 kb/s&quot;,&quot;motion-900-hevc&quot;,&quot;VMAF 99.97 · 697,818 bytes · 1.148 s&quot;],[&quot;AV1 · 900 kb/s&quot;,&quot;motion-900-av1&quot;,&quot;VMAF 99.98 · 1,156,163 bytes · 4.569 s&quot;],[&quot;VP9 · 900 kb/s&quot;,&quot;motion-900-vp9&quot;,&quot;VMAF 99.87 · 457,590 bytes · 3.088 s&quot;],[&quot;H.264 · 1800 kb/s&quot;,&quot;motion-1800-h264&quot;,&quot;VMAF 99.98 · 1,438,376 bytes · 1.189 s&quot;],[&quot;HEVC · 1800 kb/s&quot;,&quot;motion-1800-hevc&quot;,&quot;VMAF 99.97 · 1,429,334 bytes · 1.134 s&quot;],[&quot;AV1 · 1800 kb/s&quot;,&quot;motion-1800-av1&quot;,&quot;VMAF 99.98 · 2,094,393 bytes · 5.245 s&quot;],[&quot;VP9 · 1800 kb/s&quot;,&quot;motion-1800-vp9&quot;,&quot;VMAF 99.97 · 722,372 bytes · 3.216 s&quot;]]}]">
+              <div class="lab-controls" hidden>
+                <label>Scene<select data-scene></select></label>
+                <label>Left<select data-baseline></select></label>
+                <label>Right<select data-version></select></label>
+                <label>Detail<select data-zoom><option value="50 50 1">Full frame</option><option value="50 50 3">Centre ×3</option><option value="22 45 3">Left ×3</option><option value="76 70 3">Right ×3</option><option value="42 88 4">Bottom ×4</option></select></label>
+              </div>
+              <div class="lab-labels"><span data-origin>Source</span><span data-choice>H.264 · 900 kb/s</span></div>
+              <div class="lab-picture">
+                <img width="960" height="540" src="assets/quality/source-h264-0.png" alt="Source frame from the selected scene. The right half shows the same frame after encoding." decoding="async" />
+                <div class="lab-mask"><img width="960" height="540" src="assets/quality/encode-h264-1.png" alt="Processed version of the same frame" decoding="async" /></div>
+                <span class="lab-line" aria-hidden="true"></span>
+                <input hidden type="range" aria-label="Compare images. Move right to show more of the left image" min="0" max="100" value="50" />
+              </div>
+              <figcaption><span class="lab-readout" aria-live="polite">VMAF 94.32 · 566,631 bytes · 1.21 s</span>
+                <span class="lab-files"><a data-left href="assets/quality/source-h264-0.png">Left frame</a><a data-right href="assets/quality/encode-h264-1.png">Right frame</a></span>
+              </figcaption>
+              <p class="plan-note lab-help" hidden>Drag the divider or use the arrow keys. Choose a detail for a closer look.</p>
+            </figure>
+            <p>Choose a codec on each side to compare exports directly. Both scores always use the original as the reference. The divider shows frame 60 at 2.5 seconds. Compare the sail’s edge, the small type at the bottom of the chart and the moving colour boundaries. The chart and motion pattern are synthetic tests.</p>
+          </section>
+
+          <section class="manual-topic" id="trials">
+            <h2>All 24 files and results</h2>
+            <p>Download the sources for <a href="assets/samples/fjord-upright.mp4" download>Fjord</a>, <a href="assets/quality/text.mp4" download>small text</a> and <a href="assets/quality/motion.mp4" download>motion</a>. Each is a five-second silent H.264 video at 960 × 540 and 24 fps. Select a codec below to download that export. MP4 holds H.264, HEVC and AV1. VP9 uses WebM.</p>
+            <p><a href="assets/quality/codec-trials.csv" download>Download all measurements and file hashes (CSV)</a> including SSIM and PSNR.</p>
+            <h3>Fjord · moving water and gradients</h3><div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Output</th><th scope="col">Requested</th><th scope="col">Actual size</th><th scope="col">Job time</th><th scope="col">VMAF</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-1.mp4" download>H.264</a></th><td>900 kb/s</td><td>566.6 kB</td><td>1.21 s</td><td>94.32</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-hevc-1.mp4" download>HEVC</a></th><td>900 kb/s</td><td>556.3 kB</td><td>1.086 s</td><td>94.45</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-av1-1.mp4" download>AV1</a></th><td>900 kb/s</td><td>532.6 kB</td><td>3.848 s</td><td>95.80</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/reference-900-vp9.webm" download>VP9</a></th><td>900 kb/s</td><td>483.4 kB</td><td>4.541 s</td><td>93.62</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/reference-1800-h264.mp4" download>H.264</a></th><td>1800 kb/s</td><td>1.08 MB</td><td>1.104 s</td><td>97.22</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/reference-1800-hevc.mp4" download>HEVC</a></th><td>1800 kb/s</td><td>1.10 MB</td><td>1.139 s</td><td>96.80</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/reference-1800-av1.mp4" download>AV1</a></th><td>1800 kb/s</td><td>1.04 MB</td><td>4.811 s</td><td>97.14</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/reference-1800-vp9.webm" download>VP9</a></th><td>1800 kb/s</td><td>866.3 kB</td><td>4.849 s</td><td>95.74</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Static text · small type and separators</h3><div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Output</th><th scope="col">Requested</th><th scope="col">Actual size</th><th scope="col">Job time</th><th scope="col">VMAF</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/quality/text-900-h264.mp4" download>H.264</a></th><td>900 kb/s</td><td>112.7 kB</td><td>1.006 s</td><td>97.25</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-900-hevc.mp4" download>HEVC</a></th><td>900 kb/s</td><td>145.6 kB</td><td>1.002 s</td><td>96.87</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-900-av1.mp4" download>AV1</a></th><td>900 kb/s</td><td>45.1 kB</td><td>1.611 s</td><td>97.43</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-900-vp9.webm" download>VP9</a></th><td>900 kb/s</td><td>91.4 kB</td><td>1.604 s</td><td>97.34</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-1800-h264.mp4" download>H.264</a></th><td>1800 kb/s</td><td>108.3 kB</td><td>1.006 s</td><td>97.49</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-1800-hevc.mp4" download>HEVC</a></th><td>1800 kb/s</td><td>152.0 kB</td><td>1.001 s</td><td>97.10</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-1800-av1.mp4" download>AV1</a></th><td>1800 kb/s</td><td>45.2 kB</td><td>1.611 s</td><td>97.43</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/text-1800-vp9.webm" download>VP9</a></th><td>1800 kb/s</td><td>92.0 kB</td><td>1.791 s</td><td>97.34</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Fast motion · scrolling test pattern</h3><div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Output</th><th scope="col">Requested</th><th scope="col">Actual size</th><th scope="col">Job time</th><th scope="col">VMAF</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/quality/motion-900-h264.mp4" download>H.264</a></th><td>900 kb/s</td><td>709.3 kB</td><td>1.158 s</td><td>99.94</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-900-hevc.mp4" download>HEVC</a></th><td>900 kb/s</td><td>697.8 kB</td><td>1.148 s</td><td>99.97</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-900-av1.mp4" download>AV1</a></th><td>900 kb/s</td><td>1.16 MB</td><td>4.569 s</td><td>99.98</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-900-vp9.webm" download>VP9</a></th><td>900 kb/s</td><td>457.6 kB</td><td>3.088 s</td><td>99.87</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-1800-h264.mp4" download>H.264</a></th><td>1800 kb/s</td><td>1.44 MB</td><td>1.189 s</td><td>99.98</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-1800-hevc.mp4" download>HEVC</a></th><td>1800 kb/s</td><td>1.43 MB</td><td>1.134 s</td><td>99.97</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-1800-av1.mp4" download>AV1</a></th><td>1800 kb/s</td><td>2.09 MB</td><td>5.245 s</td><td>99.98</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/motion-1800-vp9.webm" download>VP9</a></th><td>1800 kb/s</td><td>722.4 kB</td><td>3.216 s</td><td>99.97</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="read">
+            <h2>What the numbers reveal</h2>
+            <ul class="manual-check-list">
+              <li><strong>File size changed the comparison.</strong> At 900 kb/s, AV1 produced 45,147 bytes on the static chart and 1,156,163 bytes on the moving pattern. VP9 produced 457,590 bytes on that same pattern. The requested rates match. The output sizes differ.</li>
+              <li><strong>Scores can bunch together.</strong> On the moving pattern at 900 kb/s, all VMAF scores exceeded 99.8, yet PSNR ranged from 36.13 to 41.25 dB. Look at the actual edges and motion.</li>
+              <li><strong>Time depends on the encoder.</strong> On the fjord clip at 900 kb/s, AV1 scored 95.80 in 3.848 s. H.264 scored 94.32 in 1.210 s. Test playback support before deciding whether the difference matters to you.</li>
+            </ul>
+          </section>
+
+          <section class="manual-topic" id="method">
+            <h2>How to repeat the test</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Download a source</h3><p>For every trial, reopen the same source. Choose No rotation and Re-encode video and audio. Select a target codec and enter 900 or 1800 kb/s. Leave height and FPS unchanged.</p></div></li>
+              <li><div><h3>Compare like frames</h3><p>Confirm 120 frames in order. We checked timestamps to within 0.51 ms of the 24 fps grid to allow WebM rounding, then aligned by frame index for scoring.</p></div></li>
+              <li><div><h3>Check the output</h3><p>Measure the file bytes and compare the same region. Test in the intended player and inspect the final second.</p></div></li>
+            </ol>
+            <p>We ran ClipTurn 2.3.1 on Windows 11 x64 with a Core Ultra 9 285K and a GeForce RTX 5080. Each time covers one run including startup, processing, verification and saving. H.264 and HEVC used NVENC on the GPU. AV1 and VP9 ran on the CPU using libaom and libvpx respectively. Timings describe this setup only.</p>
+            <p>We used FFmpeg 6.1.1 and <a href="https://ffmpeg.org/ffmpeg-filters.html#libvmaf">libvmaf</a> with model vmaf_v0.6.1, pooling all 120 frames at native resolution. VMAF estimates perceived similarity. SSIM compares local structure. PSNR reports signal error in decibels. Higher is generally closer for the same source. None is a percentage of quality retained.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Which codec won the test?</h3><p>The choice depends on the constraint. For the fjord at 900 kb/s, AV1 had the highest VMAF, VP9 had the smallest file and HEVC completed fastest on this test PC.</p>
+            <h3>Why is a requested bitrate different from file size divided by time?</h3><p>Encoder rate control, frame complexity and container overhead affect the output. Short clips give the encoder little time to approach an average.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="legacy-video-to-mp4.html?source=mjpeg#compare">Six legacy formats</a> · <a href="video-quality-experiment.html">What ten saves do</a> · <a href="video-archive-formats.html">Compare all seven profiles</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+    <script src="comparison.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AVI, WMV, MPEG and 3GP to MP4 before and after</title>
+    <meta
+      name="description"
+      content="Compare size and picture quality in 18 MP4 exports and seven archive tests. Zoom into matching frames and download the test clips and scores."
+    />
+    <link rel="canonical" href="https://clipturn.app/legacy-video-to-mp4.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="AVI, WMV, MPEG and 3GP to MP4 before and after" />
+    <meta
+      property="og:description"
+      content="Compare size and picture quality in 18 MP4 exports and seven archive tests. Zoom into matching frames and download the test clips and scores."
+    />
+    <meta property="og:url" content="https://clipturn.app/legacy-video-to-mp4.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AVI, WMV, MPEG and 3GP to MP4 before and after" />
+    <meta name="twitter:description" content="Compare size and picture quality in 18 MP4 exports and seven archive tests. Zoom into matching frames and download the test clips and scores." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "AVI, WMV, MPEG and 3GP to MP4 before and after",
+                "item": "https://clipturn.app/legacy-video-to-mp4.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "AVI, WMV, MPEG and 3GP to MP4 before and after",
+            "description": "Compare size and picture quality in 18 MP4 exports and seven archive tests. Zoom into matching frames and download the test clips and scores.",
+            "url": "https://clipturn.app/legacy-video-to-mp4.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Legacy video formats",
+            "image": "https://clipturn.app/assets/quality/legacy/bees-mjpeg-75.png"
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to repeat the test",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Download one input",
+                "text": "Choose the linked file in the first column. The six clips use the same six seconds of camera footage, with no audio. We prepared each legacy file for this test."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Export from the legacy file each time",
+                "text": "In Convert, choose No rotation, MP4 · H.264 + AAC and Re-encode video and audio. Keep the original dimensions and frame rate. Leave video bitrate and target size at zero. Try Standard, High quality and Smaller file separately."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Check the timeline",
+                "text": "Decode both videos. Subtract each first timestamp and check for 150 frames spaced 40 ms apart. Our MPEG files started at 0.54 seconds. Matching raw timestamps would have compared different moments."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Measure against the input",
+                "text": "We compared native decoded frames in the same pixel format and range with FFmpeg 6.1.1. We used the whole clip for SSIM and PSNR. The file sizes include the container."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Why does one AVI shrink while the other grows?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Motion JPEG stores each picture separately. Our DivX file was already much smaller and used information from earlier pictures. The same H.264 setting needed more space than that DivX file to encode the detail it received."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does a bigger MP4 improve an old recording?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An encoder can spend extra space preserving blur and blocks already present in the source. Compare the 3GP at 3 seconds. Even the largest MP4 still has 176 × 144 pixels. Keep the original for future work."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does a verified export have identical pixels?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Verification checks the requested conversion and the complete video stream. A lossy encoder can pass those checks and still change pixels. That is why we also measured each frame against its input."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">AVI, WMV, MPEG and 3GP to MP4 before and after</h1>
+          <p>One AVI shrank by 71%. Another grew by 31% with the same MP4 settings. Compare six legacy files at three quality levels and see what the extra bytes buy.</p>
+          <div class="topic-links"><a href="#compare">Compare frames</a> <a href="#results">18 controlled exports</a> <a href="#archive">7 archive files</a> <a href="guides.html?category=old#library">Legacy video formats</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#compare">Compare before and after</a></li>
+              <li><a href="#results">File sizes and quality scores</a></li>
+              <li><a href="#archive">Seven archive files with audio</a></li>
+              <li><a href="#choose">Which setting should I use?</a></li>
+              <li><a href="#method">How to repeat the test</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="compare">
+            <h2>Compare before and after</h2>
+            <figure class="lab-view legacy-study" data-frame-compare="[{&quot;id&quot;:&quot;mjpeg&quot;,&quot;name&quot;:&quot;AVI · MJPEG&quot;,&quot;label&quot;:&quot;AVI · MJPEG&quot;,&quot;img&quot;:&quot;legacy/bees-mjpeg&quot;,&quot;file&quot;:&quot;legacy/bees-mjpeg.avi&quot;,&quot;width&quot;:640,&quot;height&quot;:480,&quot;bytes&quot;:9636998,&quot;options&quot;:[[&quot;MP4 · Standard&quot;,&quot;legacy/bees-mjpeg-standard&quot;,&quot;SSIM 0.9885 · PSNR 41.74 dB&quot;,2771679],[&quot;MP4 · High quality&quot;,&quot;legacy/bees-mjpeg-high&quot;,&quot;SSIM 0.9930 · PSNR 44.71 dB&quot;,4730738],[&quot;MP4 · Smaller file&quot;,&quot;legacy/bees-mjpeg-compact&quot;,&quot;SSIM 0.9775 · PSNR 37.74 dB&quot;,928751]]},{&quot;id&quot;:&quot;divx&quot;,&quot;name&quot;:&quot;AVI · DivX&quot;,&quot;label&quot;:&quot;AVI · DivX&quot;,&quot;img&quot;:&quot;legacy/bees-divx&quot;,&quot;file&quot;:&quot;legacy/bees-divx.avi&quot;,&quot;width&quot;:640,&quot;height&quot;:480,&quot;bytes&quot;:1484708,&quot;options&quot;:[[&quot;MP4 · Standard&quot;,&quot;legacy/bees-divx-standard&quot;,&quot;SSIM 0.9907 · PSNR 42.82 dB&quot;,1950372],[&quot;MP4 · High quality&quot;,&quot;legacy/bees-divx-high&quot;,&quot;SSIM 0.9944 · PSNR 45.68 dB&quot;,3066477],[&quot;MP4 · Smaller file&quot;,&quot;legacy/bees-divx-compact&quot;,&quot;SSIM 0.9801 · PSNR 38.62 dB&quot;,776782]]},{&quot;id&quot;:&quot;wmv&quot;,&quot;name&quot;:&quot;WMV · WMV2&quot;,&quot;label&quot;:&quot;WMV · WMV2&quot;,&quot;img&quot;:&quot;legacy/bees-wmv&quot;,&quot;file&quot;:&quot;legacy/bees-wmv.wmv&quot;,&quot;width&quot;:640,&quot;height&quot;:480,&quot;bytes&quot;:915961,&quot;options&quot;:[[&quot;MP4 · Standard&quot;,&quot;legacy/bees-wmv-standard&quot;,&quot;SSIM 0.9907 · PSNR 42.92 dB&quot;,1919142],[&quot;MP4 · High quality&quot;,&quot;legacy/bees-wmv-high&quot;,&quot;SSIM 0.9944 · PSNR 45.76 dB&quot;,2824745],[&quot;MP4 · Smaller file&quot;,&quot;legacy/bees-wmv-compact&quot;,&quot;SSIM 0.9801 · PSNR 38.65 dB&quot;,895115]]},{&quot;id&quot;:&quot;mpeg1&quot;,&quot;name&quot;:&quot;MPEG-1&quot;,&quot;label&quot;:&quot;MPEG-1&quot;,&quot;img&quot;:&quot;legacy/bees-mpeg1&quot;,&quot;file&quot;:&quot;legacy/bees-mpeg1.mpg&quot;,&quot;width&quot;:352,&quot;height&quot;:288,&quot;bytes&quot;:1067008,&quot;options&quot;:[[&quot;MP4 · Standard&quot;,&quot;legacy/bees-mpeg1-standard&quot;,&quot;SSIM 0.9881 · PSNR 41.00 dB&quot;,1524982],[&quot;MP4 · High quality&quot;,&quot;legacy/bees-mpeg1-high&quot;,&quot;SSIM 0.9935 · PSNR 44.22 dB&quot;,2219417],[&quot;MP4 · Smaller file&quot;,&quot;legacy/bees-mpeg1-compact&quot;,&quot;SSIM 0.9712 · PSNR 36.08 dB&quot;,648715]]},{&quot;id&quot;:&quot;mpeg2&quot;,&quot;name&quot;:&quot;MPEG-2&quot;,&quot;label&quot;:&quot;MPEG-2&quot;,&quot;img&quot;:&quot;legacy/bees-mpeg2&quot;,&quot;file&quot;:&quot;legacy/bees-mpeg2.mpg&quot;,&quot;width&quot;:640,&quot;height&quot;:480,&quot;bytes&quot;:3192832,&quot;options&quot;:[[&quot;MP4 · Standard&quot;,&quot;legacy/bees-mpeg2-standard&quot;,&quot;SSIM 0.9888 · PSNR 42.30 dB&quot;,2368527],[&quot;MP4 · High quality&quot;,&quot;legacy/bees-mpeg2-high&quot;,&quot;SSIM 0.9931 · PSNR 45.14 dB&quot;,3999656],[&quot;MP4 · Smaller file&quot;,&quot;legacy/bees-mpeg2-compact&quot;,&quot;SSIM 0.9768 · PSNR 38.22 dB&quot;,828468]]},{&quot;id&quot;:&quot;3gp&quot;,&quot;name&quot;:&quot;3GP · H.263&quot;,&quot;label&quot;:&quot;3GP · H.263&quot;,&quot;img&quot;:&quot;legacy/bees-3gp&quot;,&quot;file&quot;:&quot;legacy/bees-3gp.3gp&quot;,&quot;width&quot;:176,&quot;height&quot;:144,&quot;bytes&quot;:202863,&quot;options&quot;:[[&quot;MP4 · Standard&quot;,&quot;legacy/bees-3gp-standard&quot;,&quot;SSIM 0.9893 · PSNR 40.35 dB&quot;,379166],[&quot;MP4 · High quality&quot;,&quot;legacy/bees-3gp-high&quot;,&quot;SSIM 0.9944 · PSNR 43.71 dB&quot;,521900],[&quot;MP4 · Smaller file&quot;,&quot;legacy/bees-3gp-compact&quot;,&quot;SSIM 0.9722 · PSNR 35.15 dB&quot;,191139]]}]">
+              <div class="lab-controls" hidden>
+                <label>Source<select data-scene></select></label>
+                <label>MP4 quality<select data-version></select></label>
+                <label>Time<select data-moment><option value="25">1 second</option><option value="75" selected>3 seconds</option><option value="125">5 seconds</option></select></label>
+                <label>Detail<select data-zoom><option value="50 50 1">Full frame</option><option value="54 25 3">Top ×3</option><option value="50 50 3">Centre ×3</option><option value="26 44 4">Left ×4</option><option value="74 56 4">Right ×4</option></select></label>
+              </div>
+              <div class="lab-body">
+                <div>
+                  <div class="lab-labels"><span data-origin>AVI · MJPEG</span><span data-choice>MP4 · Standard</span></div>
+                  <div class="lab-picture">
+                    <img width="640" height="480" src="assets/quality/legacy/bees-mjpeg-75.png" alt="Bee on purple flowers in the Motion JPEG input" decoding="async" />
+                    <div class="lab-mask"><img width="640" height="480" src="assets/quality/legacy/bees-mjpeg-standard-75.png" alt="Same frame in the Standard MP4" decoding="async" /></div>
+                    <span class="lab-line" aria-hidden="true"></span>
+                    <input hidden type="range" aria-label="Move right to reveal the input or left to reveal the MP4" min="0" max="100" value="50" />
+                  </div>
+                </div>
+                <div class="lab-breakdown" data-sizes aria-live="polite" aria-atomic="true">
+                  <strong data-difference>71.2% smaller</strong>
+                  <div data-size>Input<span>9,636,998 bytes</span><i style="width:100%" aria-hidden="true"></i></div>
+                  <div data-size>MP4<span>2,771,679 bytes</span><i style="width:28.76%" aria-hidden="true"></i></div>
+                  <span class="lab-readout">SSIM 0.9885 · PSNR 41.74 dB</span>
+                  <span data-resolution>640 × 480 · 25 fps</span>
+                  <span class="lab-files"><a data-original-file href="assets/quality/legacy/bees-mjpeg.avi" download>Get input</a><a data-mp4-file href="assets/quality/legacy/bees-mjpeg-standard.mp4" download>Get MP4</a></span>
+                </div>
+              </div>
+              <figcaption>Scores cover all 150 frames. <span class="lab-files"><a data-left href="assets/quality/legacy/bees-mjpeg-75.png">Input PNG</a><a data-right href="assets/quality/legacy/bees-mjpeg-standard-75.png">MP4 PNG</a></span></figcaption>
+              <p class="plan-note lab-help" hidden>Drag the divider or use the arrow keys. Try 3GP at 3 seconds with Smaller file and Top ×3. Look at the edges of the wings and the petals.</p>
+            </figure>
+            <p>We made these six silent test files from one <a href="#method">camera recording</a>. Each comparison starts with the selected legacy file. The MP4 keeps its resolution. Zoom enlarges the pixels on both sides.</p>
+          </section>
+          <section class="manual-topic" id="results">
+            <h2>File sizes and quality scores</h2>
+            <p>Choose a source or a size to download that file. Percentages show the change in total bytes. A minus sign means a smaller file. One MB is 1,000,000 bytes.</p>
+            <div class="manual-table-wrap guide-grid legacy-results" tabindex="0" role="region" aria-label="File sizes and SSIM for six legacy inputs and 18 MP4 files">
+              <table>
+                <thead><tr><th scope="col">Input</th><th scope="col">Standard</th><th scope="col">High quality</th><th scope="col">Smaller file</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/quality/legacy/bees-mjpeg.avi" aria-label="Download AVI · MJPEG source" download>AVI · MJPEG</a><span>640 × 480</span><span>9.637 MB</span></th><td><a href="assets/quality/legacy/bees-mjpeg-standard.mp4" aria-label="Download AVI · MJPEG as MP4 · Standard · 2.772 MB" download>2.772 MB</a><span>-71.2%</span><span>SSIM 0.9885</span></td><td><a href="assets/quality/legacy/bees-mjpeg-high.mp4" aria-label="Download AVI · MJPEG as MP4 · High quality · 4.731 MB" download>4.731 MB</a><span>-50.9%</span><span>SSIM 0.9930</span></td><td><a href="assets/quality/legacy/bees-mjpeg-compact.mp4" aria-label="Download AVI · MJPEG as MP4 · Smaller file · 0.929 MB" download>0.929 MB</a><span>-90.4%</span><span>SSIM 0.9775</span></td></tr>
+                  <tr><th scope="row"><a href="assets/quality/legacy/bees-divx.avi" aria-label="Download AVI · DivX source" download>AVI · DivX</a><span>640 × 480</span><span>1.485 MB</span></th><td><a href="assets/quality/legacy/bees-divx-standard.mp4" aria-label="Download AVI · DivX as MP4 · Standard · 1.950 MB" download>1.950 MB</a><span>+31.4%</span><span>SSIM 0.9907</span></td><td><a href="assets/quality/legacy/bees-divx-high.mp4" aria-label="Download AVI · DivX as MP4 · High quality · 3.066 MB" download>3.066 MB</a><span>+106.5%</span><span>SSIM 0.9944</span></td><td><a href="assets/quality/legacy/bees-divx-compact.mp4" aria-label="Download AVI · DivX as MP4 · Smaller file · 0.777 MB" download>0.777 MB</a><span>-47.7%</span><span>SSIM 0.9801</span></td></tr>
+                  <tr><th scope="row"><a href="assets/quality/legacy/bees-wmv.wmv" aria-label="Download WMV · WMV2 source" download>WMV · WMV2</a><span>640 × 480</span><span>0.916 MB</span></th><td><a href="assets/quality/legacy/bees-wmv-standard.mp4" aria-label="Download WMV · WMV2 as MP4 · Standard · 1.919 MB" download>1.919 MB</a><span>+109.5%</span><span>SSIM 0.9907</span></td><td><a href="assets/quality/legacy/bees-wmv-high.mp4" aria-label="Download WMV · WMV2 as MP4 · High quality · 2.825 MB" download>2.825 MB</a><span>+208.4%</span><span>SSIM 0.9944</span></td><td><a href="assets/quality/legacy/bees-wmv-compact.mp4" aria-label="Download WMV · WMV2 as MP4 · Smaller file · 0.895 MB" download>0.895 MB</a><span>-2.3%</span><span>SSIM 0.9801</span></td></tr>
+                  <tr><th scope="row"><a href="assets/quality/legacy/bees-mpeg1.mpg" aria-label="Download MPEG-1 source" download>MPEG-1</a><span>352 × 288</span><span>1.067 MB</span></th><td><a href="assets/quality/legacy/bees-mpeg1-standard.mp4" aria-label="Download MPEG-1 as MP4 · Standard · 1.525 MB" download>1.525 MB</a><span>+42.9%</span><span>SSIM 0.9881</span></td><td><a href="assets/quality/legacy/bees-mpeg1-high.mp4" aria-label="Download MPEG-1 as MP4 · High quality · 2.219 MB" download>2.219 MB</a><span>+108.0%</span><span>SSIM 0.9935</span></td><td><a href="assets/quality/legacy/bees-mpeg1-compact.mp4" aria-label="Download MPEG-1 as MP4 · Smaller file · 0.649 MB" download>0.649 MB</a><span>-39.2%</span><span>SSIM 0.9712</span></td></tr>
+                  <tr><th scope="row"><a href="assets/quality/legacy/bees-mpeg2.mpg" aria-label="Download MPEG-2 source" download>MPEG-2</a><span>640 × 480</span><span>3.193 MB</span></th><td><a href="assets/quality/legacy/bees-mpeg2-standard.mp4" aria-label="Download MPEG-2 as MP4 · Standard · 2.369 MB" download>2.369 MB</a><span>-25.8%</span><span>SSIM 0.9888</span></td><td><a href="assets/quality/legacy/bees-mpeg2-high.mp4" aria-label="Download MPEG-2 as MP4 · High quality · 4.000 MB" download>4.000 MB</a><span>+25.3%</span><span>SSIM 0.9931</span></td><td><a href="assets/quality/legacy/bees-mpeg2-compact.mp4" aria-label="Download MPEG-2 as MP4 · Smaller file · 0.828 MB" download>0.828 MB</a><span>-74.1%</span><span>SSIM 0.9768</span></td></tr>
+                  <tr><th scope="row"><a href="assets/quality/legacy/bees-3gp.3gp" aria-label="Download 3GP · H.263 source" download>3GP · H.263</a><span>176 × 144</span><span>0.203 MB</span></th><td><a href="assets/quality/legacy/bees-3gp-standard.mp4" aria-label="Download 3GP · H.263 as MP4 · Standard · 0.379 MB" download>0.379 MB</a><span>+86.9%</span><span>SSIM 0.9893</span></td><td><a href="assets/quality/legacy/bees-3gp-high.mp4" aria-label="Download 3GP · H.263 as MP4 · High quality · 0.522 MB" download>0.522 MB</a><span>+157.3%</span><span>SSIM 0.9944</span></td><td><a href="assets/quality/legacy/bees-3gp-compact.mp4" aria-label="Download 3GP · H.263 as MP4 · Smaller file · 0.191 MB" download>0.191 MB</a><span>-5.8%</span><span>SSIM 0.9722</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Compare scores within a row.</strong> <a href="https://ffmpeg.org/ffmpeg-filters.html#ssim">SSIM</a> measures similarity in image structure. A score closer to 1 indicates a closer match. Higher <a href="https://ffmpeg.org/ffmpeg-filters.html#psnr">PSNR</a> in dB means less pixel error. Neither tells you how sharp the input looked.</p>
+            <p><a href="assets/quality/legacy/results.csv" download>All sizes, scores and SHA-256 hashes (CSV)</a> · <a href="assets/quality/legacy/frames.csv" download>2,700 frame measurements (CSV)</a></p>
+          </section>
+          <section class="manual-topic" id="archive">
+            <h2>Seven archive files with audio</h2>
+            <p>We also ran seven unmodified files from the <a href="https://samples.ffmpeg.org/">FFmpeg sample archive</a> through ClipTurn using Standard quality and H.264 + AAC. Five passed verification. These clips have different scenes, lengths and soundtracks. Compare each row with its own input.</p>
+            <div class="manual-table-wrap guide-grid legacy-results" tabindex="0" role="region" aria-label="Verified conversions of original archive files">
+              <table>
+                <thead><tr><th scope="col">Archive file</th><th scope="col">Input bytes</th><th scope="col">MP4 bytes</th><th scope="col">Change</th><th scope="col">SSIM</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">AVI · Cinepak + PCM<span>lisa.avi</span></th><td>633,352</td><td>110,839</td><td>-82.5%</td><td>0.9868</td></tr>
+                  <tr><th scope="row">WMV · WMV2 + WMA<span>beeattraction.wmv</span></th><td>449,508</td><td>1,091,975</td><td>+142.9%</td><td>0.9899</td></tr>
+                  <tr><th scope="row">MPEG-1 + MP2<span>mpeg_demuxer_crash.mpg</span></th><td>404,380</td><td>977,191</td><td>+141.7%</td><td>0.9837</td></tr>
+                  <tr><th scope="row">3GP · H.263 + AMR<span>3650_sound.3gp</span></th><td>95,583</td><td>132,818</td><td>+39.0%</td><td>0.9768</td></tr>
+                  <tr><th scope="row">3GP · H.263 + AMR<span>MOV00001_sonyk750i.3gp</span></th><td>119,906</td><td>339,585</td><td>+183.2%</td><td>0.9865</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Where did the extra 37,235 bytes go?</h3>
+            <p>In <code>3650_sound.3gp</code>, the video grew by just 570 bytes. Converting the AMR soundtrack to AAC added 35,922 bytes. The remaining 743 bytes came from the container. Check the audio settings before reducing picture quality to meet a size limit.</p>
+            <h3>Two conversions stopped</h3>
+            <p>The decoder reported invalid data in <code>iv32_example.avi</code>. The MPEG-2 file <code>mm-short.mpg</code> carried a DVD navigation track that the selected MP4 profile could not retain. We kept the preservation settings and recorded both stops without assigning scores.</p>
+            <p class="plan-note">For these five exports we compared frames in 8-bit YUV 4:2:0 at their original dimensions. We matched timestamps relative to the first frame within 1 ms. The last MPEG-1 frame lacked a source timestamp, so its score covers 279 of 280 frames. The other four scores cover every decoded frame.</p>
+            <p><a href="assets/quality/legacy/archive.csv" download>Download source links, file hashes, track sizes and scores (CSV)</a></p>
+          </section>
+          <section class="manual-topic" id="choose">
+            <h2>Which setting should I use?</h2>
+            <h3>For a smaller sharing copy</h3>
+            <p>On the <a href="wmv-to-mp4.html">WMV</a>, Smaller file saved only 20,846 bytes compared with the input. The same setting saved 2.36 MB on MPEG-2. Test a typical clip before committing an entire folder.</p>
+            <h3>For detail you want to keep</h3>
+            <p>High quality had the highest SSIM for every input. It more than tripled the WMV file size. Check the original at normal viewing distance, then compare Standard with High quality on the moving bee. Keep the original as your master.</p>
+            <h3>When only the container needs to change</h3>
+            <p>Check whether <a href="remux-vs-reencode.html">the streams can be copied</a>. We explicitly encoded H.264 in every trial. A compatible stream copy can avoid another round of compression.</p>
+          </section>
+          <section class="manual-topic" id="method">
+            <h2>How to repeat the test</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Download one input</h3><p>Choose the linked file in the first column. The six clips use the same six seconds of camera footage, with no audio. We prepared each legacy file for this test.</p></div></li>
+              <li><div><h3>Export from the legacy file each time</h3><p>In Convert, choose No rotation, MP4 · H.264 + AAC and Re-encode video and audio. Keep the original dimensions and frame rate. Leave video bitrate and target size at zero. Try Standard, High quality and Smaller file separately.</p></div></li>
+              <li><div><h3>Check the timeline</h3><p>Decode both videos. Subtract each first timestamp and check for 150 frames spaced 40 ms apart. Our MPEG files started at 0.54 seconds. Matching raw timestamps would have compared different moments.</p></div></li>
+              <li><div><h3>Measure against the input</h3><p>We compared native decoded frames in the same pixel format and range with FFmpeg 6.1.1. We used the whole clip for SSIM and PSNR. The file sizes include the container.</p></div></li>
+            </ol>
+            <p>ClipTurn 2.3.1 on Windows 11 x64 used NVIDIA NVENC on a GeForce RTX 5080. All 18 controlled exports passed verification. Another encoder, soundtrack or scene can shift the results.</p>
+            <p class="plan-note">Footage from <a href="https://commons.wikimedia.org/wiki/File:Bees_on_flowers.webm">Bees on flowers</a> by J. M. Pearson, 2016 (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). We took 1:10–1:16, removed the audio and centre-cropped to 4:3 or 11:9 before scaling and encoding the inputs. The files represent common older codecs. Individual cameras used different settings.</p>
+          </section>
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Why does one AVI shrink while the other grows?</h3><p>Motion JPEG stores each picture separately. Our DivX file was already much smaller and used information from earlier pictures. The same H.264 setting needed more space than that DivX file to encode the detail it received.</p>
+            <h3>Does a bigger MP4 improve an old recording?</h3><p>An encoder can spend extra space preserving blur and blocks already present in the source. Compare the 3GP at 3 seconds. Even the largest MP4 still has 176 × 144 pixels. Keep the original for future work.</p>
+            <h3>Does a verified export have identical pixels?</h3><p>Verification checks the requested conversion and the complete video stream. A lossy encoder can pass those checks and still change pixels. That is why we also measured each frame against its input.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="avi-to-mp4.html">Convert AVI</a> · <a href="3gp-to-mp4.html">Convert 3GP</a> · <a href="converted-video-larger.html">Why files grow</a> · <a href="video-quality-experiment.html">Ten generations of H.264</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+    <script src="comparison.js" defer></script>
+  </body>
+</html>

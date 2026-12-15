@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to deinterlace old video for an MP4 export</title>
+    <meta
+      name="description"
+      content="Compare the same moving edge before and after deinterlacing. Check field order, frame rate and fine lines on old tape or DVD footage."
+    />
+    <link rel="canonical" href="https://clipturn.app/deinterlace-video.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to deinterlace old video for an MP4 export" />
+    <meta
+      property="og:description"
+      content="Compare the same moving edge before and after deinterlacing. Check field order, frame rate and fine lines on old tape or DVD footage."
+    />
+    <meta property="og:url" content="https://clipturn.app/deinterlace-video.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to deinterlace old video for an MP4 export" />
+    <meta name="twitter:description" content="Compare the same moving edge before and after deinterlacing. Check field order, frame rate and fine lines on old tape or DVD footage." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to deinterlace old video for an MP4 export",
+                "item": "https://clipturn.app/deinterlace-video.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to deinterlace old video for an MP4 export",
+            "description": "Compare the same moving edge before and after deinterlacing. Check field order, frame rate and fine lines on old tape or DVD footage.",
+            "url": "https://clipturn.app/deinterlace-video.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Convert video"
+          },
+          {
+            "@type": "HowTo",
+            "name": "Check a tape or DVD",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Look for motion",
+                "text": "Play a pan and pause on a vertical post. A still title alone cannot reveal motion between fields. Some players deinterlace during playback."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Choose an actual video encode",
+                "text": "Use Convert with MP4 · H.264 + AAC. If Automatic would copy compatible video, choose Keep original audio when sound fits, or re-encode both."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Leave FPS unchanged first",
+                "text": "Compare the moving edge, a face and the last second. For long recordings, check sound sync after seeking."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Will choosing 50 fps recover all the original field moments?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The conversion path deinterlaces to one frame per source frame before adjusting FPS. Increasing the output rate afterwards does not restore omitted moments."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to deinterlace old video for an MP4 export</h1>
+          <p>Pause on a moving diagonal. If alternate lines show the edge in different positions while the background stays clean, check for interlacing before resizing or rotating.</p>
+          <div class="topic-links"><a href="#edges">Compare a moving edge</a> <a href="#workflow">Check a tape or DVD</a><a href="guides.html?category=convert#library">Convert video</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#edges">Compare a moving edge</a></li>
+              <li><a href="#workflow">Check a tape or DVD</a></li>
+              <li><a href="#trade">When to keep the fields</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="edges">
+            <h2>Compare a moving edge</h2>
+            <figure class="lab-view" data-frame-compare="[{&quot;name&quot;:&quot;Example&quot;,&quot;img&quot;:&quot;interlaced&quot;,&quot;label&quot;:&quot;Interlaced source&quot;,&quot;options&quot;:[[&quot;Progressive MP4&quot;,&quot;progressive&quot;,&quot;Frame 20 · 640 × 360 · 25 fps. Compare the moving diagonal with the fixed borders.&quot;]]}]">
+              <div class="lab-controls" hidden>
+                <label>Scene<select data-scene></select></label>
+                <label>Compare with<select data-version></select></label>
+                <label>Detail<select data-zoom><option value="50 50 1">Full frame</option><option value="50 50 3">Centre ×3</option><option value="22 45 3">Left ×3</option><option value="76 70 3">Right ×3</option><option value="42 88 4">Bottom ×4</option></select></label>
+              </div>
+              <div class="lab-labels"><span data-origin>Interlaced source</span><span data-choice>Progressive MP4</span></div>
+              <div class="lab-picture">
+                <img width="640" height="360" src="assets/quality/interlaced.png" alt="A coloured test pattern with comb-like teeth on a moving diagonal." decoding="async" />
+                <div class="lab-mask"><img width="640" height="360" src="assets/quality/progressive.png" alt="Processed version of the same frame" decoding="async" /></div>
+                <span class="lab-line" aria-hidden="true"></span>
+                <input hidden type="range" aria-label="Compare images. Move right to show more of the left image" min="0" max="100" value="50" />
+              </div>
+              <figcaption><span class="lab-readout" aria-live="polite">Frame 20 · 640 × 360 · 25 fps. Compare the moving diagonal with the fixed borders.</span>
+                <span class="lab-files"><a data-left href="assets/quality/interlaced.png">Left frame</a><a data-right href="assets/quality/progressive.png">Right frame</a></span>
+              </figcaption>
+              <p class="plan-note lab-help" hidden>Drag the divider or use the arrow keys. Choose a detail for a closer look.</p>
+            </figure>
+            <p>We combined fields from a 50 fps moving pattern into top-field-first MPEG-2. The two-second source reports 25 frames per second. ClipTurn produced a progressive MP4 with 50 frames over two seconds. The alternating teeth are easiest to see at 3×.</p>
+            <div class="trial-downloads">
+              <strong>Try the same generated clip</strong>
+              <ul>
+                <li><a download href="assets/quality/inputs/moving.mpg">moving.mpg · 1.09 MB</a><span aria-hidden="true">→</span><a download href="assets/quality/inputs/moving-export.mp4">Verified MP4 · 406 kB</a></li>
+              </ul>
+              <a href="convert-video.html#steps">Repeat the MP4 export</a> · <a href="assets/quality/conversion-checks.csv" download>Source and output checksums</a>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="workflow">
+            <h2>Check a tape or DVD</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Look for motion</h3><p>Play a pan and pause on a vertical post. A still title alone cannot reveal motion between fields. Some players deinterlace during playback.</p></div></li>
+              <li><div><h3>Choose an actual video encode</h3><p>Use Convert with MP4 · H.264 + AAC. If Automatic would copy compatible video, choose Keep original audio when sound fits, or re-encode both.</p></div></li>
+              <li><div><h3>Leave FPS unchanged first</h3><p>Compare the moving edge, a face and the last second. For long recordings, check sound sync after seeking.</p></div></li>
+            </ol>
+            <p>ClipTurn uses <a href="https://ffmpeg.org/ffmpeg-filters.html#bwdif">BWDIF</a> on frames marked interlaced, with automatic field order and one output frame per input frame. Incorrect or missing flags can change the result.</p>
+          </section>
+
+          <section class="manual-topic" id="trade">
+            <h2>When to keep the fields</h2>
+            <p>A frame made from two fields can contain two different moments. A 25 fps export cannot represent all 50 motion instants separately. Keep the interlaced master if future work needs field-level motion analysis.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Will choosing 50 fps recover all the original field moments?</h3><p>The conversion path deinterlaces to one frame per source frame before adjusting FPS. Increasing the output rate afterwards does not restore omitted moments.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="camcorder-to-mp4.html">Camcorder workflow</a> · <a href="dvd-video-to-mp4.html">DVD recordings</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+    <script src="comparison.js" defer></script>
+  </body>
+</html>

@@ -10,15 +10,16 @@
     />
     <link rel="canonical" href="https://clipturn.app/terms.html" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1022" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
     <meta name="robots" content="index,follow" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="ClipTurn" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
     <meta property="og:title" content="ClipTurn Terms of Use" />
     <meta property="og:description" content="Terms for the ClipTurn website and product-specific app notices." />
     <meta property="og:url" content="https://clipturn.app/terms.html" />
     <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -32,22 +33,20 @@
     <header class="site-header">
       <div class="shell nav-shell">
         <a class="brand-link" href="/" aria-label="ClipTurn home">
-          <img class="brand-mark" src="assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
           <span class="brand-name">Clip<span>Turn</span></span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
           <span class="menu-lines" aria-hidden="true"></span>
         </button>
         <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          <a href="/#how">How it works</a>
-          <a href="pricing.html">Pricing</a>
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
           <a href="guides.html">Guides</a>
           <a href="manual.html">Manual</a>
-          <a href="changelog.html">Changelog</a>
-          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener">
-            <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            Microsoft Store
-          </a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
         </nav>
       </div>
     </header>
@@ -61,7 +60,7 @@
             These terms govern the ClipTurn website and provide product-specific notices for the ClipTurn
             Windows application.
           </p>
-          <span class="updated">Effective: September 5, 2026 &middot; Last updated: <time datetime="2026-12-12" data-page-updated>December 2026</time></span>
+          <span class="updated">Effective: September 5, 2026 &middot; Last updated: <time datetime="2026-12-14" data-page-updated>December 2026</time></span>
         </div>
       </header>
 
@@ -95,7 +94,7 @@
             <h2>1. Scope and acceptance</h2>
             <p>
               These Terms of Use (“Terms”) apply when you access clipturn.app, use its materials, or use the
-              ClipTurn application, including version 1.0.16.
+              ClipTurn application, including version 2.3.1.
               ClipTurn is published by <strong>FixQuotes</strong> (“FixQuotes,” “we,”
               “us,” or “our”). By using the website, you agree to these Terms. Your license to the Store app
               is addressed separately below.
@@ -141,7 +140,7 @@
             <p>
               You keep all rights you have in your videos and other files. ClipTurn does not claim ownership
               of them and does not upload them to FixQuotes. You are responsible for having the permission
-              needed to copy, modify, rotate, publish, or distribute the media you select.
+              needed to copy, modify, rotate, convert, publish, or distribute the media you select.
             </p>
             <p>
               If a file is managed by a workplace, school, cloud-sync provider, backup product, media
@@ -153,13 +152,15 @@
           <section class="legal-section" id="replacement">
             <h2>5. File replacement, backups, and recovery</h2>
             <p>
-              ClipTurn is designed to verify a candidate before committing it, but a successful rotation
-              normally replaces the selected file in place. Before using ClipTurn on irreplaceable media,
+              A verified rotation may replace the selected video. In version 2.3.1, Convert writes
+              a separate file next to each original, including when you rotate during conversion.
+              Before using ClipTurn on irreplaceable media,
               keep an independent backup on separate storage.
             </p>
             <ul>
               <li><strong>File Explorer:</strong> a successful preserve-and-replace rotation keeps no persistent backup and cannot be undone through ClipTurn. If that path is refused, an explicitly approved alternative creates a separately named copy and leaves the source unchanged.</li>
-              <li><strong>In-app workflow:</strong> keeping a backup is optional and off by default. A requested backup remains in your files until you remove it.</li>
+              <li><strong>Conversion review</strong> shows proposed changes to tracks and metadata. A preview illustrates picture filters. It cannot predict compression artefacts, final size or processing time. Check the saved copy before sharing it or deleting the source.</li>
+              <li><strong>In-app rotation:</strong> keeping a backup is optional and off by default. A requested backup remains in your files until you remove it.</li>
               <li><strong>During commit:</strong> ClipTurn uses local staging and rollback material. It normally removes that material after completion, but may preserve recovery artifacts when automatic cleanup cannot safely finish.</li>
               <li><strong>Refusal or failure:</strong> when ClipTurn cannot produce and prove a safe result before commit, it is designed to leave the source unchanged and report a reason.</li>
             </ul>
@@ -169,14 +170,14 @@
             <h2>6. Technical limitations</h2>
             <p>
               A supported filename extension does not guarantee that every file with that extension can be
-              rotated. Results depend on the file’s internal structure, codec, bit depth, metadata, stream
+              rotated or converted. Results depend on the file’s internal structure, codec, bit depth, metadata, stream
               layout, installed Windows codecs, hardware, drivers, available storage, and other device
               conditions.
             </p>
             <ul>
-              <li>File Explorer accepts MP4, M4V, MOV, MKV, WebM, WMV and AVI. The app also accepts MPG, MPEG, MOD and TOD for eligible reviewed H.264 MP4 copies.</li>
+              <li>File Explorer accepts MP4, M4V, MOV, MKV, WebM, WMV and AVI. The app recognises 45 input extensions in version 2.3.1. Some older formats can only be saved as new files.</li>
               <li>Lossless physical turns include eligible packed-pixel and Motion JPEG AVI replacements and reviewed FFV1, AV1 and VP9 copies.</li>
-              <li>Other physical rotations can require a lossy re-encode. Repeated lossy encoding can reduce picture quality.</li>
+              <li>Other physical rotations and format conversions may require a lossy re-encode. Repeated lossy encoding can reduce picture quality.</li>
               <li>The output can be larger because ClipTurn does not reduce quality merely to match the original byte size.</li>
               <li>Codec availability varies. The preview uses Windows audio codecs. HEVC may require Microsoft’s separately offered HEVC extension. Windows N may require the Media Feature Pack. Some 10-bit paths depend on hardware and drivers.</li>
               <li>ClipTurn may refuse a file when it cannot preserve or verify a required property safely.</li>
@@ -254,8 +255,8 @@
       <div class="shell">
         <div class="footer-grid">
           <div class="footer-brand">
-            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn" />
-            <p>A focused app for physical, verifiable video rotation on Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
             <p class="footer-copyright">
               © 2026 FixQuotes, Norway. All rights reserved.
             </p>
@@ -266,6 +267,7 @@
               <li><a href="/">Home</a></li>
               <li><a href="manual.html">User manual</a></li>
               <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
               <li><a href="tested-formats.html">Tested formats</a></li>
               <li><a href="changelog.html">Changelog</a></li>
             </ul>

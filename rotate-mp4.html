@@ -6,33 +6,63 @@
     <title>How to Rotate an MP4 on Windows Without Losing Quality</title>
     <meta
       name="description"
-      content="Rotate an MP4 with a lossless orientation copy, or physically turn the picture so it no longer relies on a rotation flag. Compare both routes."
+      content="Compare three downloadable MP4 clips. Test whether your player reads the rotation flag and check if rotation changed any of the 120 video packets."
     />
     <link rel="canonical" href="https://clipturn.app/rotate-mp4.html" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1022" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
     <meta name="robots" content="index,follow" />
     <meta name="author" content="FixQuotes" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="ClipTurn" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
     <meta property="og:title" content="How to Rotate an MP4 File on Windows" />
     <meta
       property="og:description"
-      content="The lossless display-flag route and the physical rotation route, compared — and what each one does to your audio, dates and GPS data."
+      content="Compare three downloadable MP4 clips. Test whether your player reads the rotation flag and check if rotation changed any of the 120 video packets."
     />
     <meta property="og:url" content="https://clipturn.app/rotate-mp4.html" />
     <meta property="og:image" content="https://clipturn.app/og.png" />
-    <meta property="og:image:alt" content="ClipTurn video rotator for Windows 11 and Windows 10" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="How to Rotate an MP4 File on Windows" />
-    <meta name="twitter:description" content="Lossless display flag or physical rotation — which one your MP4 actually needs." />
+    <meta name="twitter:description" content="Compare three downloadable MP4 clips. Test whether your player reads the rotation flag and check if rotation changed any of the 120 video packets." />
     <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Rotate an MP4 on Windows",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Check the preview",
+            "text": "Open the file in ClipTurn. If the picture is already upright, see how to bake in the existing turn."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Choose what to keep",
+            "text": "For an in-place turn, back up the original, right-click the MP4 in File Explorer and choose ClipTurn → Rotate video left or Rotate video right. Explorer keeps no backup."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Read the result",
+            "text": "A verified replacement keeps the name. If ClipTurn offers a display copy for review, use it when clip A worked in your player."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Save a separate physical copy if needed",
+            "text": "In Convert, choose MP4, set the turn from the preview and check the proposed video and audio changes before saving. This is how we made B with a right turn."
+          }
+        ]
+      }
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -47,7 +77,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Video rotation guides",
+            "name": "Guides",
             "item": "https://clipturn.app/guides.html"
           },
           {
@@ -64,11 +94,16 @@
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": "How to rotate an MP4 file on Windows",
-        "description": "The difference between rewriting an MP4's display flag and physically rotating its picture, and how to do each on Windows.",
+        "description": "Compare three downloadable MP4 clips. Test whether your player reads the rotation flag and check if rotation changed any of the 120 video packets.",
         "inLanguage": "en",
         "url": "https://clipturn.app/rotate-mp4.html",
-        "dateModified": "2026-11-25",
+        "dateModified": "2026-12-15",
         "publisher": {
+          "@type": "Organization",
+          "name": "FixQuotes",
+          "url": "https://fixquotes.com/docs/about/"
+        },
+        "author": {
           "@type": "Organization",
           "name": "FixQuotes",
           "url": "https://fixquotes.com/docs/about/"
@@ -82,42 +117,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can you rotate an MP4 without losing quality?",
+            "name": "Can I rotate an MP4 without losing quality?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. An eligible display copy keeps the encoded picture, although some players ignore its orientation. ClipTurn can also save a lossless physical AV1 copy of an eligible progressive 8-bit Main-profile AV1 MP4."
+              "text": "A display copy keeps the encoded video. Certain progressive 8-bit AV1 MP4 files also qualify for a lossless physical AV1 copy."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I rotate an MP4 on Windows?",
+            "name": "Will changing .mp4 to .mov fix the angle?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Install ClipTurn from Microsoft Store, right-click the MP4 in File Explorer, open the ClipTurn submenu and choose Rotate video left or Rotate video right. The picture is physically turned, the result is verified, and the file keeps its original name and location. Windows itself has no rotate command for video files; Clipchamp can do it but exports a separate file."
+              "text": "Renaming leaves the stored frames and display matrix unchanged. Test the player with the two copies above."
             }
           },
           {
             "@type": "Question",
-            "name": "Does rotating an MP4 lose the audio quality?",
+            "name": "Does a larger MP4 mean better quality?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It should not. There is no reason to touch the soundtrack when rotating the picture, and a well-behaved tool copies the original audio packets across unchanged rather than re-encoding them. Some general-purpose converters do re-encode audio by default, which costs quality for no benefit, so it is worth checking what your tool does."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will rotating an MP4 remove the date it was filmed or its GPS location?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It depends entirely on the tool. Many converters write a new file with today's date and drop the camera and GPS fields, which quietly ruins a library sorted by date taken. A tool built for rotation preserves the capture time, camera and GPS metadata, track language and colour information, and refuses rather than silently discarding something it cannot carry."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why is my rotated MP4 bigger than the original?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Because quality was preserved instead of file size. Re-encoding at a bitrate that matches the source can produce a slightly larger file, particularly when the original was encoded with a more efficient or slower setting. A tool that guaranteed the same size would have to spend picture detail to get there. A larger output is normal, not a fault."
+              "text": "File size measures storage. Compare the same frame and the same motion at full resolution before deciding which copy to keep."
             }
           }
         ]
@@ -131,33 +150,20 @@
     <header class="site-header">
       <div class="shell nav-shell">
         <a class="brand-link" href="/" aria-label="ClipTurn home">
-          <img class="brand-mark" src="assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
           <span class="brand-name">Clip<span>Turn</span></span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Open navigation"
-        >
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
           <span class="menu-lines" aria-hidden="true"></span>
         </button>
         <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          <a href="/#how">How it works</a>
-          <a href="pricing.html">Pricing</a>
-          <a href="guides.html" aria-current="page">Guides</a>
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
           <a href="manual.html">Manual</a>
-          <a href="changelog.html">Changelog</a>
-          <a
-            class="nav-download"
-            href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            Microsoft Store
-          </a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
         </nav>
       </div>
     </header>
@@ -169,17 +175,12 @@
             <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
           </nav>
           <h1 id="guide-title">How to rotate an MP4 file on Windows</h1>
-          <p>
-            MP4 gives you a real choice: rewrite a single orientation value and lose
-            no picture quality, or turn the stored picture so it no longer relies on that value. Most tools pick one
-            silently and never mention the other. This guide explains which one your file actually needs, and
-            what each does to your audio, capture dates and GPS data along the way.
-          </p>
+          <p>We turned a sideways MP4 by changing seven bytes in its header. Try that copy and a physically rotated version to see which one works in your player.</p>
           <div class="manual-hero-actions">
-            <a class="button button-primary" href="#choose">Which one do I need?</a>
-            <a class="button button-secondary" href="#how">Rotate it on Windows</a>
+            <a class="button button-primary" href="#choose">Try the test clips</a>
+            <a class="button button-secondary" href="#how">Rotate your MP4</a>
           </div>
-          <p class="updated">MP4, M4V and MOV &middot; updated <time datetime="2026-11-25" data-page-updated>November 2026</time></p>
+          <p class="updated">MP4, M4V and MOV &middot; updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
         </div>
       </section>
 
@@ -198,332 +199,85 @@
           <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
             <p>On this page</p>
             <ol>
-              <li><a href="#two-ways">The two ways to rotate an MP4</a></li>
-              <li><a href="#choose">Which one your file needs</a></li>
-              <li><a href="#how">Rotating an MP4 on Windows</a></li>
-              <li><a href="#keeps">What survives the rotation</a></li>
-              <li><a href="#size">Why the result can be larger</a></li>
-              <li><a href="#limits">When MP4 replacement is unavailable</a></li>
+              <li><a href="#choose">Does your player read the flag?</a></li>
+              <li><a href="#two-ways">What did seven bytes change?</a></li>
+              <li><a href="#how">Rotate an MP4 on Windows</a></li>
+              <li><a href="#keeps">Audio and camera details</a></li>
+              <li><a href="#size">Why B is larger</a></li>
+              <li><a href="#limits">When replacement stops</a></li>
               <li><a href="#faq">Common questions</a></li>
             </ol>
           </nav>
         </aside>
 
         <article class="manual-article">
-          <section class="manual-topic" id="two-ways">
-            <p class="eyebrow">The fork in the road</p>
-            <h2>The two ways to rotate an MP4</h2>
-            <p class="manual-lede">
-              An MP4 carries a small piece of information describing how the picture should be presented. You can
-              change that description, or you can change the picture. They are not the same operation and they do
-              not have the same result.
-            </p>
+          <section class="manual-topic" id="choose">
+            <h2>Does your player read the flag?</h2>
+            <p>The pictures show how the frames are stored. Download A and B and play them on your target device. In both clips, the water should be below the boat. Each is a five-second H.264 MP4 without sound.</p>
+            <div class="guide-frames">
+              <figure><div class="guide-frame left"><img src="assets/video/fjord.webp" width="960" height="540" alt="Stored frame with the sky on the left. The player must turn it 90° clockwise." loading="lazy" /></div><figcaption><strong><a href="assets/samples/fjord-flag.mp4" download>Download A · Display flag</a></strong>477 kB · 540 × 960 + 90° turn</figcaption></figure>
+              <figure><div class="guide-frame straight"><img src="assets/video/fjord.webp" width="960" height="540" alt="Sailboat upright on the water." loading="lazy" /></div><figcaption><strong><a href="assets/samples/fjord-upright.mp4" download>Download B · Physical turn</a></strong>965 kB · 960 × 540, already upright</figcaption></figure>
+            </div>
+            <p>If only B is upright, choose a physical turn for that destination. If both are upright, a display copy can save an encode. If B is sideways too, turn off playback effects before testing again.</p>
+            <details class="guide-players"><summary>Play A and B in this browser</summary><p>Press play on each clip. This checks your browser only. Repeat the test on the device that will show your video.</p><div><figure><figcaption>A · Display flag</figcaption><video controls muted playsinline preload="none" aria-label="A · Display flag. Silent clip of a sailboat on a fjord." src="assets/samples/fjord-flag.mp4"></video></figure><figure><figcaption>B · Physical turn</figcaption><video controls muted playsinline preload="none" aria-label="B · Physical turn. Silent clip of a sailboat on a fjord." src="assets/samples/fjord-upright.mp4"></video></figure></div></details>
+          </section>
 
-            <div class="manual-table-wrap" tabindex="0">
+          <section class="manual-topic" id="two-ways">
+            <h2>What did seven bytes change?</h2>
+            <p>We used the <a href="assets/samples/fjord-sideways.mp4" download>sideways original (477 kB)</a> for both copies in ClipTurn 2.3.1 on Windows 11 x64. Each file contains 120 frames at 24 fps.</p>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
               <table>
-                <thead>
-                  <tr>
-                    <th scope="col">&nbsp;</th>
-                    <th scope="col">Rewrite the display flag</th>
-                    <th scope="col">Physically rotate the picture</th>
-                  </tr>
-                </thead>
+                <thead><tr><th scope="col">MP4</th><th scope="col">Stored picture</th><th scope="col">Display instruction</th><th scope="col">H.264 packets matching the source</th></tr></thead>
                 <tbody>
-                  <tr>
-                    <th scope="row">Quality cost</th>
-                    <td>None whatsoever</td>
-                    <td>Typically one lossy encode. Eligible AV1 can use a lossless physical copy.</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Speed</th>
-                    <td>No re-encoding; copying and verification still take time</td>
-                    <td>Depends on length, codec and PC performance</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Stored dimensions</th>
-                    <td>Unchanged</td>
-                    <td>Width and height swap on a quarter turn</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Orientation in modern players</th>
-                    <td>Correct when the display flag is supported</td>
-                    <td>Stored picture is already turned</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Depends on rotation-flag support</th>
-                    <td>Yes</td>
-                    <td>No</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Available in ClipTurn for</th>
-                    <td>MP4, M4V and MOV only</td>
-                    <td>Any supported format</td>
-                  </tr>
+                  <tr><th scope="row">Original</th><td>540 × 960</td><td>None</td><td>120 of 120</td></tr>
+                  <tr><th scope="row">A · Display copy</th><td>540 × 960</td><td>90° clockwise</td><td>120 of 120</td></tr>
+                  <tr><th scope="row">B · Physical copy</th><td>960 × 540</td><td>None</td><td>New encode</td></tr>
                 </tbody>
               </table>
             </div>
-
-            <p>
-              Both routes still require a player that supports the file's codec and container.
-              This is also the source of most of the confusion online. Somebody rotates a clip losslessly in
-              seconds and reports that it was easy; somebody else does the same thing, uploads the result, and
-              finds it sideways again. Both are describing the display flag &mdash; one of them just happened to
-              send it somewhere that ignores it.
-            </p>
-          </section>
-
-          <section class="manual-topic" id="choose">
-            <p class="eyebrow">Decide once</p>
-            <h2>Which one your file needs</h2>
-
-            <div class="manual-card-grid">
-              <div class="manual-mini-card">
-                <h3>Rewrite the flag when&hellip;</h3>
-                <p>
-                  The clip stays on modern software you control, quality matters more than anything, the file is
-                  large and you would rather not spend an encode, or you are fixing a whole archive and want zero
-                  risk of degradation.
-                </p>
-              </div>
-              <div class="manual-mini-card">
-                <h3>Rotate the picture when&hellip;</h3>
-                <p>
-                  The video is going somewhere you do not control &mdash; a submission portal, a client, an older
-                  editing suite, a projector, a television, a conversion pipeline &mdash; or it has already turned
-                  up sideways once and you want the question closed.
-                </p>
-              </div>
-            </div>
-
-            <div class="manual-callout info">
-              <strong>When in doubt, rotate the picture.</strong>
-              <p>
-                A physical turn plays upright even in software that ignores rotation metadata. For an eligible AV1 file, the lossless physical copy also preserves the decoded picture exactly.
-              </p>
-            </div>
+            <p>The original and A are both 476,595 bytes. Seven bytes in the orientation matrix changed. Their file hashes differ, yet the SHA-256 of each video packet matches in order. B stores the boat upright even if the player ignores the matrix.</p>
+            <details class="guide-players">
+              <summary>Find the seven bytes with Windows</summary>
+              <p>Save the <a href="assets/samples/fjord-sideways.mp4" download>original</a> and <a href="assets/samples/fjord-flag.mp4" download>copy A</a> in one folder. Open Terminal there and run the built-in binary comparison.</p>
+              <pre><code>fc.exe /b fjord-sideways.mp4 fjord-flag.mp4</code></pre>
+              <p>Expect seven lines with hexadecimal offsets from <code>000000CD</code> to <code>000000E5</code>. Each line shows a position, the old byte and the new one. This count applies to these two files. Other MP4 writers can rearrange headers or move the video data.</p>
+            </details>
+            <details class="guide-players"><summary>Verify the video with FFmpeg</summary><p>With FFmpeg installed, run this in the download folder. Repeat with <code>fjord-flag.mp4</code> and <code>fjord-upright.mp4</code>.</p><pre><code>ffmpeg -v error -i fjord-sideways.mp4 -map 0:v:0 -c copy -f hash -hash sha256 -</code></pre><p>This hashes the encoded video payloads in sequence. The first two start with <code>f8e8279764f6</code>. B starts with <code>a64c83d68ce8</code>. A matching payload hash alone says nothing about timestamps, audio or orientation.</p><p><a href="assets/samples/fjord-checks.csv" download>Download the SHA-256 results (CSV)</a>. The CSV reports the matrix angle in ffprobe’s convention, where −90 means clockwise here.</p></details>
           </section>
 
           <section class="manual-topic" id="how">
-            <p class="eyebrow">Doing it</p>
-            <h2>Rotating an MP4 on Windows</h2>
-            <p>
-              Windows has no rotate command for video files &mdash; the right-click <strong>Rotate left</strong>
-              and <strong>Rotate right</strong> entries appear only on images. Adding one is the shortest route.
-            </p>
-
-            <ol class="manual-steps">
-              <li>
-                <div>
-                  <h3>Install ClipTurn and open it once</h3>
-                  <p>
-                    Free from
-                    <a href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener">Microsoft Store</a>,
-                    no account required. Opening it once registers its File Explorer commands.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Right-click the MP4 and pick a direction</h3>
-                  <p>
-                    Open <strong>ClipTurn &ndash; Video Rotator</strong> and choose
-                    <strong>Rotate video left</strong> or <strong>Rotate video right</strong>. This takes the
-                    physical route: the picture is turned, so playback no longer depends on a rotation flag.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Or open it in the app to preview first</h3>
-                  <p>
-                    <strong>Open in ClipTurn</strong> loads the file on the Rotate Video tab, where each click of
-                    Rotate left or Rotate right adds another 90&deg; to the preview without touching the file. For
-                    a 180&deg; turn, click twice and save once &mdash; two separate saves would cost two encodes.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Take the lossless route when it is offered</h3>
-                  <p>
-                    If an exact replacement is not possible, ClipTurn can offer a reviewed
-                    <strong>rotated copy</strong> instead &mdash; including the lossless display-flag version for
-                    MP4, M4V and MOV. Eligible progressive 8-bit AV1 MP4 can also use a <a href="manual.html#included-codecs">lossless physical AV1 copy</a>. The exact changes are listed before anything starts, the copy is saved
-                    under a new name, and your original is never replaced without approval.
-                  </p>
-                </div>
-              </li>
+            <h2>Rotate an MP4 on Windows</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Check the preview</h3><p>Open the file in ClipTurn. If the picture is already upright, see <a href="rotate-video-taken-sideways.html#flag">how to bake in the existing turn</a>.</p></div></li>
+              <li><div><h3>Choose what to keep</h3><p>For an in-place turn, back up the original, right-click the MP4 in File Explorer and choose ClipTurn → Rotate video left or Rotate video right. Explorer keeps no backup.</p></div></li>
+              <li><div><h3>Read the result</h3><p>A verified replacement keeps the name. If ClipTurn offers a display copy for review, use it when clip A worked in your player.</p></div></li>
+              <li><div><h3>Save a separate physical copy if needed</h3><p>In <a href="convert-video.html">Convert</a>, choose MP4, set the turn from the preview and check the proposed video and audio changes before saving. This is how we made B with a right turn.</p></div></li>
             </ol>
-
-            <div class="manual-screenshot">
-              <picture>
-                <source type="image/avif" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-fd07713f6f2c.avif 480w, assets/screenshots/previews/store-09-reviewed-copies-768-fde1c511c3a2.avif 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-b8b3f0671068.avif 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-ad2729387489.avif 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                <source type="image/webp" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-95cd6bd4edd2.webp 480w, assets/screenshots/previews/store-09-reviewed-copies-768-3cf1054f5c53.webp 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-fd048f4e3ab8.webp 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-7ecdd7032903.webp 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                <img width="1452" height="968" src="assets/screenshots/store-09-reviewed-copies.png" alt="The review dialog showing a display-orientation copy alongside a lossless FFV1 copy for another file in the batch" loading="lazy" decoding="async" />
-              </picture>
-            </div>
           </section>
 
           <section class="manual-topic" id="keeps">
-            <p class="eyebrow">The part nobody checks</p>
-            <h2>What survives the rotation</h2>
-            <p class="manual-lede">
-              Rotating an MP4 in a general-purpose converter often quietly costs you more than one encode
-              generation. It is worth knowing what should survive.
-            </p>
-
-            <ul class="manual-check-list">
-              <li>
-                <strong>Audio should not be re-encoded at all.</strong> There is no reason to touch the
-                soundtrack when turning the picture. The original compressed packets can be copied across and
-                verified byte for byte.
-              </li>
-              <li>
-                <strong>Capture date should stay the capture date.</strong> Converters that stamp today's date
-                onto the result will scramble any library sorted by date taken.
-              </li>
-              <li>
-                <strong>Camera and GPS fields should be preserved</strong>, along with the movie-level identity
-                metadata and track languages.
-              </li>
-              <li>
-                <strong>Colour information should carry over.</strong> An HDR clip that quietly loses its colour
-                declarations comes back looking washed out.
-              </li>
-              <li>
-                <strong>The codec should normally stay the same.</strong> H.264 in, H.264 out. Eligible 8-bit
-                HEVC stays HEVC where a usable encoder exists, and if a fallback is genuinely required it should
-                be named in the result rather than applied silently.
-              </li>
-            </ul>
-
-            <p>
-              ClipTurn compares the finished candidate against the source for every property its route promised
-              to carry, and refuses rather than publishing a result that would drop something undisclosed. The
-              <a href="manual.html#streams">audio, subtitles and metadata section of the manual</a> sets out
-              exactly what that covers per container.
-            </p>
+            <h2>Audio and camera details</h2>
+            <p>For an in-place MP4 rotation, ClipTurn checks the original audio packets. For a conversion, select <strong>Keep original audio</strong> if the destination accepts that codec. Inspect the review for capture date, GPS, chapters and subtitles. <a href="manual.html#streams">See the checks by track</a>.</p>
           </section>
 
           <section class="manual-topic" id="size">
-            <p class="eyebrow">Expected behaviour</p>
-            <h2>Why the result can be larger</h2>
-            <p>
-              A rotated MP4 is sometimes bigger than the one that went in, and this surprises people who assume
-              something has gone wrong.
-            </p>
-            <p>
-              It has not. Preserving quality and preserving file size are competing goals, and only one of them
-              can win. A tool that guaranteed the same byte count would have to lower the bitrate to get there,
-              which means spending picture detail to hit an arbitrary number. Targeting the source bitrate
-              instead can produce a slightly larger file, particularly when the original was encoded slowly or
-              with a more efficient encoder than the one available on your PC.
-            </p>
-            <div class="manual-callout info">
-              <strong>If size matters more than quality</strong>
-              <p>
-                Rotate first, then compress deliberately in a tool built for that. Combining the two operations
-                blindly is how footage quietly gets worse over a few years of well-meant edits.
-              </p>
-            </div>
+            <h2>Why B is larger</h2>
+            <p>B took 965,497 bytes, just over twice the size of A. The encoder spent more bits on the same five seconds. It cannot recover detail the original encoder discarded. Judge the export on moving edges and gradients, such as the sail against the sky.</p>
           </section>
 
           <section class="manual-topic" id="limits">
-            <p class="eyebrow">Honest limits</p>
-            <h2>When MP4 replacement is unavailable</h2>
-            <p>
-              These features can prevent in-place rotation. A reviewed display copy can still carry extra audio or video tracks when their orientation can be verified.
-            </p>
-            <ul class="manual-check-list">
-              <li>More than one video track, or more than one audio track.</li>
-              <li>Subtitles or chapters that the replacement writer cannot carry.</li>
-              <li>A Live Photo MOV, where rotating would break its pairing with the still image.</li>
-              <li>Fragmented MP4, interlaced H.264, or non-square display geometry.</li>
-              <li>
-                Dolby Vision enhancement metadata, which cannot survive. Where an eligible base HDR layer can be
-                kept, the result says explicitly what was dropped.
-              </li>
-              <li>
-                Missing codec support on your PC &mdash; for example no usable HEVC encoder for an HEVC source.
-              </li>
-            </ul>
-            <p>
-              In most of those cases a reviewed rotated copy is still offered, so you get an explicit choice
-              rather than a refusal and nothing else. The
-              <a href="tested-formats.html">tested-formats matrix</a> lists 99 real files and the exact outcome
-              for each, and <a href="video-wont-rotate.html">the troubleshooting guide</a> works through the
-              causes.
-            </p>
+            <h2>When replacement stops</h2>
+            <p>In our five-second clip, the replacement candidate failed the first frame’s timestamp check. ClipTurn left the source alone and offered a display copy. In the separate <a href="tested-formats.html#tested-matrix-title">99-file rotation test</a>, an ordinary H.264/AAC MP4 was replaced, while a fragmented one and an interlaced one each produced a display copy.</p>
+            <p>For an MP4 that stops without an offer, <a href="video-wont-rotate.html#refusals">match the message to a remedy</a>.</p>
           </section>
 
           <section class="manual-topic" id="faq">
-            <p class="eyebrow">Answers</p>
             <h2>Common questions</h2>
-
-            <h3>Can you rotate an MP4 without losing quality?</h3>
-            <p>
-              Yes. An eligible display copy keeps the encoded picture, although some players ignore its orientation. ClipTurn can also save a lossless physical AV1 copy of an eligible progressive 8-bit Main-profile AV1 MP4.
-            </p>
-
-            <h3>How do I rotate an MP4 on Windows?</h3>
-            <p>
-              Install ClipTurn from Microsoft Store, right-click the MP4 in File Explorer, open the ClipTurn
-              submenu and choose <strong>Rotate video left</strong> or <strong>Rotate video right</strong>. The
-              picture is physically turned, the result is verified, and the file keeps its original name and
-              location. Windows itself has no rotate command for video files; Clipchamp can do it but exports a
-              separate file.
-            </p>
-
-            <h3>Does rotating an MP4 lose the audio quality?</h3>
-            <p>
-              It should not. There is no reason to touch the soundtrack when rotating the picture, and a
-              well-behaved tool copies the original audio packets across unchanged rather than re-encoding them.
-              Some general-purpose converters do re-encode audio by default, which costs quality for no benefit,
-              so it is worth checking what your tool does.
-            </p>
-
-            <h3>Will rotating an MP4 remove the date it was filmed or its GPS location?</h3>
-            <p>
-              It depends entirely on the tool. Many converters write a new file with today's date and drop the
-              camera and GPS fields, which quietly ruins a library sorted by date taken. A tool built for rotation
-              preserves the capture time, camera and GPS metadata, track language and colour information, and
-              refuses rather than silently discarding something it cannot carry.
-            </p>
-
-            <h3>Why is my rotated MP4 bigger than the original?</h3>
-            <p>
-              Because quality was preserved instead of file size. Re-encoding at a bitrate that matches the source
-              can produce a slightly larger file, particularly when the original was encoded with a more efficient
-              or slower setting. A tool that guaranteed the same size would have to spend picture detail to get
-              there. A larger output is normal, not a fault.
-            </p>
-
-            <div class="manual-callout info">
-              <strong>Where to go next</strong>
-              <p>
-                For every Windows method compared, read
-                <a href="rotate-video-windows.html">how to rotate a video on Windows</a>. If the clip came off a
-                phone, see <a href="rotate-video-taken-sideways.html">the sideways-video guide</a> or
-                <a href="rotate-mov-file.html">the MOV and iPhone guide</a>. For a whole folder, see
-                <a href="batch-rotate-videos.html">batch rotating multiple videos</a>. For the full
-                container-by-container reference, the manual covers
-                <a href="manual.html#container-details">MP4, MOV, MKV, WebM, WMV and AVI behaviour</a> in detail.
-              </p>
-            </div>
-
-            <div class="manual-hero-actions">
-              <a
-                class="button button-primary"
-                href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-                target="_blank"
-                rel="noopener"
-              >
-                <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                Get ClipTurn free
-              </a>
-              <a class="button button-secondary" href="guides.html">All guides</a>
-            </div>
+            <h3>Can I rotate an MP4 without losing quality?</h3><p>A display copy keeps the encoded video. Certain progressive 8-bit AV1 MP4 files also qualify for a lossless physical AV1 copy.</p>
+            <h3>Will changing .mp4 to .mov fix the angle?</h3><p>Renaming leaves the stored frames and display matrix unchanged. Test the player with the two copies above.</p>
+            <h3>Does a larger MP4 mean better quality?</h3><p>File size measures storage. Compare the same frame and the same motion at full resolution before deciding which copy to keep.</p>
           </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="remux-vs-reencode.html">Compare stream copies</a> · <a href="video-quality-experiment.html">Inspect ten saves</a></p></nav>
         </article>
       </div>
     </main>
@@ -532,8 +286,8 @@
       <div class="shell">
         <div class="footer-grid">
           <div class="footer-brand">
-            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn" />
-            <p>A focused app for physical, verifiable video rotation on Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
             <p class="footer-copyright">
               &copy; 2026 FixQuotes, Norway. All rights reserved.
             </p>
@@ -544,6 +298,7 @@
               <li><a href="/">Home</a></li>
               <li><a href="manual.html">User manual</a></li>
               <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
               <li><a href="tested-formats.html">Tested formats</a></li>
               <li><a href="changelog.html">Changelog</a></li>
             </ul>

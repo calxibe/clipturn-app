@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to find the video and audio codecs in a file</title>
+    <meta
+      name="description"
+      content="Read the container, picture, sound, bit depth and display angle. Practise on two MP4s whose filenames hide different audio codecs."
+    />
+    <link rel="canonical" href="https://clipturn.app/identify-video-codec.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to find the video and audio codecs in a file" />
+    <meta
+      property="og:description"
+      content="Read the container, picture, sound, bit depth and display angle. Practise on two MP4s whose filenames hide different audio codecs."
+    />
+    <meta property="og:url" content="https://clipturn.app/identify-video-codec.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to find the video and audio codecs in a file" />
+    <meta name="twitter:description" content="Read the container, picture, sound, bit depth and display angle. Practise on two MP4s whose filenames hide different audio codecs." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to find the video and audio codecs in a file",
+                "item": "https://clipturn.app/identify-video-codec.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to find the video and audio codecs in a file",
+            "description": "Read the container, picture, sound, bit depth and display angle. Practise on two MP4s whose filenames hide different audio codecs.",
+            "url": "https://clipturn.app/identify-video-codec.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Codecs & quality"
+          },
+          {
+            "@type": "HowTo",
+            "name": "Read the file in ClipTurn",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Open Details",
+                "text": "Open a supported recording in Rotate Video and select the filename or Details. For a copy-only import, inspect the proposed tracks in Convert."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Read Picture",
+                "text": "Record the codec, bit depth, coded and displayed sizes, angle and frame rate. HEVC Main10 and 8-bit HEVC can take different encoder paths."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Read Sound",
+                "text": "Count tracks, then count channels inside each one. Two mono languages are different from one stereo mix."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does an MP4 always contain H.264?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. An MP4 can carry several video codecs. ClipTurn offers H.264, HEVC and AV1 MP4 encoding profiles."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to find the video and audio codecs in a file</h1>
+          <p>Write down three things before looking for a decoder. The container holds the tracks, the video codec describes the picture, and each audio track can have its own codec.</p>
+          <div class="topic-links"><a href="#details">Read the file in ClipTurn</a> <a href="#practice">Two MP4s, one picture</a><a href="guides.html?category=quality#library">Codecs &amp; quality</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#details">Read the file in ClipTurn</a></li>
+              <li><a href="#practice">Two MP4s, one picture</a></li>
+              <li><a href="#probe">Optional check with ffprobe</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="details">
+            <h2>Read the file in ClipTurn</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Open Details</h3><p>Open a supported recording in Rotate Video and select the filename or Details. For a copy-only import, inspect the proposed tracks in Convert.</p></div></li>
+              <li><div><h3>Read Picture</h3><p>Record the codec, bit depth, coded and displayed sizes, angle and frame rate. HEVC Main10 and 8-bit HEVC can take different encoder paths.</p></div></li>
+              <li><div><h3>Read Sound</h3><p>Count tracks, then count channels inside each one. Two mono languages are different from one stereo mix.</p></div></li>
+            </ol>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Possible label</th><th scope="col">Read it as</th><th scope="col">Next decision</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">avc1 or H.264</th><td>AVC video</td><td>If the player shows a picture, check sound separately.</td></tr>
+                  <tr><th scope="row">hvc1 or hev1</th><td>HEVC / H.265 video</td><td>Check bit depth and HDR before selecting a new codec.</td></tr>
+                  <tr><th scope="row">DIVX or XVID</th><td>Often MPEG-4 Part 2 in AVI</td><td>Confirm the actual decoder name before choosing a stream copy.</td></tr>
+                  <tr><th scope="row">apch</th><td>ProRes 422 HQ</td><td>Check for timecode and separate audio tracks.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="practice">
+            <h2>Two MP4s, one picture</h2>
+            <p>Download <a href="assets/samples/fjord-ac3.mp4" download>sample A</a> and <a href="assets/samples/fjord-aac.mp4" download>sample B</a>. Both have a 960 × 540 H.264 picture at 24 fps. In Sound, look for AC-3 in A and AAC in B. If only B plays sound, you have isolated a useful difference without re-encoding your own footage.</p>
+          </section>
+
+          <section class="manual-topic" id="probe">
+            <h2>Optional check with ffprobe</h2>
+            <p>If you have <a href="https://ffmpeg.org/ffprobe.html">ffprobe</a> installed, run this in the sample folder. It reports one row per track. Read the codec type before interpreting the name.</p>
+            <pre class="guide-command"><code>ffprobe -v error -show_entries stream=index,codec_type,codec_name,codec_tag_string,pix_fmt,width,height,channels -of compact fjord-ac3.mp4</code></pre>
+            <p>Compare the result with the <a href="formats.html#decoders">built-in decoder list</a>. A decoder entry describes reading support. Use System Capabilities to check whether a particular encoder is available.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Does an MP4 always contain H.264?</h3><p>No. An MP4 can carry several video codecs. ClipTurn offers H.264, HEVC and AV1 MP4 encoding profiles.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="convert-audio-to-aac.html">Change the sound</a> · <a href="video-codec-comparison.html">Compare four encoders</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+  </body>
+</html>

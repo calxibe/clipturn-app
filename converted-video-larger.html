@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Why is my converted video larger than the original?</title>
+    <meta
+      name="description"
+      content="Calculate the space used by each soundtrack. See a measured case where a larger H.264 export kept less of the original picture."
+    />
+    <link rel="canonical" href="https://clipturn.app/converted-video-larger.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="Why is my converted video larger than the original?" />
+    <meta
+      property="og:description"
+      content="Calculate the space used by each soundtrack. See a measured case where a larger H.264 export kept less of the original picture."
+    />
+    <meta property="og:url" content="https://clipturn.app/converted-video-larger.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Why is my converted video larger than the original?" />
+    <meta name="twitter:description" content="Calculate the space used by each soundtrack. See a measured case where a larger H.264 export kept less of the original picture." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Why is my converted video larger than the original?",
+                "item": "https://clipturn.app/converted-video-larger.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "Why is my converted video larger than the original?",
+            "description": "Calculate the space used by each soundtrack. See a measured case where a larger H.264 export kept less of the original picture.",
+            "url": "https://clipturn.app/converted-video-larger.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Convert video"
+          },
+          {
+            "@type": "HowTo",
+            "name": "Reduce size deliberately",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Check the source",
+                "text": "In Details, compare duration, frame size and bitrate. A lossless FFV1 copy or a ProRes editing file can be much larger by design."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Pick one constraint",
+                "text": "Use video bitrate or estimated size in Conversion settings. Avoid setting both. Keep tracks that matter to you."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Compare difficult scenes",
+                "text": "Test motion, fine text and a dark gradient. If they suffer, return to the source and increase the budget."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Will doubling the requested bitrate always double file size?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. In our static text test the H.264 output was 112,691 bytes at 900 kb/s and 108,349 at 1,800 kb/s. Content and the encoder affect the actual result."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">Why is my converted video larger than the original?</h1>
+          <p>Check duration, combined bitrate and track count before changing resolution. File size measures how many bytes were written. It cannot tell you how close the picture is to the original.</p>
+          <div class="topic-links"><a href="#example">A larger file that scored lower</a> <a href="#budget">Budget for each soundtrack</a><a href="guides.html?category=convert#library">Convert video</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#example">A larger file that scored lower</a></li>
+              <li><a href="#budget">Budget for each soundtrack</a></li>
+              <li><a href="#control">Reduce size deliberately</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="example">
+            <h2>A larger file that scored lower</h2>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Same five-second scene</th><th scope="col">File size</th><th scope="col">VMAF vs source</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-2.mp4" download>Second H.264 encode</a></th><td>551,962 bytes</td><td>92.28</td></tr>
+                  <tr><th scope="row">Third H.264 encode</th><td>946,062 bytes</td><td>91.70</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/encode-h264-10.mp4" download>Tenth H.264 encode</a></th><td>886,907 bytes</td><td>89.62</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Each pass used the previous result and requested 900 kb/s. The third file grew by about 71% while its measured similarity fell. A short clip can miss a bitrate target by a large margin. The tests do not isolate a single reason for that jump. <a href="assets/quality/results.csv" download>Download measurements</a>.</p>
+          </section>
+
+          <section class="manual-topic" id="budget">
+            <h2>Budget for each soundtrack</h2>
+            <p>For a ten-minute clip and a 100 MiB target, ClipTurn reserves 2% in its estimate. That leaves about 1,370 kb/s across audio and video. One AAC track at 192 kb/s leaves about 1,178 kb/s for video. Two leave about 986 kb/s.</p>
+            <pre class="guide-command"><code>100 × 8388.608 × 0.98 ÷ 600 − (2 × 192) ≈ 986 kb/s</code></pre>
+            <p>The factor converts MiB to decimal kilobits. The estimate changes for copied audio with a known bitrate. A size target is an estimate, so leave margin for a hard upload limit.</p>
+          </section>
+
+          <section class="manual-topic" id="control">
+            <h2>Reduce size deliberately</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Check the source</h3><p>In Details, compare duration, frame size and bitrate. A lossless FFV1 copy or a ProRes editing file can be much larger by design.</p></div></li>
+              <li><div><h3>Pick one constraint</h3><p>Use video bitrate or estimated size in Conversion settings. Avoid setting both. Keep tracks that matter to you.</p></div></li>
+              <li><div><h3>Compare difficult scenes</h3><p>Test motion, fine text and a dark gradient. If they suffer, return to the source and increase the budget.</p></div></li>
+            </ol>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Will doubling the requested bitrate always double file size?</h3><p>No. In our static text test the H.264 output was 112,691 bytes at 900 kb/s and 108,349 at 1,800 kb/s. Content and the encoder affect the actual result.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="legacy-video-to-mp4.html?source=wmv#compare">Compare 18 file sizes</a> · <a href="video-codec-comparison.html">Inspect both rates</a> · <a href="video-archive-formats.html">Why archive files grow</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+  </body>
+</html>

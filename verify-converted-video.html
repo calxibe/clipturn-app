@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to verify a converted video before sharing it</title>
+    <meta
+      name="description"
+      content="Check a converted copy at four levels. Compare decoded pictures, packet hashes, playback timing and the tracks a recipient actually gets."
+    />
+    <link rel="canonical" href="https://clipturn.app/verify-converted-video.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to verify a converted video before sharing it" />
+    <meta
+      property="og:description"
+      content="Check a converted copy at four levels. Compare decoded pictures, packet hashes, playback timing and the tracks a recipient actually gets."
+    />
+    <meta property="og:url" content="https://clipturn.app/verify-converted-video.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to verify a converted video before sharing it" />
+    <meta name="twitter:description" content="Check a converted copy at four levels. Compare decoded pictures, packet hashes, playback timing and the tracks a recipient actually gets." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to verify a converted video before sharing it",
+                "item": "https://clipturn.app/verify-converted-video.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to verify a converted video before sharing it",
+            "description": "Check a converted copy at four levels. Compare decoded pictures, packet hashes, playback timing and the tracks a recipient actually gets.",
+            "url": "https://clipturn.app/verify-converted-video.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Video preservation"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does a verified result guarantee equal visual quality?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Verification checks the promised operation and output properties. A lossy encode can still change detail. Compare the same frames for a visual decision."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to verify a converted video before sharing it</h1>
+          <p>Decide what was supposed to stay the same. A new encode should have a different bitstream. An audio-only conversion should preserve the encoded picture when the video can be copied.</p>
+          <div class="topic-links"><a href="#checks">Four checks for a saved video</a> <a href="#example">Try two controlled files</a><a href="guides.html?category=preserve#library">Video preservation</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#checks">Four checks for a saved video</a></li>
+              <li><a href="#example">Try two controlled files</a></li>
+              <li><a href="#record">Keep a useful handoff record</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="checks">
+            <h2>Four checks for a saved video</h2>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Question</th><th scope="col">Check</th><th scope="col">Limit</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Is this the file I just exported?</th><td>Use Recent Jobs to locate the output. Reopen Details and check recorded verification when available.</td><td>Two files in a folder can share a thumbnail.</td></tr>
+                  <tr><th scope="row">Did the video survive unchanged?</th><td>For a promised stream copy, compare video packet hashes in order.</td><td>Payload hashes exclude timestamps and other streams.</td></tr>
+                  <tr><th scope="row">Did I get all the content?</th><td>Compare duration, final scene, audio languages, chapters and subtitle timing.</td><td>Matching duration can conceal an incorrect track selection.</td></tr>
+                  <tr><th scope="row">Can the recipient play it?</th><td>Open the delivered version in the intended player and check picture and sound.</td><td>An upload service can create its own version.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="example">
+            <h2>Try two controlled files</h2>
+            <p>Compare <a href="assets/samples/fjord-ac3.mp4" download>the AC-3 original</a> and <a href="assets/samples/fjord-aac.mp4" download>the AAC copy</a>. Each has 120 H.264 packets. Both have the same video payload hash. The audio packet count changed from 157 to 237. That count alone cannot establish that a section of sound was added or lost.</p>
+            <pre class="guide-command"><code>ffmpeg -v error -i fjord-aac.mp4 -map 0:v:0 -c copy -f hash -hash sha256 -</code></pre>
+            <p>Repeat with <code>fjord-ac3.mp4</code>. The video hash starts with <code>a64c83d68ce8</code>. Replace <code>0:v:0</code> with <code>0:a:0</code> to compare the differing soundtracks. <a href="assets/samples/fjord-checks.csv" download>Download the SHA-256 results (CSV)</a>.</p>
+          </section>
+
+          <section class="manual-topic" id="record">
+            <h2>Keep a useful handoff record</h2>
+            <p>In <strong>Details</strong>, check the final tracks. Automatic can retry by encoding a track that initially looked safe to copy. If the result says <strong>Recovered copy</strong>, play through the damaged section. A <a href="manual.html#avi-recovery">recovered MP4</a> can pass verification while a picture repeats or part of it freezes.</p>
+            <p>Record the source name, export profile, angle, retained audio languages, intentional omissions and the output SHA-256. If a recipient reports a different version, compare that file hash before diagnosing the player. <a href="manual.html#verification">Read what ClipTurn verifies</a>.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Does a verified result guarantee equal visual quality?</h3><p>Verification checks the promised operation and output properties. A lossy encode can still change detail. Compare the same frames for a visual decision.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="video-quality-experiment.html">Measure re-encoding loss</a> · <a href="preserve-video-tracks.html">Check subtitle timing</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+  </body>
+</html>

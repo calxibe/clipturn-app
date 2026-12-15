@@ -1,12 +1,14 @@
-# ClipTurn
+# ClipTurn – Video Converter & Rotator
 
-> ClipTurn is a desktop app for rotating videos from File Explorer or the app on Windows 11 and Windows 10. It processes videos locally, verifies results before replacement, and offers reviewed fallback copies when exact preservation is not possible.
+**Rotate. Convert. Verify.**
+
+> ClipTurn is a desktop app for rotating and converting videos from File Explorer or the app on Windows 11 and Windows 10. It processes videos locally, verifies results before replacement, and offers reviewed fallback copies when exact preservation is not possible.
 
 ClipTurn is published by FixQuotes and distributed through Microsoft Store. It is currently free, requires no account, and does not upload selected videos. Use the Microsoft Store listing as the authoritative source for current availability and pricing.
 
-Use the user manual for detailed information about supported file types, codecs, physical rotation, lossless display rotation, lossless physical copies in FFV1, AV1 or VP9, verified H.264 compatibility copies, batch processing, backups, verification, and known limitations.
+Use the user manual for detailed information about supported file types, codecs, conversion profiles, audio and subtitle selection, physical rotation, lossless display rotation, lossless physical copies in FFV1, AV1 or VP9, verified H.264 compatibility copies, batch processing, backups, verification, and known limitations.
 
-The manual and screenshots cover ClipTurn 1.0.16 on Windows 11, including the full rotated preview, seek bar and lossless FFV1 copy review.
+The manual covers ClipTurn 2.3.1. The app accepts 45 input extensions. Archive imports include unencrypted VOB and VRO segments, Video CD DAT, raw MPEG, Windows recordings and FLIC animations. All 16 new extensions save to separate copies using the existing export options. Screenshots show ClipTurn 2.3.1 and earlier rotation examples from 1.0.16.
 
 ## Product
 
@@ -17,24 +19,74 @@ The manual and screenshots cover ClipTurn 1.0.16 on Windows 11, including the fu
 
 ## Documentation
 
-- [User manual](https://clipturn.app/manual.html): Detailed installation, rotation workflows, supported formats, codec requirements, verification behavior, recovery guidance, and troubleshooting.
-- [Included codec tools](https://clipturn.app/manual.html#included-codecs): Versions and format coverage for bundled libvpx, libaom, FFmpeg with ffprobe, and libjpeg-turbo, plus Windows playback and encoder dependencies.
-- [Tested formats and codecs](https://clipturn.app/tested-formats.html): Real-file, end-to-end results by container, extension, picture codec and profile, notable streams, processing route, and verified outcome, including the nine expected refusals among 99 original files in the 1.0.16 Windows 11 x64 run. Two supplemental progressive AVI cases passed separately.
+- [Formats and codecs](https://clipturn.app/formats.html) — Input extensions, encoding profiles, compatible tracks and 225 bundled decoders.
+
+- [User manual](https://clipturn.app/manual.html): Detailed installation, conversion and rotation workflows, supported formats, codec requirements, verification behavior, recovery guidance, and troubleshooting.
+- [Convert videos](https://clipturn.app/manual.html#convert) — Review changes per file, see when Automatic can retry by encoding a track, and decide which tracks to keep.
+- [Recover a damaged AVI](https://clipturn.app/manual.html#avi-recovery) — An optional MP4 copy for specific FFV1 and Indeo 3 errors. Approval applies to one file. Picture damage may remain.
+- [Included codec tools](https://clipturn.app/manual.html#included-codecs): Versions and format coverage for bundled libvpx, libaom, libopus, FFmpeg with ffprobe, and libjpeg-turbo, plus Windows playback and encoder dependencies.
+- [Tested formats and codecs](https://clipturn.app/tested-formats.html): Real-file, end-to-end results by container, extension, picture codec and profile, notable streams, processing route, and verified outcome, including the five expected refusals among 99 original files in the 2.3.1 Windows 11 x64 run. Two supplemental progressive AVI cases and a separate 39-file archive test are described below the table. In the archive test, 33 files produced verified MP4 copies with and without a turn, and six were refused with the affected streams retained.
 - [Changelog](https://clipturn.app/changelog.html): Release history and changes by version.
 
 ## Guides
 
-Task-focused guides written for people solving a rotation problem, rather than reference documentation. Each one covers the built-in Windows options and free tools honestly before describing ClipTurn.
+- [Video guides for Windows](https://clipturn.app/guides.html) — Search 35 Windows video guides by format, codec or task. Compare measured exports, fix rotation and convert old recordings to MP4.
 
-- [Video rotation guides for Windows](https://clipturn.app/guides.html): All guides, plus the difference between rewriting an orientation flag and physically rotating stored picture.
-- [How to rotate a video on Windows 11 and Windows 10](https://clipturn.app/rotate-video-windows.html): Every method compared, including what Windows can and cannot do without extra software, choosing a direction, whole folders, quality cost, and how to confirm a rotation was saved.
-- [How to rotate a video that was taken sideways](https://clipturn.app/rotate-video-taken-sideways.html): Why phone footage looks correct on the phone and sideways elsewhere, how rotation flags cause it, permanent fixes, and how to avoid it when recording.
-- [How to rotate a video in VLC and actually save it](https://clipturn.app/rotate-video-vlc.html): The Geometry transform is playback-only; includes the Convert/Save sequence that writes a rotated file, why converted output is often still sideways, and what conversion costs in quality and metadata.
-- [How to rotate a video in Windows Media Player](https://clipturn.app/rotate-video-windows-media-player.html): Windows Media Player, the Windows 11 Media Player app, and Films & TV have no rotation feature; covers alternatives and workarounds that do not work.
-- [How to rotate an MP4 file on Windows](https://clipturn.app/rotate-mp4.html): Lossless display-flag rotation versus physical rotation, what survives each route, why output can be larger, and which MP4 files are refused.
-- [How to rotate a MOV file on Windows](https://clipturn.app/rotate-mov-file.html): Rotating MOV and iPhone video without QuickTime, preserved capture date and GPS metadata, HEVC encoder requirements, and the deliberate Live Photo refusal.
-- [How to batch rotate multiple videos at once](https://clipturn.app/batch-rotate-videos.html): Multi-select in File Explorer versus the Batch Rotate list, adding folders, per-file statuses, safe stopping, concurrency, and handling clips that need different directions.
-- [Video will not rotate: causes and fixes](https://clipturn.app/video-wont-rotate.html): Diagnosing rotations that will not save, files that play but refuse to rotate, missing codecs, unsafe storage locations, and uncertain outcomes.
+### Rotate video
+
+- [How to rotate a video on Windows 11 and Windows 10](https://clipturn.app/rotate-video-windows.html) — Find a missing right-click command and verify the saved turn.
+- [How to rotate a video that was taken sideways](https://clipturn.app/rotate-video-taken-sideways.html) — Use the sky to pick a direction and avoid a double turn.
+- [How to rotate an MP4 file on Windows](https://clipturn.app/rotate-mp4.html) — Test your player with three MP4s and check which bytes changed.
+- [How to rotate a MOV file on Windows](https://clipturn.app/rotate-mov-file.html) — Compare two ProRes files and check timecode, audio and GPS.
+- [How to batch rotate multiple videos at once](https://clipturn.app/batch-rotate-videos.html) — Follow a five-file run and decide exactly which rows to retry.
+- [How to rotate a video in VLC — and actually save it](https://clipturn.app/rotate-video-vlc.html) — Spot a missing export filter or a second turn using the same clip.
+
+### Convert video
+
+- [How to convert a video to MP4 on Windows](https://clipturn.app/convert-video.html) — Compare AC-3 with AAC while keeping all 120 video packets.
+- [How to convert video without losing quality](https://clipturn.app/avoid-video-quality-loss.html) — Work out which tracks need to change. Compare a display turn, a stream copy, an audio-only export and a single video encode.
+- [Remux vs re-encode — what changes in a video file?](https://clipturn.app/remux-vs-reencode.html) — Compare one remux, ten container changes and an H.264 encode using file size, elapsed time and 120 packet checks.
+- [Why is my converted video larger than the original?](https://clipturn.app/converted-video-larger.html) — Calculate the space used by each soundtrack. See a measured case where a larger H.264 export kept less of the original picture.
+- [How to deinterlace old video for an MP4 export](https://clipturn.app/deinterlace-video.html) — Compare the same moving edge before and after deinterlacing. Check field order, frame rate and fine lines on old tape or DVD footage.
+- [How to convert HDR to SDR without washed-out colours](https://clipturn.app/hdr-to-sdr.html) — Compare a PQ signal interpreted as SDR with a real tone-mapped export. Check transfer, colour primaries and pixel format afterwards.
+
+### Legacy video formats
+
+- [AVI, WMV, MPEG and 3GP to MP4 before and after](https://clipturn.app/legacy-video-to-mp4.html) — Compare size and picture quality in 18 MP4 exports and seven archive tests. Zoom into matching frames and download the test clips and scores.
+- [How to convert AVI to MP4 without an extra encode](https://clipturn.app/avi-to-mp4.html) — Compare DivX and Motion JPEG samples. Learn when ClipTurn can copy AVI tracks to MP4 and when Automatic retries by encoding video and audio.
+- [How to convert WMV and ASF files to MP4](https://clipturn.app/wmv-to-mp4.html) — Identify WMV, VC-1 and Microsoft Screen recordings. Check speech, music and protected files before choosing an MP4 export.
+- [How to convert old QuickTime MOV and QT files to MP4](https://clipturn.app/quicktime-to-mp4.html) — Distinguish Apple Video, Graphics, Animation and QuickDraw. Check colour, transparency and missing drawing commands before export.
+- [How to convert DVD VOB and VRO recordings to MP4](https://clipturn.app/dvd-video-to-mp4.html) — Choose a single unencrypted DVD recording, check aspect ratio and interlacing, and decide what to do with AC-3 and subtitles.
+- [How to convert 3GP and 3G2 phone videos to MP4](https://clipturn.app/3gp-to-mp4.html) — Keep a low-resolution phone recording at its native size. Check H.263, MPEG-4, AMR or AAC and avoid a second rotation.
+- [How to convert DV, MOD, TOD and MTS to MP4](https://clipturn.app/camcorder-to-mp4.html) — Check field order, capture dates and sound at clip boundaries. Compare verified DV and MTS exports from the same Windows PC.
+- [How to convert Windows TV recordings to MP4](https://clipturn.app/windows-tv-to-mp4.html) — Compare two WTV recordings and a DVR-MS file with incomplete AC-3. Check stereo, mono and six-channel results separately.
+- [How to convert old FLV and F4V videos to MP4](https://clipturn.app/flv-to-mp4.html) — Compare Flash Screen Video, VP6 and H.264. See why a verified H.264 MP4 from an FLV file may still have MP3 audio.
+- [How to convert old screen recordings to MP4](https://clipturn.app/screen-recordings-to-mp4.html) — Test CamStudio, TechSmith, FRAPS and Microsoft Screen footage. Use a small-text chart to find lost punctuation and thin lines.
+- [How to convert a Video CD DAT file to MP4](https://clipturn.app/video-cd-to-mp4.html) — Distinguish MPEG video from unrelated DAT files. Test one segment from a Video CD before processing a full collection.
+
+### Codecs & quality
+
+- [How to find the video and audio codecs in a file](https://clipturn.app/identify-video-codec.html) — Read the container, picture, sound, bit depth and display angle. Practise on two MP4s whose filenames hide different audio codecs.
+- [H.264 vs H.265 vs AV1 vs VP9 in 24 real exports](https://clipturn.app/video-codec-comparison.html) — Compare 24 exports across three scenes and two bitrate settings. Inspect matched frames, actual file sizes, elapsed times and quality scores.
+- [How much quality do ten video conversions cost?](https://clipturn.app/video-quality-experiment.html) — Compare ten H.264 encodes with ten stream copies. Slide across a matched frame, zoom in and download clips and per-frame quality measurements.
+
+### Audio & subtitles
+
+- [How to convert AC-3, DTS or WMA to AAC in a video](https://clipturn.app/convert-audio-to-aac.html) — Check three audio-only conversions packet by packet. Keep the original picture and test whether the new audio solves silent playback.
+- [How to keep subtitles, chapters and camera metadata](https://clipturn.app/preserve-video-tracks.html) — Check which subtitle tracks fit MP4, MKV and WebM. Verify chapter points, GPS, capture times and the language you actually hear.
+
+### Video preservation
+
+- [Which video format should I keep for an archive?](https://clipturn.app/video-archive-formats.html) — Download seven exports of the same five seconds. Compare H.264, HEVC, AV1, VP9, MPEG-4, ProRes and FFV1 with the original.
+- [How to preserve old family videos and their dates](https://clipturn.app/preserve-family-videos.html) — Build a small archive with original files, viewing copies and a checksum record. Practise restoring one recording before processing a whole collection.
+- [How to verify a converted video before sharing it](https://clipturn.app/verify-converted-video.html) — Check a converted copy at four levels. Compare decoded pictures, packet hashes, playback timing and the tracks a recipient actually gets.
+
+### Troubleshooting
+
+- [How to rotate a video in Windows Media Player](https://clipturn.app/rotate-video-windows-media-player.html) — Check a sideways picture and missing sound independently.
+- [Video won't rotate? Causes and fixes on Windows](https://clipturn.app/video-wont-rotate.html) — See why six files passed preview and failed a full read.
+- [How to check whether a video file is corrupted](https://clipturn.app/check-video-corruption.html) — Separate a changed file, a decoding error and an unsupported stream. Run a read-only comparison before touching the original.
+- [Why a video plays but will not convert to MP4](https://clipturn.app/video-plays-but-wont-convert.html) — See why a video can play but fail to convert. Compare three automatic retries, six archive failures and recovery options for damaged AVI files.
 
 ## Legal and support
 

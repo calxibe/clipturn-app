@@ -6,28 +6,29 @@
     <title>How to Rotate a Video That Was Taken Sideways | ClipTurn</title>
     <meta
       name="description"
-      content="Why a sideways clip looks fine on your phone and wrong on your PC, how to turn it the right way up for good on Windows, and how to stop it happening."
+      content="Find the right turn from the sky or horizon. See why a phone clip that looks upright in preview may need a new encode with no extra rotation."
     />
     <link rel="canonical" href="https://clipturn.app/rotate-video-taken-sideways.html" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1022" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
     <meta name="robots" content="index,follow" />
     <meta name="author" content="FixQuotes" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="ClipTurn" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
     <meta property="og:title" content="How to Rotate a Video That Was Taken Sideways" />
     <meta
       property="og:description"
-      content="Why a sideways clip looks fine on the phone and wrong elsewhere — and how to fix it permanently on Windows."
+      content="Find the right turn from the sky or horizon. See why a phone clip that looks upright in preview may need a new encode with no extra rotation."
     />
     <meta property="og:url" content="https://clipturn.app/rotate-video-taken-sideways.html" />
     <meta property="og:image" content="https://clipturn.app/og.png" />
-    <meta property="og:image:alt" content="ClipTurn video rotator for Windows 11 and Windows 10" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="How to Rotate a Video That Was Taken Sideways" />
-    <meta name="twitter:description" content="Why a sideways clip looks fine on the phone and wrong elsewhere — and how to fix it for good." />
+    <meta name="twitter:description" content="Find the right turn from the sky or horizon. See why a phone clip that looks upright in preview may need a new encode with no extra rotation." />
     <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -47,7 +48,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Video rotation guides",
+            "name": "Guides",
             "item": "https://clipturn.app/guides.html"
           },
           {
@@ -64,11 +65,16 @@
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": "How to rotate a video that was taken sideways",
-        "description": "Why sideways footage looks correct on a phone and wrong on a computer, and how to permanently rotate it on Windows.",
+        "description": "Find the right turn from the sky or horizon. See why a phone clip that looks upright in preview may need a new encode with no extra rotation.",
         "inLanguage": "en",
         "url": "https://clipturn.app/rotate-video-taken-sideways.html",
-        "dateModified": "2026-11-25",
+        "dateModified": "2026-12-15",
         "publisher": {
+          "@type": "Organization",
+          "name": "FixQuotes",
+          "url": "https://fixquotes.com/docs/about/"
+        },
+        "author": {
           "@type": "Organization",
           "name": "FixQuotes",
           "url": "https://fixquotes.com/docs/about/"
@@ -79,29 +85,28 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "Rotate a video that was filmed sideways",
-        "description": "Turn sideways footage the right way up on Windows without relying on a player's rotation-flag support.",
-        "totalTime": "PT3M",
+        "name": "Save a turn from Windows",
+        "description": "Start with the picture in the export preview. If it already looks right, adding another 90° can put it back on its side.",
         "step": [
           {
             "@type": "HowToStep",
-            "name": "Work out the direction",
-            "text": "Open the clip and look at where the top of the scene sits. Top on the left needs a clockwise quarter turn; top on the right needs an anticlockwise quarter turn; upside down needs 180 degrees."
+            "name": "Check more than one frame",
+            "text": "Look near the start, middle and end. If the phone rolled during recording, split the clip first."
           },
           {
             "@type": "HowToStep",
-            "name": "Copy irreplaceable footage first",
-            "text": "Rotation writes a new file. Keep an independent copy of anything you cannot film again."
+            "name": "Preview the final angle",
+            "text": "Right-click and choose Open in ClipTurn. Use the direction buttons until the picture is right. For 180°, set the whole turn before saving."
           },
           {
             "@type": "HowToStep",
-            "name": "Rotate the file itself",
-            "text": "Right-click the video in File Explorer, open the ClipTurn submenu and choose Rotate video left or Rotate video right, so the stored picture is turned rather than a flag being set."
+            "name": "Protect the original",
+            "text": "Enable Create a backup before replacement in Settings, or convert to a separate file. Direct Explorer rotation keeps no backup."
           },
           {
             "@type": "HowToStep",
-            "name": "Confirm it stuck",
-            "text": "Open the file in a different program and check Properties, Details, where the frame width and height should have swapped."
+            "name": "Save once",
+            "text": "Check the result message. If ClipTurn offers a separate display copy, test that your destination respects the flag before choosing it."
           }
         ]
       }
@@ -113,42 +118,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Why was my video recorded sideways?",
+            "name": "Can I tell the direction from 1080 × 1920?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It was not, strictly speaking. Phone camera sensors have a fixed orientation, so the picture is nearly always stored the same way round regardless of how you held the phone. The phone records how it was tilted as a rotation flag in the file. Players that read the flag turn the picture for you; players that ignore it show the stored picture, which looks sideways."
+              "text": "No. Those numbers give the shape of the frame. Use a recognizable upright object to distinguish left from right."
             }
           },
           {
             "@type": "Question",
-            "name": "Why does my video look fine on my phone but sideways on my computer?",
+            "name": "Why is the thumbnail still sideways?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The phone wrote a rotation flag and reads it back, so it always looks right there. Some desktop software, older editors, projectors, televisions and upload processors ignore that flag and display the raw stored picture instead. Nothing is corrupted — two pieces of software simply disagree about a single value."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I permanently rotate a sideways video?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Rotate the stored picture rather than the flag. On Windows, install ClipTurn from Microsoft Store, right-click the video in File Explorer and choose Rotate video left or Rotate video right. The saved picture has the new orientation, without relying on a rotation flag. The player must still support the resulting codec and container."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will rotating a sideways video lose quality?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A typical phone video needs a lossy re-encode for a physical turn. A display-only copy preserves the encoded picture. Eligible AVI, FFV1, AV1 and VP9 physical turns can also be lossless."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I stop my phone recording sideways videos?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Unlock rotation before you start filming rather than after, and let the camera app settle in the orientation you want before pressing record. Rotating the phone mid-recording does not change the orientation of a clip that has already started. Avoid holding the phone flat while opening the camera, because the app cannot tell which way up you intend to be."
+              "text": "A cached thumbnail can outlive the edit. Open the saved file and check moving frames before rotating again."
             }
           }
         ]
@@ -162,33 +143,20 @@
     <header class="site-header">
       <div class="shell nav-shell">
         <a class="brand-link" href="/" aria-label="ClipTurn home">
-          <img class="brand-mark" src="assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
           <span class="brand-name">Clip<span>Turn</span></span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Open navigation"
-        >
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
           <span class="menu-lines" aria-hidden="true"></span>
         </button>
         <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          <a href="/#how">How it works</a>
-          <a href="pricing.html">Pricing</a>
-          <a href="guides.html" aria-current="page">Guides</a>
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
           <a href="manual.html">Manual</a>
-          <a href="changelog.html">Changelog</a>
-          <a
-            class="nav-download"
-            href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            Microsoft Store
-          </a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
         </nav>
       </div>
     </header>
@@ -200,17 +168,12 @@
             <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
           </nav>
           <h1 id="guide-title">How to rotate a video that was taken sideways</h1>
-          <p>
-            Almost nobody actually films sideways. The camera stores the picture one way round and writes down
-            how you were holding the phone, and then two pieces of software disagree about that note. Here is what
-            is really happening, how to turn the stored picture so it no longer relies on a rotation flag, and how to stop it
-            happening on the next one.
-          </p>
+          <p>Start with the picture in the export preview. If it already looks right, adding another 90° can put it back on its side.</p>
           <div class="manual-hero-actions">
-            <a class="button button-primary" href="#fix">Fix it now</a>
-            <a class="button button-secondary" href="#why">Why it happened</a>
+            <a class="button button-primary" href="#direction">Find the direction</a>
+            <a class="button button-secondary" href="#flag">Already upright in preview?</a>
           </div>
-          <p class="updated">Windows 11 and Windows 10 &middot; updated <time datetime="2026-11-25" data-page-updated>November 2026</time></p>
+          <p class="updated">Windows 11 and Windows 10 &middot; updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
         </div>
       </section>
 
@@ -229,355 +192,90 @@
           <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
             <p>On this page</p>
             <ol>
-              <li><a href="#why">Why it looks sideways</a></li>
-              <li><a href="#direction">Which way does it need to turn?</a></li>
-              <li><a href="#fix">Fix it permanently on Windows</a></li>
-              <li><a href="#flag">The lossless shortcut, and its catch</a></li>
-              <li><a href="#verify">Check the fix actually held</a></li>
-              <li><a href="#several">A whole holiday's worth of clips</a></li>
-              <li><a href="#prevent">Stopping it happening again</a></li>
+              <li><a href="#direction">Where is the sky?</a></li>
+              <li><a href="#flag">Already upright in preview?</a></li>
+              <li><a href="#why">Why devices disagree</a></li>
+              <li><a href="#fix">Save a turn from Windows</a></li>
+              <li><a href="#verify">Check the delivered copy</a></li>
+              <li><a href="#several">Group phone clips</a></li>
+              <li><a href="#prevent">If the phone turned mid-shot</a></li>
               <li><a href="#faq">Common questions</a></li>
             </ol>
           </nav>
         </aside>
 
         <article class="manual-article">
-          <section class="manual-topic" id="why">
-            <p class="eyebrow">The cause</p>
-            <h2>Why it looks sideways on one device and fine on another</h2>
-            <p class="manual-lede">
-              Your phone did not record the picture crooked. It recorded the picture, and separately recorded a
-              note saying which way up you were holding it.
-            </p>
-            <p>
-              A phone's camera sensor is fixed in the body of the handset, so the raw picture comes off it the
-              same way round no matter how you hold the phone. Rather than rearranging millions of pixels while
-              recording, the phone stores the picture as the sensor saw it and adds a single rotation value to
-              the file &mdash; 90&deg;, 180&deg; or 270&deg;. Every player is expected to read that value and turn
-              the picture before drawing it.
-            </p>
-            <p>Most do. Some do not, and that is the entire problem:</p>
-
-            <div class="manual-table-wrap" tabindex="0">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Usually reads the rotation flag</th>
-                    <th scope="col">Often ignores it</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>The phone that filmed it</td>
-                    <td>Older desktop video editors</td>
-                  </tr>
-                  <tr>
-                    <td>Modern desktop players</td>
-                    <td>Projectors and some smart TVs</td>
-                  </tr>
-                  <tr>
-                    <td>Web browsers</td>
-                    <td>Media players built into older hardware</td>
-                  </tr>
-                  <tr>
-                    <td>Major social platforms</td>
-                    <td>Upload and conversion pipelines that re-encode</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="manual-callout info">
-              <strong>Nothing is broken or corrupted.</strong>
-              <p>
-                The file is completely valid. Two programs simply disagree about one number in its header. That is
-                also why the problem seems to come and go &mdash; it depends entirely on what you happen to open
-                the clip in.
-              </p>
-            </div>
-          </section>
-
           <section class="manual-topic" id="direction">
-            <p class="eyebrow">Step one</p>
-            <h2>Which way does it need to turn?</h2>
-            <p>
-              Check the direction before saving to avoid a second turn.
-              Look at where the top of the real-world scene &mdash; sky, ceiling, people's heads &mdash; has ended
-              up.
-            </p>
-
-            <div class="manual-table-wrap" tabindex="0">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Top of the scene is&hellip;</th>
-                    <th scope="col">Turn it</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">On the left of the screen</th>
-                    <td>Right, clockwise, 90&deg;</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">On the right of the screen</th>
-                    <td>Left, anticlockwise, 90&deg;</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">At the bottom</th>
-                    <td>180&deg; &mdash; two quarter turns, saved once</td>
-                  </tr>
-                </tbody>
-              </table>
+            <h2>Where is the sky?</h2>
+            <p>Pause on a frame with a clear top. Indoors, use the ceiling or the tops of door frames. Match what you see in the preview.</p>
+            <div class="guide-frames">
+              <figure><div class="guide-frame left"><img src="assets/video/fjord.webp" width="960" height="540" alt="Sky at the left edge." loading="lazy" /></div><figcaption><strong>Sky on the left</strong>Turn right 90°</figcaption></figure>
+              <figure><div class="guide-frame right"><img src="assets/video/fjord.webp" width="960" height="540" alt="Sky at the right edge." loading="lazy" /></div><figcaption><strong>Sky on the right</strong>Turn left 90°</figcaption></figure>
+              <figure><div class="guide-frame down"><img src="assets/video/fjord.webp" width="960" height="540" alt="Sky below the water." loading="lazy" /></div><figcaption><strong>Sky at the bottom</strong>Turn 180° once</figcaption></figure>
             </div>
-
-            <p>
-              If you are not sure, previewing beats guessing. ClipTurn's Rotate Video tab turns the preview
-              without touching the file, so you can cycle through the directions until the clip looks right and
-              only then save.
-            </p>
-          </section>
-
-          <section class="manual-topic" id="fix">
-            <p class="eyebrow">Step two</p>
-            <h2>Fix it permanently on Windows</h2>
-            <p class="manual-lede">
-              &ldquo;Permanently&rdquo; means turning the stored picture, not the note about it. Then there is no
-              flag left for anything to ignore.
-            </p>
-
-            <div class="manual-screenshot">
-              <picture>
-                <source type="image/avif" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-475b5d507105.avif 480w, assets/screenshots/previews/store-01-explorer-flyout-768-cee9070122d6.avif 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-c4086077dbf5.avif 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-420f48b98486.avif 1920w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                <source type="image/webp" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-ef40983305f7.webp 480w, assets/screenshots/previews/store-01-explorer-flyout-768-a1a41413e057.webp 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-7a0eb1c041a1.webp 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-b137df3c2ad0.webp 1920w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                <img width="1920" height="1080" src="assets/screenshots/store-01-explorer-flyout.png" alt="The Windows File Explorer right-click menu showing rotate video left and rotate video right commands on a selected clip" loading="lazy" decoding="async" />
-              </picture>
-            </div>
-
-            <ol class="manual-steps">
-              <li>
-                <div>
-                  <h3>Copy anything irreplaceable first</h3>
-                  <p>
-                    Rotation writes a new file over the old one. For a wedding, a first birthday or anything else
-                    you cannot film twice, put a copy somewhere else before you start. This applies to every
-                    rotation tool, not just this one.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Install ClipTurn and open it once</h3>
-                  <p>
-                    It is
-                    <a href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener">free from Microsoft Store</a>
-                    and needs no account. Opening it once lets Windows register its File Explorer commands.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Right-click the clip and choose a direction</h3>
-                  <p>
-                    Open <strong>ClipTurn &ndash; Video Rotator</strong> and pick
-                    <strong>Rotate video left</strong> or <strong>Rotate video right</strong>. Select several
-                    clips first and the same turn is applied to each of them independently.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Let it check its own work</h3>
-                  <p>
-                    The turned picture is built as a separate file and fully verified &mdash; picture, audio,
-                    tracks and the metadata it promised to keep &mdash; before it is allowed to replace anything.
-                    If it cannot prove a faithful result, it stops and leaves your original alone.
-                  </p>
-                </div>
-              </li>
-            </ol>
-
-            <div class="manual-callout warning">
-              <strong>Prefer to preview and keep a backup?</strong>
-              <p>
-                Choose <strong>Open in ClipTurn</strong> from the same right-click menu instead. That loads the
-                clip in the app, where you can preview each direction before committing, and switch on
-                <strong>Create a backup before replacement</strong> in Settings so the original is kept beside the
-                result. Explorer rotations deliberately never keep a persistent backup.
-              </p>
-            </div>
+            <p>Try the <a href="assets/samples/fjord-sideways.mp4" download>sideways boat (MP4, 477 kB)</a>. A right turn should put the lighthouse on the left and the water at the bottom.</p>
           </section>
 
           <section class="manual-topic" id="flag">
-            <p class="eyebrow">The alternative</p>
-            <h2>The lossless shortcut, and its catch</h2>
-            <p>
-              There is a second way to fix a sideways clip: leave the picture alone and rewrite the rotation flag
-              so it says something different. No pixels are re-encoded, so there is no picture-quality loss.
-              ClipTurn still copies and verifies the complete file, which takes time.
-            </p>
-            <ul class="manual-check-list">
-              <li>ClipTurn offers display-orientation copies for eligible MP4, M4V, MOV and MKV files.</li>
-              <li>
-                Any player, editor or website that ignored the old flag will ignore the new one, so the clip can
-                still turn up sideways in exactly the place that caused the problem.
-              </li>
-              <li>
-                It is the right choice when the video only has to look correct in modern software and you refuse
-                to spend any quality at all.
-              </li>
-            </ul>
-            <p>
-              ClipTurn offers this as a reviewed <em>rotated copy</em> when it applies: the choice is shown to you
-              with its exact trade-offs listed, the copy is saved under a new name, and the original is never
-              replaced without approval. If the sideways clip is destined for something old or unpredictable,
-              physical rotation is the safer answer.
-              <a href="rotate-mp4.html">The MP4 guide compares both routes properly.</a>
-            </p>
+            <h2>Already upright in preview?</h2>
+            <p>We put the same <a href="assets/samples/fjord-flag.mp4" download>flagged MP4 (477 kB)</a> through ClipTurn 2.3.1 three times. The sky was already at the top in a player that read its flag. The MP4 profile was H.264 and AAC. This sample has no audio.</p>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Conversion settings</th><th scope="col">Extra turn</th><th scope="col">Stored result</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Automatic</th><td>None</td><td>540 × 960 with the original flag. A player that ignores it still sees a sideways boat.</td></tr>
+                  <tr><th scope="row">Re-encode video and audio</th><td>None</td><td>960 × 540 with the boat upright. No flag needed.</td></tr>
+                  <tr><th scope="row">Re-encode video and audio</th><td>Right 90°</td><td>540 × 960 with the sky on the right. The second turn went too far.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="manual-callout info"><strong>To fix a flag that another player ignores</strong><p>Use <strong>Convert → No rotation</strong> and force a video encode. Choose <strong>Keep original audio</strong> if the existing sound fits the target. Check the new copy in the problem player.</p></div>
+          </section>
+
+          <section class="manual-topic" id="why">
+            <h2>Why devices disagree</h2>
+            <p>A phone can store frames sideways and write a separate display instruction. One player follows it, another shows the stored frames. <a href="rotate-mp4.html#choose">Test with two versions of the same shot</a> before changing your own file.</p>
+          </section>
+
+          <section class="manual-topic" id="fix">
+            <h2>Save a turn from Windows</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Check more than one frame</h3><p>Look near the start, middle and end. If the phone rolled during recording, <a href="#prevent">split the clip first</a>.</p></div></li>
+              <li><div><h3>Preview the final angle</h3><p>Right-click and choose Open in ClipTurn. Use the direction buttons until the picture is right. For 180°, set the whole turn before saving.</p></div></li>
+              <li><div><h3>Protect the original</h3><p>Enable Create a backup before replacement in Settings, or <a href="convert-video.html">convert to a separate file</a>. Direct Explorer rotation keeps no backup.</p></div></li>
+              <li><div><h3>Save once</h3><p>Check the result message. If ClipTurn offers a separate display copy, test that your destination respects the flag before choosing it.</p></div></li>
+            </ol>
+            <a class="shot" href="assets/screenshots/2.3.1/store-03-before-after.png" data-lightbox="assets/screenshots/2.3.1/store-03-before-after.png" data-caption="Compare a frame before and after a turn.">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-03-before-after-480-293159b6fe05.avif 480w, assets/screenshots/previews/store-03-before-after-768-deec04d26e2b.avif 768w, assets/screenshots/previews/store-03-before-after-1152-a5b3ccbf8e9c.avif 1152w, assets/screenshots/previews/store-03-before-after-1452-a707d6823cec.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-03-before-after-480-167da571e3b7.webp 480w, assets/screenshots/previews/store-03-before-after-768-22807e9f31eb.webp 768w, assets/screenshots/previews/store-03-before-after-1152-d5b2ebd586bb.webp 1152w, assets/screenshots/previews/store-03-before-after-1452-4ad5d206aa74.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <img width="1452" height="968" src="assets/screenshots/2.3.1/store-03-before-after.png" alt="Compare a frame before and after a turn." loading="lazy" decoding="async" />
+                </picture>
+                <span><svg class="glyph glyph-expand" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg> Enlarge</span>
+              </a>
           </section>
 
           <section class="manual-topic" id="verify">
-            <p class="eyebrow">Step three</p>
-            <h2>Check the fix actually held</h2>
-            <p>
-              The most common false victory is a player that has quietly remembered a rotation setting. Two checks
-              settle it in under a minute.
-            </p>
-            <ol class="manual-steps compact">
-              <li>
-                <div>
-                  <h3>Open it somewhere else</h3>
-                  <p>
-                    Use a different program that supports the file's codec and container &mdash; a compatible
-                    browser or Films &amp; TV, for example. A physical turn no longer relies on the player
-                    reading a rotation flag.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Look at the dimensions</h3>
-                  <p>
-                    Right-click the file, open <strong>Properties &rarr; Details</strong> and read the frame
-                    width and height. After a real quarter turn, 1920&times;1080 becomes 1080&times;1920. If they
-                    are unchanged, the picture was not turned &mdash; only a flag was, or nothing was.
-                  </p>
-                </div>
-              </li>
-            </ol>
+            <h2>Check the delivered copy</h2>
+            <p>Open the saved filename with rotation effects off. For a shared clip, play the version the recipient actually receives. If only the shared version is sideways, send a physically upright copy and repeat the same transfer.</p>
           </section>
 
           <section class="manual-topic" id="several">
-            <p class="eyebrow">At volume</p>
-            <h2>A whole holiday's worth of clips</h2>
-            <p>
-              Sideways footage rarely arrives alone. If the phone was held the same way all afternoon, every clip
-              from that afternoon needs the same quarter turn.
-            </p>
-            <ul class="manual-check-list">
-              <li>
-                Select them all in File Explorer and rotate once &mdash; the direction applies to each file
-                separately, so a problem with one does not affect the rest.
-              </li>
-              <li>
-                For a folder, or for a mix that needs sorting first, drop it onto ClipTurn's
-                <a href="batch-rotate-videos.html">Batch Rotate</a> tab. Every row keeps its own status and reason.
-              </li>
-              <li>
-                One direction applies to a whole batch run. Clips that need the opposite turn belong in a second
-                run, not the same one.
-              </li>
-            </ul>
+            <h2>Group phone clips</h2>
+            <p>Group by where the top appears in preview. Two files with identical dimensions can need opposite turns. <a href="batch-rotate-videos.html#mixed">Run each group separately</a>.</p>
           </section>
 
           <section class="manual-topic" id="prevent">
-            <p class="eyebrow">Next time</p>
-            <h2>Stopping it happening again</h2>
-            <ul class="manual-check-list">
-              <li>
-                <strong>Settle before you record, not after.</strong> The orientation is decided when recording
-                starts. Turning the phone once the clip is running changes nothing about that clip.
-              </li>
-              <li>
-                <strong>Unlock rotation first.</strong> With rotation lock on, the phone can commit to the wrong
-                orientation before you have noticed.
-              </li>
-              <li>
-                <strong>Do not start filming with the phone flat.</strong> Held parallel to the ground, the
-                sensors cannot tell which way up you mean to be, so the phone guesses &mdash; and that guess is
-                what gets written into the file.
-              </li>
-              <li>
-                <strong>Watch for the switch mid-clip.</strong> Starting upright and rolling to landscape while
-                recording gives you a clip whose flag matches the beginning and not the rest.
-              </li>
-            </ul>
+            <h2>If the phone turned mid-shot</h2>
+            <p>Find the first frame after the phone stops rolling. Cut there in an editor and apply a different angle to each section. A single display flag or whole-file turn cannot correct both. For the next recording, stop before switching orientation and start a new clip.</p>
           </section>
 
           <section class="manual-topic" id="faq">
-            <p class="eyebrow">Answers</p>
             <h2>Common questions</h2>
-
-            <h3>Why was my video recorded sideways?</h3>
-            <p>
-              It was not, strictly speaking. Phone camera sensors have a fixed orientation, so the picture is
-              nearly always stored the same way round regardless of how you held the phone. The phone records how
-              it was tilted as a rotation flag in the file. Players that read the flag turn the picture for you;
-              players that ignore it show the stored picture, which looks sideways.
-            </p>
-
-            <h3>Why does my video look fine on my phone but sideways on my computer?</h3>
-            <p>
-              The phone wrote a rotation flag and reads it back, so it always looks right there. Some desktop
-              software, older editors, projectors, televisions and upload processors ignore that flag and display
-              the raw stored picture instead. Nothing is corrupted &mdash; two pieces of software simply disagree
-              about a single value.
-            </p>
-
-            <h3>How do I permanently rotate a sideways video?</h3>
-            <p>
-              Rotate the stored picture rather than the flag. On Windows, install ClipTurn from Microsoft Store,
-              right-click the video in File Explorer and choose <strong>Rotate video left</strong> or
-              <strong>Rotate video right</strong>. The saved picture has the new orientation, without relying
-              on a rotation flag. The player must still support the resulting codec and container.
-            </p>
-
-            <h3>Will rotating a sideways video lose quality?</h3>
-            <p>
-              A typical phone video needs a lossy re-encode for a physical turn. A display-only copy preserves the encoded picture. Eligible AVI, FFV1, AV1 and VP9 physical turns can also be lossless.
-            </p>
-
-            <h3>How do I stop my phone recording sideways videos?</h3>
-            <p>
-              Unlock rotation before you start filming rather than after, and let the camera app settle in the
-              orientation you want before pressing record. Rotating the phone mid-recording does not change the
-              orientation of a clip that has already started. Avoid holding the phone flat while opening the
-              camera, because the app cannot tell which way up you intend to be.
-            </p>
-
-            <div class="manual-callout info">
-              <strong>Where to go next</strong>
-              <p>
-                For every method on Windows compared side by side, read
-                <a href="rotate-video-windows.html">how to rotate a video on Windows</a>. If you tried VLC first,
-                <a href="rotate-video-vlc.html">this explains why the file did not change</a>. If a clip is being
-                refused, see <a href="video-wont-rotate.html">why a video will not rotate</a>.
-              </p>
-            </div>
-
-            <div class="manual-hero-actions">
-              <a
-                class="button button-primary"
-                href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-                target="_blank"
-                rel="noopener"
-              >
-                <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                Get ClipTurn free
-              </a>
-              <a class="button button-secondary" href="guides.html">All guides</a>
-            </div>
+            <h3>Can I tell the direction from 1080 × 1920?</h3><p>No. Those numbers give the shape of the frame. Use a recognizable upright object to distinguish left from right.</p>
+            <h3>Why is the thumbnail still sideways?</h3><p>A cached thumbnail can outlive the edit. Open the saved file and check moving frames before rotating again.</p>
           </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="3gp-to-mp4.html">Import an old phone recording</a> · <a href="video-quality-experiment.html">See the cost of another encode</a></p></nav>
         </article>
       </div>
     </main>
@@ -586,8 +284,8 @@
       <div class="shell">
         <div class="footer-grid">
           <div class="footer-brand">
-            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn" />
-            <p>A focused app for physical, verifiable video rotation on Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
             <p class="footer-copyright">
               &copy; 2026 FixQuotes, Norway. All rights reserved.
             </p>
@@ -598,6 +296,7 @@
               <li><a href="/">Home</a></li>
               <li><a href="manual.html">User manual</a></li>
               <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
               <li><a href="tested-formats.html">Tested formats</a></li>
               <li><a href="changelog.html">Changelog</a></li>
             </ul>
@@ -615,6 +314,14 @@
         </div>
       </div>
     </footer>
+
+    <dialog class="lightbox" id="image-lightbox" aria-label="Screenshot preview" aria-describedby="lightbox-caption">
+      <figure class="lightbox-figure">
+        <div class="lightbox-stage"></div>
+        <figcaption class="lightbox-caption" id="lightbox-caption" aria-live="polite"></figcaption>
+        <button class="lightbox-close" type="button" aria-label="Close screenshot" autofocus>×</button>
+      </figure>
+    </dialog>
 
     <script src="site.js" defer></script>
     <script src="manual.js" defer></script>

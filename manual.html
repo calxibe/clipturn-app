@@ -3,30 +3,31 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ClipTurn Manual — Batch Rotate, Settings, Formats, Fixes</title>
+    <title>ClipTurn Manual — Video Conversion, Rotation and Verification</title>
     <meta
       name="description"
-      content="The complete ClipTurn reference: rotate one video or a whole batch, supported formats and codecs, every setting, backups, and what each refusal means."
+      content="Learn how to rotate or convert videos on Windows, compare frames, keep the original audio, process batches and check which codecs your PC supports."
     />
     <link rel="canonical" href="https://clipturn.app/manual.html" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1022" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
     <meta name="robots" content="index,follow" />
     <meta property="og:type" content="article" />
-    <meta property="og:site_name" content="ClipTurn" />
-    <meta property="og:title" content="ClipTurn Manual — Batch Rotate, Settings, Formats, Fixes" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="ClipTurn Manual — Video Conversion, Rotation and Verification" />
     <meta
       property="og:description"
-      content="Step-by-step instructions and a detailed technical reference for rotating video with ClipTurn on Windows."
+      content="Step-by-step instructions and a detailed technical reference for converting and rotating videos with ClipTurn on Windows."
     />
     <meta property="og:url" content="https://clipturn.app/manual.html" />
     <meta property="og:image" content="https://clipturn.app/og.png" />
-    <meta property="og:image:alt" content="ClipTurn video rotator for Windows 11 and Windows 10" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ClipTurn Manual — Batch Rotate, Settings, Formats, Fixes" />
-    <meta name="twitter:description" content="The complete reference for rotating videos safely with ClipTurn on Windows." />
+    <meta name="twitter:title" content="ClipTurn Manual — Video Conversion, Rotation and Verification" />
+    <meta name="twitter:description" content="The complete reference for rotating and converting videos with ClipTurn on Windows." />
     <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -36,14 +37,15 @@
       {
         "@context": "https://schema.org",
         "@type": "TechArticle",
-        "headline": "The complete ClipTurn video rotation manual",
-        "description": "Complete instructions and reference information for ClipTurn version 1.0.16.",
-        "dateModified": "2026-12-12",
+        "headline": "ClipTurn user manual",
+        "description": "Complete instructions and reference information for ClipTurn version 2.3.1.",
+        "dateModified": "2026-12-15",
         "inLanguage": "en",
         "about": {
           "@type": "SoftwareApplication",
           "@id": "https://clipturn.app/#software",
-          "name": "ClipTurn",
+          "name": "ClipTurn – Video Converter & Rotator",
+          "alternateName": "ClipTurn",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "Windows 11, Windows 10"
         },
@@ -72,7 +74,7 @@
           {
             "@type": "HowToStep",
             "name": "Open the ClipTurn submenu",
-            "text": "Open ClipTurn – Video Rotator.",
+            "text": "Open ClipTurn – Video Converter & Rotator.",
             "url": "https://clipturn.app/manual.html#quick-start"
           },
           {
@@ -132,7 +134,7 @@
               "name": "Does WebM rotation need a Windows codec download?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ClipTurn bundles VP8 and VP9 codecs for eligible 8-bit WebM playback and rotation. Preview audio uses the Windows audio decoder available on your PC. Check the per-file result for details about a file that cannot be rotated."
+              "text": "ClipTurn bundles VP8 and VP9 codecs for eligible 8-bit WebM playback and rotation. The VP8/VP9 player uses Windows for audio. The extended preview can decode sound with the codecs included in ClipTurn. Check the per-file result for details about a file that cannot be rotated."
             }
           },
           {
@@ -226,33 +228,20 @@
     <header class="site-header">
       <div class="shell nav-shell">
         <a class="brand-link" href="/" aria-label="ClipTurn home">
-          <img class="brand-mark" src="assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
           <span class="brand-name">Clip<span>Turn</span></span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Open navigation"
-        >
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
           <span class="menu-lines" aria-hidden="true"></span>
         </button>
         <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          <a href="/#how">How it works</a>
-          <a href="pricing.html">Pricing</a>
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
           <a href="guides.html">Guides</a>
           <a href="manual.html" aria-current="page">Manual</a>
-          <a href="changelog.html">Changelog</a>
-          <a
-            class="nav-download"
-            href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            Microsoft Store
-          </a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
         </nav>
       </div>
     </header>
@@ -261,36 +250,22 @@
       <header class="manual-hero">
         <div class="shell manual-hero-grid">
           <div>
-            <p class="eyebrow">ClipTurn 1.0.16 · Windows 11 and Windows 10</p>
-            <h1>The complete ClipTurn video rotation manual.</h1>
-            <p class="updated">Updated <time datetime="2026-12-12" data-page-updated>December 2026</time></p>
-            <p class="manual-hero-lede">
-              From a single right-click to a carefully controlled batch, this guide explains every
-              workflow, setting, safeguard, supported format, and useful recovery step.
-            </p>
-            <p>
-              The screenshots show the 1.0.16 interface on Windows 11.
-            </p>
-            <div class="manual-hero-actions">
-              <a class="button button-primary" href="#quick-start">Start with the quick guide</a>
-              <a class="button button-secondary" href="#troubleshooting">Solve a problem</a>
+            <p class="eyebrow">ClipTurn 2.3.1 · Windows 11 and 10</p>
+            <h1>ClipTurn user manual</h1>
+            <div class="topic-links">
+              <a href="#quick-start">Rotate</a><a href="#convert">Convert</a>
+              <a href="formats.html">Formats and codecs</a><a href="#troubleshooting">Troubleshooting</a>
             </div>
-            <ul class="manual-facts">
-              <li>Physical picture rotation</li>
-              <li>Local processing</li>
-              <li>Verified before replacement</li>
-            </ul>
+            <p class="updated">Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
           </div>
-
           <div class="manual-search-card">
-            <label for="manual-search">Find an answer</label>
-            <p>Searches headings, instructions, formats, settings, and troubleshooting on this page. Section links show their destination even during a search.</p>
+            <label for="manual-search">Search the manual</label>
             <div class="manual-search-row">
               <span class="manual-search-icon" aria-hidden="true"></span>
               <input
                 id="manual-search"
                 type="search"
-                placeholder="Try “backup”, “WebM”, or “Stop waiting”"
+                placeholder="Try “backup”, “4K” or “WebM”"
                 autocomplete="off"
                 spellcheck="false"
               />
@@ -300,10 +275,10 @@
               Showing the complete manual.
             </p>
             <div class="manual-popular">
-              <span>Popular:</span>
               <a href="#file-explorer">File Explorer</a>
-              <a href="#settings">Settings</a>
+              <a href="#video-4k">4K video</a>
               <a href="#formats">Formats</a>
+              <a href="#settings">Settings</a>
             </div>
           </div>
         </div>
@@ -324,15 +299,16 @@
           <nav class="manual-toc" id="manual-toc" aria-label="Manual sections">
             <p>On this page</p>
             <ol>
-              <li><a href="#start">What ClipTurn does</a></li>
+              <li><a href="#quick-start">Quick start</a></li>
+              <li><a href="#start">What happens when you save</a></li>
               <li><a href="#install">Install and first launch</a></li>
               <li><a href="#tour">A tour of the app</a></li>
-              <li><a href="#quick-start">Three quick starts</a></li>
               <li><a href="#file-explorer">Rotate from File Explorer</a></li>
               <li><a href="#rotate-video">Rotate one video in the app</a></li>
               <li><a href="#preview-details">Preview and Details</a></li>
               <li><a href="#batch">Batch Rotate</a></li>
               <li><a href="#batch-statuses">Batch statuses and retry rules</a></li>
+              <li><a href="#convert">Convert and export profiles</a></li>
               <li><a href="#recent-jobs">Recent Jobs</a></li>
               <li><a href="#verification">Verification receipts</a></li>
               <li><a href="#capabilities">System Capabilities</a></li>
@@ -340,7 +316,7 @@
               <li><a href="#policies">Choose a processing policy</a></li>
               <li><a href="#safety">How replacement stays safe</a></li>
               <li><a href="#backups-recovery">Backups, interruption, and recovery</a></li>
-              <li><a href="#formats">Supported file types</a></li>
+              <li><a href="#formats">File types and 4K video</a></li>
               <li><a href="#container-details">Container-specific behavior</a></li>
               <li><a href="#streams">Audio, subtitles, and metadata</a></li>
               <li><a href="#included-codecs">Codecs included with ClipTurn</a></li>
@@ -364,69 +340,47 @@
             </button>
           </div>
 
-          <section class="manual-topic" id="start">
-            <p class="eyebrow">Start here</p>
-            <h2>How ClipTurn rotates a video on Windows</h2>
-            <p>
-              Choose <strong>About</strong> at the top right to see your installed version,
-              read the <a href="changelog.html">changelog</a>, or write a Microsoft Store review.
-            </p>
-            <p class="manual-lede">
-              ClipTurn physically turns the picture stored in a video by 90° left, 90° right, or 180°.
-              It does not merely add an orientation hint that another player may ignore.
-            </p>
-            <div class="manual-card-grid">
-              <div class="manual-mini-card">
-                <span class="manual-card-mark">↻</span>
-                <h3>The pixels are turned</h3>
-                <p>The saved result carries the new orientation with it to players, editors, websites, and other devices.</p>
-              </div>
-              <div class="manual-mini-card">
-                <span class="manual-card-mark">✓</span>
-                <h3>The candidate is checked</h3>
-                <p>ClipTurn verifies the complete candidate before using it to replace the selected source file.</p>
-              </div>
-              <div class="manual-mini-card">
-                <span class="manual-card-mark">≋</span>
-                <h3>Important content is preserved</h3>
-                <p>It preserves compatible audio, timing, metadata, tracks, colour information, and container details—or refuses.</p>
-              </div>
-              <div class="manual-mini-card">
-                <span class="manual-card-mark">!</span>
-                <h3>A refusal is a result</h3>
-                <p>If ClipTurn cannot prove a faithful replacement, it explains the limitation and leaves the source unchanged.</p>
-              </div>
+          <section class="manual-topic" id="quick-start">
+            <h2>Quick start</h2>
+            <p><a href="#install">Install ClipTurn</a> and open it once to set up the right-click menu.</p>
+            <div class="manual-table-wrap data-grid" tabindex="0" role="region" aria-label="Quick start">
+              <table>
+                <thead><tr><th scope="col">Task</th><th scope="col">Steps</th><th scope="col">Result</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">File Explorer</th><td>Right-click → ClipTurn → Rotate video left, right or 180°. <a href="#file-explorer">Read the Explorer guide</a>.</td><td>Verified replacement. No undo or backup.</td></tr>
+                  <tr><th scope="row"><a href="#rotate-video">One video</a></th><td>Locate file → Rotate left or right → Play → Save rotation. For 180°, turn twice before saving.</td><td>Optional backup in Settings. Off by default.</td></tr>
+                  <tr><th scope="row"><a href="#batch">Batch Rotate</a></th><td>Select a direction, drop files or a folder, check the list and select Rotate the list.</td><td>Check each row separately.</td></tr>
+                  <tr><th scope="row"><a href="#convert">Convert</a></th><td>Add videos, choose an output and optional turn, then review and confirm.</td><td>New file. Original kept.</td></tr>
+                </tbody>
+              </table>
             </div>
-            <div class="manual-callout warning">
-              <strong>Know this before your first rotation.</strong>
-              <p>
-                A successful in-place rotation replaces the selected video. File Explorer rotations never keep a
-                persistent backup and cannot be undone in ClipTurn. In-app backups are optional and off by default.
-                Keep an independent copy of irreplaceable media.
-              </p>
-            </div>
-            <div class="manual-callout info">
-              <strong>Picture quality depends on the rotation method.</strong>
-              <p>
-                A lossy re-encode can lose detail with each turn. Packed RGB AVI and eligible Motion JPEG AVI have lossless in-place turns. Some files can also use a display-only copy or a lossless physical copy.
-              </p>
-            </div>
-            <div class="manual-callout info">
-              <strong>Coming from another tool?</strong>
-              <p>
-                Rotating inside a player is a different operation. VLC's transform changes playback only and leaves
-                the file untouched, and Windows Media Player has no rotation at all. The
-                <a href="guides.html">guides</a> cover
-                <a href="rotate-video-vlc.html">rotating and saving in VLC</a>,
-                <a href="rotate-video-windows-media-player.html">what to use instead of Windows Media Player</a>, and
-                <a href="rotate-video-taken-sideways.html">why phone footage looks right on the phone and sideways on a PC</a>.
-              </p>
-            </div>
+            <p><a href="formats.html#inputs">45 input file types</a> · <a href="formats.html#outputs">7 encoding profiles</a> · <a href="formats.html#decoders">225 decoders</a></p>
           </section>
 
+          <section class="manual-topic" id="start">
+            <h2>What happens when you save</h2>
+            <p class="manual-lede">
+              You can try different angles in the preview. The file changes only after you select
+              <strong>Save rotation</strong> and ClipTurn verifies the result.
+            </p>
+            <ul class="manual-check-list">
+              <li><strong>Rotated.</strong> ClipTurn turns the picture itself, checks the full video, audio and supported metadata, then replaces the file at its original location.</li>
+              <li><strong>Review available.</strong> Check what will change before approving a separate copy. ClipTurn saves it beside the original under a new name.</li>
+              <li><strong>Refused safely.</strong> ClipTurn leaves the original untouched and explains <a href="#refusals">why it stopped</a>.</li>
+              <li><strong>Failed.</strong> Read the error in <a href="#recent-jobs">Recent Jobs</a> and fix the cause before trying again.</li>
+              <li><strong>Outcome unknown.</strong> Check <a href="#recent-jobs">Recent Jobs</a> and open the video before trying again. It may already be rotated.</li>
+            </ul>
+            <h3>How to protect picture quality</h3>
+            <p>
+              Re-encoding a compressed video can soften fine details. For 180°, turn the
+              preview twice and save once. Packed RGB AVI and eligible Motion JPEG AVI support lossless rotation
+              in place. For some files, ClipTurn can also offer a <a href="#reviewed-copies">lossless copy</a>
+              that turns the picture or changes how a player displays it.
+            </p>
+            </section>
+
           <section class="manual-topic" id="install">
-            <p class="eyebrow">Setup</p>
-            <h2>Install ClipTurn on Windows 11 or Windows 10</h2>
+            <h2>Install ClipTurn</h2>
             <ol class="manual-steps">
               <li>
                 <div>
@@ -471,9 +425,12 @@
           </section>
 
           <section class="manual-topic" id="tour">
-            <p class="eyebrow">Orientation</p>
-            <h2>A tour of the ClipTurn video rotator</h2>
-            <p>ClipTurn has five tabs. The <strong>Locate file</strong> button in the title area is always available when no rotation owns a source.</p>
+            <h2>Tabs and controls</h2>
+            <p>
+              Use <strong>Locate file</strong> at the top of the window to open a video.
+              Select <strong>About</strong> to check your version, read the <a href="changelog.html">changelog</a>,
+              or write a Microsoft Store review. Screenshots show 2.3.1 and earlier rotation examples from 1.0.16.
+            </p>
             <div class="manual-table-wrap" tabindex="0">
               <table>
                 <thead>
@@ -481,27 +438,32 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row">Rotate Video</th>
+                    <th scope="row"><a href="#rotate-video">Rotate Video</a></th>
                     <td>Open, preview, inspect, and save one video.</td>
                     <td>Locate file, Details, Play/Pause, Rotate left, Reset, Rotate right, Save rotation</td>
                   </tr>
                   <tr>
-                    <th scope="row">Batch Rotate</th>
+                    <th scope="row"><a href="#batch">Batch Rotate</a></th>
                     <td>Apply one direction to a list while keeping an independent result for every file.</td>
                     <td>Add videos, Remove selected, Clear list, Rotate the list, Stop after the current videos</td>
                   </tr>
                   <tr>
-                    <th scope="row">Recent Jobs</th>
-                    <td>Read the durable outcome and exact worker message for recent requests.</td>
+                    <th scope="row"><a href="#convert">Convert</a></th>
+                    <td>Save new files in your chosen format, with an optional turn.</td>
+                    <td>Profiles, Conversion settings, Add videos, Output format, Rotation, Keep original codecs, Convert</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><a href="#recent-jobs">Recent Jobs</a></th>
+                    <td>Check the result for each file and find saved copies.</td>
                     <td>Refresh and per-job result cards</td>
                   </tr>
                   <tr>
-                    <th scope="row">System Capabilities</th>
-                    <td>Inspect Windows decoders and encoders registered on this PC.</td>
-                    <td>Analyze this PC, Copy report, and safe remediation links</td>
+                    <th scope="row"><a href="#capabilities">System Capabilities</a></th>
+                    <td>Check which video decoders and encoders are available on this PC.</td>
+                    <td>Analyze this PC, Copy report, and links to missing components</td>
                   </tr>
                   <tr>
-                    <th scope="row">Settings</th>
+                    <th scope="row"><a href="#settings">Settings</a></th>
                     <td>Choose policy, backup, timestamp, diagnostics, concurrency, appearance, and language options.</td>
                     <td>Every choice takes effect and saves automatically</td>
                   </tr>
@@ -520,61 +482,16 @@
             </p>
             <h3>Drag-and-drop behavior</h3>
             <ul class="manual-check-list">
-              <li>Drop exactly one file to switch to <strong>Rotate Video</strong> and open it, unless Batch Rotate is already selected.</li>
-              <li>While <strong>Batch Rotate</strong> is selected, dropping even one file appends it to the list.</li>
-              <li>Drop multiple files anywhere to switch to <strong>Batch Rotate</strong> and append files not already represented in the list.</li>
-              <li>A folder dropped anywhere switches to Batch Rotate and adds supported videos directly inside it; subfolders are not searched.</li>
+              <li>Drop exactly one file to switch to <strong>Rotate Video</strong> and open it, unless Batch Rotate or Convert is already selected.</li>
+              <li>While <strong>Batch Rotate</strong> or <strong>Convert</strong> is selected, dropping even one file appends it to the list.</li>
+              <li>Outside Convert, drop multiple files to switch to <strong>Batch Rotate</strong> and append files not already represented in the list.</li>
+              <li>A folder dropped in Convert adds the videos directly inside it. On other tabs it opens Batch Rotate. ClipTurn skips subfolders.</li>
               <li>You cannot change the selected source while a rotation may still own it.</li>
             </ul>
           </section>
 
-          <section class="manual-topic" id="quick-start">
-            <p class="eyebrow">Choose a route</p>
-            <h2>How to rotate a video: three quick ways</h2>
-            <div class="manual-route-grid">
-              <article>
-                <span>Fastest</span>
-                <h3>From File Explorer</h3>
-                <ol>
-                  <li>Right-click a supported video.</li>
-                  <li>Open <strong>ClipTurn – Video Rotator</strong>.</li>
-                  <li>Select <strong>Rotate video left</strong>, <strong>Rotate video right</strong>, or <strong>Rotate video 180°</strong>.</li>
-                  <li>Wait for the result card.</li>
-                </ol>
-                <a href="#file-explorer">Read the Explorer guide</a>
-              </article>
-              <article>
-                <span>Most control</span>
-                <h3>One video in the app</h3>
-                <ol>
-                  <li>Select <strong>Locate file</strong>.</li>
-                  <li>Preview the direction.</li>
-                  <li>Optionally open <strong>Details</strong>.</li>
-                  <li>Select <strong>Save rotation</strong>.</li>
-                </ol>
-                <a href="#rotate-video">Read the single-video guide</a>
-              </article>
-              <article>
-                <span>Many files</span>
-                <h3>Batch Rotate</h3>
-                <ol>
-                  <li>Select one direction for the list.</li>
-                  <li>Add videos or a folder.</li>
-                  <li>Review the rows.</li>
-                  <li>Select <strong>Rotate the list</strong>.</li>
-                </ol>
-                <a href="#batch">Read the batch guide</a>
-              </article>
-            </div>
-            <p>
-              For these three routes compared against Clipchamp, VLC and the options built into Windows, see
-              <a href="rotate-video-windows.html">how to rotate a video on Windows 11 and Windows 10</a>.
-            </p>
-          </section>
-
           <section class="manual-topic" id="file-explorer">
-            <p class="eyebrow">Workflow 1</p>
-            <h2>Rotate a video by right-clicking it in File Explorer</h2>
+            <h2>Rotate from File Explorer</h2>
             <p class="manual-lede">
               Use this route when the direction is already obvious and you do not need a preview or persistent backup.
             </p>
@@ -587,8 +504,8 @@
                 aria-label="View larger: File Explorer workflow screenshot"
               >
                 <picture>
-                  <source type="image/avif" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-475b5d507105.avif 480w, assets/screenshots/previews/store-01-explorer-flyout-768-cee9070122d6.avif 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-c4086077dbf5.avif 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-420f48b98486.avif 1920w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                  <source type="image/webp" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-ef40983305f7.webp 480w, assets/screenshots/previews/store-01-explorer-flyout-768-a1a41413e057.webp 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-7a0eb1c041a1.webp 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-b137df3c2ad0.webp 1920w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-475b5d507105.avif 480w, assets/screenshots/previews/store-01-explorer-flyout-768-cee9070122d6.avif 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-c4086077dbf5.avif 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-420f48b98486.avif 1920w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-01-explorer-flyout-480-ef40983305f7.webp 480w, assets/screenshots/previews/store-01-explorer-flyout-768-a1a41413e057.webp 768w, assets/screenshots/previews/store-01-explorer-flyout-1152-7a0eb1c041a1.webp 1152w, assets/screenshots/previews/store-01-explorer-flyout-1920-b137df3c2ad0.webp 1920w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
                   <img width="1920" height="1080" decoding="async" src="assets/screenshots/store-01-explorer-flyout.png" alt="ClipTurn workflow in File Explorer, from right-click to verified result" loading="lazy" />
                 </picture>
                 <span class="zoom-label" aria-hidden="true">View larger</span>
@@ -596,7 +513,7 @@
             </div>
             <ol class="manual-steps compact">
               <li><div><h3>Select one or more videos</h3><p>The menu is available for MP4, M4V, MOV, MKV, AVI, WMV, and WebM. Every selected item must use a registered extension.</p></div></li>
-              <li><div><h3>Open the ClipTurn submenu</h3><p>Right-click the selection and choose <strong>ClipTurn – Video Rotator</strong>.</p></div></li>
+              <li><div><h3>Open the ClipTurn submenu</h3><p>Right-click the selection and choose <strong>ClipTurn – Video Converter &amp; Rotator</strong>.</p></div></li>
               <li><div><h3>Choose the direction</h3><p>Select <strong>Rotate video left</strong>, <strong>Rotate video right</strong>, or <strong>Rotate video 180°</strong>. A half turn is done in one pass rather than two quarter turns. With a multi-selection, the direction is applied independently to every selected video.</p></div></li>
               <li><div><h3>Read the result card</h3><p>ClipTurn queues the request outside File Explorer, prepares and checks each file, then reports rotated, refused, failed, or uncertain outcomes.</p></div></li>
             </ol>
@@ -632,7 +549,6 @@
           </section>
 
           <section class="manual-topic" id="rotate-video">
-            <p class="eyebrow">Workflow 2</p>
             <h2>Rotate one video and save it permanently</h2>
             <div class="manual-screenshot">
               <button
@@ -643,8 +559,8 @@
                 aria-label="View larger: Rotate Video screenshot"
               >
                 <picture>
-                  <source type="image/avif" srcset="assets/screenshots/previews/store-03-rotate-video-dark-480-6f0975d5626c.avif 480w, assets/screenshots/previews/store-03-rotate-video-dark-768-7571a7a3522b.avif 768w, assets/screenshots/previews/store-03-rotate-video-dark-1152-ea5c389caf75.avif 1152w, assets/screenshots/previews/store-03-rotate-video-dark-1452-ed64e05ffbcc.avif 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                  <source type="image/webp" srcset="assets/screenshots/previews/store-03-rotate-video-dark-480-fadd984e8edc.webp 480w, assets/screenshots/previews/store-03-rotate-video-dark-768-12d7f3c605b7.webp 768w, assets/screenshots/previews/store-03-rotate-video-dark-1152-88453dd3dc5e.webp 1152w, assets/screenshots/previews/store-03-rotate-video-dark-1452-5c04b9d016dd.webp 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-03-rotate-video-dark-480-6f0975d5626c.avif 480w, assets/screenshots/previews/store-03-rotate-video-dark-768-7571a7a3522b.avif 768w, assets/screenshots/previews/store-03-rotate-video-dark-1152-ea5c389caf75.avif 1152w, assets/screenshots/previews/store-03-rotate-video-dark-1452-ed64e05ffbcc.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-03-rotate-video-dark-480-fadd984e8edc.webp 480w, assets/screenshots/previews/store-03-rotate-video-dark-768-12d7f3c605b7.webp 768w, assets/screenshots/previews/store-03-rotate-video-dark-1152-88453dd3dc5e.webp 1152w, assets/screenshots/previews/store-03-rotate-video-dark-1452-5c04b9d016dd.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
                   <img width="1452" height="968" decoding="async" src="assets/screenshots/store-03-rotate-video-dark.png" alt="ClipTurn Rotate Video tab with seek bar, full-screen button and rotation controls" loading="lazy" />
                 </picture>
                 <span class="zoom-label" aria-hidden="true">View larger</span>
@@ -653,10 +569,11 @@
             <ol class="manual-steps">
               <li>
                 <div>
-                  <h3>Open the source</h3>
+                  <h3>Open your video</h3>
                   <p>
-                    Select <strong>Locate file</strong> or <strong>Locate a video</strong>, then choose one supported file.
-                    You can also drop one supported video anywhere outside an already selected Batch Rotate tab; ClipTurn switches to Rotate Video automatically.
+                    Select <strong>Locate file</strong> or <strong>Locate a video</strong> and choose a file.
+                    You can also drag a video into ClipTurn. If <strong>Batch Rotate</strong> is selected,
+                    switch to <strong>Rotate Video</strong> first to avoid adding it to the batch.
                   </p>
                 </div>
               </li>
@@ -664,9 +581,9 @@
                 <div>
                   <h3>Check the video</h3>
                   <p>
-                    Select <strong>Play</strong> to preview playback. Drag the seek bar below the preview or focus it with Tab and use the arrow keys.
-                    If the total duration is unknown, the preview shows elapsed time and hides the slider. Select the filename or <strong>Details</strong>
-                    to inspect streams, geometry, file properties, and any existing ClipTurn receipt.
+                    Select <strong>Play</strong> and check which way the picture needs to turn.
+                    To jump to another scene, drag the seek bar or press <kbd>Tab</kbd> to reach it and use the arrow keys.
+                    If ClipTurn cannot determine the duration, it shows elapsed time and hides the slider.
                   </p>
                 </div>
               </li>
@@ -683,62 +600,62 @@
                 <div>
                   <h3>Save once</h3>
                   <p>
-                    Select <strong>Save rotation</strong>. ClipTurn stores the current settings with the request,
-                    releases the preview’s file handle, and starts the worker. For a 180° turn, click twice and save
-                    once rather than completing two separate 90° saves.
+                    To keep the original, enable <a href="#backups-recovery">backups</a> in Settings first.
+                    For a 180° turn, click the same direction twice. When the preview looks right,
+                    select <strong>Save rotation</strong> once.
                   </p>
                 </div>
               </li>
               <li>
                 <div>
-                  <h3>Read the durable result</h3>
+                  <h3>Check the result</h3>
                   <p>
-                    The result explains whether the file was rotated, safely refused, failed while unchanged, or needs inspection.
-                    The same request is also available in <strong>Recent Jobs</strong>. If ClipTurn creates a separate copy, choose
-                    <strong>Show in File Explorer</strong> to select the output file.
+                    ClipTurn explains what happened to the file. If it offers a separate copy, review the
+                    changes before approving. Choose <strong>Show in File Explorer</strong> to find the saved copy.
+                    You can also look up the result later in <a href="#recent-jobs">Recent Jobs</a>.
                   </p>
                 </div>
               </li>
             </ol>
             <div class="manual-callout info">
-              <strong>The preview is non-destructive.</strong>
+              <strong>You can change your mind before saving.</strong>
               <p>
-                Left, right, and reset controls only change what you see until you select Save rotation. Closing the
-                app or choosing another file before saving does not modify the source.
+                Select <strong>Reset</strong>, choose another file, or close ClipTurn to discard the preview rotation.
               </p>
             </div>
             <div class="manual-callout warning">
-              <strong>“Stop waiting” does not stop the rotation.</strong>
+              <strong>Rotation continues after you select Stop waiting.</strong>
               <p>
-                It detaches the foreground window so you can stop watching. The worker continues safely, and its
-                result appears in Recent Jobs. File and source controls remain unavailable until ClipTurn proves that
-                the worker has released the file and any required recovery has finished.
+                Check <a href="#recent-jobs">Recent Jobs</a> for the result. File controls become available
+                again when ClipTurn releases the file and finishes any recovery work.
               </p>
             </div>
           </section>
 
           <section class="manual-topic" id="preview-details">
-            <p class="eyebrow">Inspect before and after</p>
-            <h2>Preview the rotation and check video details</h2>
-            <p>
-              Preview answers “is this the direction I want?” Details answers “what is in this file?” Neither is a promise that
-              the complete rotation path will succeed; the real save performs deeper codec, stream, replacement, and verification checks.
-            </p>
+            <h2>Preview and file details</h2>
+            <p>Select the filename or <strong>Details</strong> for resolution, codecs, audio tracks and previous verification.</p>
             <div class="manual-card-grid">
               <div class="manual-mini-card">
-                <h3>Preview playback</h3>
-                <p>Playback does not start automatically. Use Play and Pause; the preview does not loop.</p>
-                <p>Select <strong>Full screen</strong> beside Play/Pause to enlarge the preview. The bottom bar puts the seek bar between Play/Pause and <strong>Exit full screen</strong>. Select <strong>Exit full screen</strong> or press Esc to return to the normal window.</p>
-                <p>Choosing another video during loading keeps the newest selection. If a rotation or reviewed-copy batch interrupts loading, the preview returns when the batch finishes.</p>
-                <p>If preview playback fails, ClipTurn can still let you request rotation because preview and processing use different checks.</p>
-                <p>After saving, the rotation result stays visible even if the preview cannot reopen. If you dismiss a copy offer, select <strong>Review options</strong> to return to it.</p>
+                <h3>Play in full screen</h3>
+                <p>Select <strong>Play</strong> to start. Playback stops at the end of the video.</p>
+                <p>Select <strong>Full screen</strong> beside Play/Pause. Use the bottom bar to pause or seek. Press <kbd>Esc</kbd> or select <strong>Exit full screen</strong> to return.</p>
               </div>
               <div class="manual-mini-card">
-                <h3>File access</h3>
-                <p>Select the filename or Details button to open the one Details window. A second selection brings the same window forward and refreshes it.</p>
-                <p>Right-click the filename, or use the context-menu key, for <strong>Copy full path</strong>.</p>
+                <h3>Check the file</h3>
+                <p>In <strong>Details</strong>, look under <strong>Picture</strong> for the video codec, coded frame size and displayed size. Select Details again to refresh the window.</p>
+                <p>Right-click the filename or use the context-menu key to select <strong>Copy full path</strong>.</p>
               </div>
             </div>
+            <h3>Previewing an older recording</h3>
+            <p>If Windows playback fails, ClipTurn tries its own decoders. The preview scales the picture and plays the first readable soundtrack in stereo. Seeking may be slow or unavailable without a known duration. Saving reads the full original.</p>
+            <h3>If the preview fails</h3>
+            <p>
+              Playback and saving use different checks. You may still be able to rotate a file that will
+              not play. A file that plays may need an additional encoder to save a physical rotation.
+              Check the result message and <a href="#capabilities">System Capabilities</a> for codec information.
+            </p>
+            <p>The latest selection opens after loading. Preview resumes after a batch. The saved result stays visible if playback fails. Select <strong>Review options</strong> to reopen a copy offer.</p>
             <h3>What the Details window shows</h3>
             <div class="manual-table-wrap" tabindex="0">
               <table>
@@ -765,11 +682,8 @@
           </section>
 
           <section class="manual-topic" id="batch">
-            <p class="eyebrow">Workflow 3</p>
-            <h2>Batch rotate multiple videos at once</h2>
-            <p class="manual-lede">
-              Batch Rotate applies one selected direction to a list. Every row is still its own job, so a refusal or a reviewed-copy choice does not hide or stop the others.
-            </p>
+            <h2>Batch Rotate</h2>
+            <p class="manual-lede">One direction applies to the list. A refusal or copy offer affects only that row.</p>
             <div class="manual-screenshot">
               <button
                 class="screenshot-button"
@@ -779,8 +693,8 @@
                 aria-label="View larger: Batch Rotate screenshot"
               >
                 <picture>
-                  <source type="image/avif" srcset="assets/screenshots/previews/store-04-batch-rotate-480-6da02a3ba5aa.avif 480w, assets/screenshots/previews/store-04-batch-rotate-768-e4bb05128856.avif 768w, assets/screenshots/previews/store-04-batch-rotate-1152-4837a7a27001.avif 1152w, assets/screenshots/previews/store-04-batch-rotate-1452-4e61362747b7.avif 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                  <source type="image/webp" srcset="assets/screenshots/previews/store-04-batch-rotate-480-18fb61867ca9.webp 480w, assets/screenshots/previews/store-04-batch-rotate-768-f861188c167c.webp 768w, assets/screenshots/previews/store-04-batch-rotate-1152-a439b03d3bf5.webp 1152w, assets/screenshots/previews/store-04-batch-rotate-1452-a15c890b85e3.webp 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-04-batch-rotate-480-6da02a3ba5aa.avif 480w, assets/screenshots/previews/store-04-batch-rotate-768-e4bb05128856.avif 768w, assets/screenshots/previews/store-04-batch-rotate-1152-4837a7a27001.avif 1152w, assets/screenshots/previews/store-04-batch-rotate-1452-4e61362747b7.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-04-batch-rotate-480-18fb61867ca9.webp 480w, assets/screenshots/previews/store-04-batch-rotate-768-f861188c167c.webp 768w, assets/screenshots/previews/store-04-batch-rotate-1152-a439b03d3bf5.webp 1152w, assets/screenshots/previews/store-04-batch-rotate-1452-a15c890b85e3.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
                   <img width="1452" height="968" decoding="async" src="assets/screenshots/store-04-batch-rotate.png" alt="ClipTurn Batch Rotate tab with four verified rotations and three files ready for copy review" loading="lazy" />
                 </picture>
                 <span class="zoom-label" aria-hidden="true">View larger</span>
@@ -795,12 +709,7 @@
               <li><div><h3>Read every result</h3><p>One file may rotate while another safely refuses or stops at <strong>Review available</strong>. The status and complete reason stay with each row, and the durable record is also written to Recent Jobs.</p></div></li>
             </ol>
             <h3 id="reviewed-copies">Review conversions before creating separate copies</h3>
-            <p>
-              Preserve-and-replace is always tried first. If the exact source cannot be replaced faithfully but
-              this PC proves it can start a separate-copy route, the row stops at <strong>Review available</strong>. Select
-              <strong>Review conversions</strong> to see the recommended strategy and every relevant change before
-              anything else starts.
-            </p>
+            <p>ClipTurn tries replacement first. If only a separate copy is available, the row shows <strong>Review available</strong>. Select <strong>Review conversions</strong> to check the changes before approving.</p>
             <div class="manual-screenshot">
               <button
                 class="screenshot-button"
@@ -810,8 +719,8 @@
                 aria-label="View larger: reviewed rotated copies screenshot"
               >
                 <picture>
-                  <source type="image/avif" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-fd07713f6f2c.avif 480w, assets/screenshots/previews/store-09-reviewed-copies-768-fde1c511c3a2.avif 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-b8b3f0671068.avif 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-ad2729387489.avif 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                  <source type="image/webp" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-95cd6bd4edd2.webp 480w, assets/screenshots/previews/store-09-reviewed-copies-768-3cf1054f5c53.webp 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-fd048f4e3ab8.webp 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-7ecdd7032903.webp 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-fd07713f6f2c.avif 480w, assets/screenshots/previews/store-09-reviewed-copies-768-fde1c511c3a2.avif 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-b8b3f0671068.avif 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-ad2729387489.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-09-reviewed-copies-480-95cd6bd4edd2.webp 480w, assets/screenshots/previews/store-09-reviewed-copies-768-3cf1054f5c53.webp 768w, assets/screenshots/previews/store-09-reviewed-copies-1152-fd048f4e3ab8.webp 1152w, assets/screenshots/previews/store-09-reviewed-copies-1452-7ecdd7032903.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
                   <img width="1452" height="968" decoding="async" src="assets/screenshots/store-09-reviewed-copies.png" alt="ClipTurn review dialog showing the lossless FFV1 copy and display-only copy choices" loading="lazy" />
                 </picture>
                 <span class="zoom-label" aria-hidden="true">View larger</span>
@@ -820,6 +729,7 @@
             <ul class="manual-check-list">
               <li>Eligible MP4, M4V, MOV and MKV display copies preserve the encoded picture. Playback depends on the player reading its orientation metadata.</li>
               <li>A lossless physical copy uses AV1, VP9 Profile 1 or FFV1 for eligible sources. The <a href="#included-codecs">included codec guide</a> lists the input formats.</li>
+              <li>An interlaced recording may qualify for a separate deinterlaced FFV1 copy. ClipTurn estimates missing lines to make each field a full frame. Review the proposed changes before approving. The copy may be much larger than the original.</li>
               <li>An eligible SDR compatibility copy physically rotates the picture into H.264 MP4 and lists its wider codec, track, metadata, and timing boundary.</li>
               <li>Approved outputs are verified, saved beside their sources under new names, and never replace the originals.</li>
               <li>Changing the source after review invalidates the old approval; ClipTurn checks the exact reviewed fingerprint again before processing.</li>
@@ -847,7 +757,6 @@
           </section>
 
           <section class="manual-topic" id="batch-statuses">
-            <p class="eyebrow">Read before retrying</p>
             <h2>Batch statuses and when it is safe to retry</h2>
             <div class="manual-table-wrap" tabindex="0">
               <table>
@@ -875,14 +784,103 @@
             </div>
           </section>
 
-          <section class="manual-topic" id="recent-jobs">
-            <p class="eyebrow">Durable history</p>
-            <h2>Recent Jobs: find the result of a rotation</h2>
+          <section class="manual-topic" id="convert">
+            <h2>Convert with or without a turn</h2>
+            <p><a href="convert-video.html">MP4 instructions</a> · <a href="formats.html#copy">Track compatibility</a> · <a href="#export-profiles">Output profiles</a> · <a href="avoid-video-quality-loss.html">Avoid extra encoding</a></p>
+            <ol>
+              <li>Open <strong>Convert</strong> and select <strong>Add videos</strong>, press <kbd>Ctrl</kbd>+<kbd>O</kbd> or drop files or a folder. The list includes videos directly inside that folder. From File Explorer, right-click a registered video and choose <strong>Convert video…</strong> or <strong>Convert to MP4…</strong> under ClipTurn. Both commands open the app for review.</li>
+              <li>Pick an output format. Leave <strong>No rotation</strong> selected or choose a 90° or 180° turn. For a phone video the turn applies to the picture as displayed.</li>
+              <li>Set quality and parallel jobs in <strong>Conversion settings</strong>. Select <strong>Convert</strong> or <strong>Rotate and convert</strong> to analyze the list.</li>
+              <li>Review the plan for each file, including which tracks will be copied, encoded or omitted. Confirm to start the eligible jobs. If you cancel the review, no file is written.</li>
+              <li>Open the result in File Explorer or look under <a href="#recent-jobs">Recent Jobs</a>. Existing files are kept. Stop prevents new jobs from starting and lets active files finish.</li>
+            </ol>
+            <div class="manual-screenshot">
+              <button class="screenshot-button" type="button" data-lightbox="assets/screenshots/2.3.1/store-02-convert.png"
+                data-caption="Choose MP4 and rotate the video in the same step." aria-label="View larger: Convert and rotate">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-02-convert-480-734da50be1ee.avif 480w, assets/screenshots/previews/store-02-convert-768-df8d2d0ee04b.avif 768w, assets/screenshots/previews/store-02-convert-1152-a35d306fd94d.avif 1152w, assets/screenshots/previews/store-02-convert-1452-80badce206c8.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-02-convert-480-6eb946ae0113.webp 480w, assets/screenshots/previews/store-02-convert-768-7666519a71f7.webp 768w, assets/screenshots/previews/store-02-convert-1152-12453449b0b4.webp 1152w, assets/screenshots/previews/store-02-convert-1452-d95ee525277a.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <img width="1452" height="968" decoding="async" src="assets/screenshots/2.3.1/store-02-convert.png" alt="Convert and rotate in ClipTurn 2.3.1" loading="lazy" />
+                </picture>
+                <span class="zoom-label" aria-hidden="true">View larger</span>
+              </button>
+            </div>
+            <h3>Review the picture and tracks</h3>
+            <p>Some iPhone videos include timed metadata tracks. If ClipTurn cannot keep them, review the items marked <strong>Omitted</strong>. By default, you must check the box for that file to make a copy without those items. Leave it unchecked to keep the file waiting while other files convert. The choice applies only to this review.</p>
+            <p>For older AVI files with missing picture timestamps, <strong>Automatic</strong> may re-encode the video even if the destination supports the original codec. For MP4, it also converts MP3 tracks sampled below 16 kHz to AAC. If the review flags duplicate timestamps at the start of an AAC track, check the first few seconds of sound in the result.</p>
+            <p><strong>Try stream copy</strong> means ClipTurn will first try to keep the track unchanged. If verification fails, Automatic can retry by encoding the affected audio or video. This can change quality, transparency and file size. ClipTurn verifies the new copy and shows the final tracks in <strong>Details</strong>. An automatic retry never drops additional tracks or overrides an explicit choice to keep the original codecs or audio.</p>
+            <p><strong>Profiles</strong> includes H.264 + AAC presets for iPhone, Android, TV, browser and Windows. Saved profiles exclude permission to omit tracks, remove metadata or recover damaged video.</p>
+            <p>Green means retained, yellow means changed and red flags problems or omissions. Known duration allows size and time estimates. Select <strong>Before and after</strong> at any timeline position to compare filtered frames. Compression and HDR brightness can differ in the export.</p>
+            <div class="manual-screenshot">
+              <button class="screenshot-button" type="button" data-lightbox="assets/screenshots/2.3.1/store-03-before-after.png"
+                data-caption="Compare a frame before and after the proposed rotation." aria-label="View larger: Before and after">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-03-before-after-480-293159b6fe05.avif 480w, assets/screenshots/previews/store-03-before-after-768-deec04d26e2b.avif 768w, assets/screenshots/previews/store-03-before-after-1152-a5b3ccbf8e9c.avif 1152w, assets/screenshots/previews/store-03-before-after-1452-a707d6823cec.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-03-before-after-480-167da571e3b7.webp 480w, assets/screenshots/previews/store-03-before-after-768-22807e9f31eb.webp 768w, assets/screenshots/previews/store-03-before-after-1152-d5b2ebd586bb.webp 1152w, assets/screenshots/previews/store-03-before-after-1452-4ad5d206aa74.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <img width="1452" height="968" decoding="async" src="assets/screenshots/2.3.1/store-03-before-after.png" alt="Before and after in ClipTurn 2.3.1" loading="lazy" />
+                </picture>
+                <span class="zoom-label" aria-hidden="true">View larger</span>
+              </button>
+            </div>
+            <p>Under <strong>Choose tracks</strong> in Automatic mode, keep, convert or omit each soundtrack. Review again after edits. <strong>Burn into video</strong> renders one text subtitle on a dark background. It drops styling and fonts. Check the constant frame rate. Burn-in requires SDR, square pixels, an aligned start and even dimensions. Image subtitles are unsupported.</p>
+            <div class="manual-screenshot">
+              <button class="screenshot-button" type="button" data-lightbox="assets/screenshots/2.3.1/store-05-tracks.png"
+                data-caption="Decide which audio tracks to keep in the new file." aria-label="View larger: Choose audio tracks">
+                <picture>
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-05-tracks-480-2de983ec0d31.avif 480w, assets/screenshots/previews/store-05-tracks-768-283f61f020f8.avif 768w, assets/screenshots/previews/store-05-tracks-1152-4ef89331fccb.avif 1152w, assets/screenshots/previews/store-05-tracks-1452-c30a1dab9ce0.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-05-tracks-480-b040b2cc1632.webp 480w, assets/screenshots/previews/store-05-tracks-768-91ab0f94cec7.webp 768w, assets/screenshots/previews/store-05-tracks-1152-04ed22e21703.webp 1152w, assets/screenshots/previews/store-05-tracks-1452-16244b1a583d.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <img width="1452" height="968" decoding="async" src="assets/screenshots/2.3.1/store-05-tracks.png" alt="Choose audio tracks in ClipTurn 2.3.1" loading="lazy" />
+                </picture>
+                <span class="zoom-label" aria-hidden="true">View larger</span>
+              </button>
+            </div>
+            <h3>Choose what to keep</h3>
+            <ul class="manual-check-list">
+              <li><strong>Automatic</strong> checks each track for compatibility. The listed codecs are used when encoding is needed. Choose <strong>Re-encode video and audio</strong> to force both codecs.</li>
+              <li><strong>Convert audio only</strong> keeps the encoded picture intact and requires no rotation. <strong>Keep original audio</strong> encodes the picture and copies compatible soundtracks. If the requested copy is impossible, the job stops.</li>
+              <li><strong>Keep original codecs</strong> copies compatible streams to another MP4, MOV, MKV or WebM container without rotating. Timing can change slightly between containers.</li>
+              <li>Use a source with one video and up to 16 audio tracks. Compatible chapters and subtitles are carried over. Text subtitles can be converted between formats. Styling can change. If incompatible tracks cannot be retained, choose another format or explicitly allow omissions.</li>
+              <li>Supported recording dates, camera identifiers and GPS tags are kept and checked by default. You can choose to remove them. File timestamps are a separate setting. Extra camera data tracks may require permission to omit them.</li>
+            </ul>
+            <p>When converting to MP4, check the first and last cue in each text track and the names of the chapters. ASS subtitles can lose their position or font. If you need the original styling or picture-based PGS subtitles, check the <a href="preserve-video-tracks.html#tracks">subtitle options for MKV</a> before approving any omissions.</p>
+            <h3 id="avi-recovery">Save a recovered copy of a damaged AVI</h3>
+            <p>If you have an intact copy, use it first. ClipTurn can save a separate MP4 from some fixed-frame-rate AVI recordings with FFV1 or Indeo 3 video and either PCM sound or no audio. Missing picture detail cannot be restored.</p>
+            <ol class="manual-steps compact">
+              <li><div><h4>Start with the original AVI</h4><p>In Convert, choose <strong>MP4 · H.264 + AAC</strong>, <strong>Automatic</strong> and <strong>No rotation</strong>. Leave video adjustments and individual track choices off. Select <strong>Convert</strong> to review the file.</p></div></li>
+              <li><div><h4>Read the damage warning</h4><p>With FFV1, damaged areas may freeze or show visible errors. For a missing Indeo 3 keyframe, ClipTurn repeats the last intact picture until the next keyframe, for up to one second. The review shows the affected interval. <strong>Before and after</strong> and <strong>Choose tracks</strong> are unavailable for this file.</p></div></li>
+              <li><div><h4>Decide for this file</h4><p>Check <strong>Create a recovered copy with the picture damage described above</strong> only if you accept the warning. Permission to omit tracks is separate. If the box is absent, ClipTurn cannot offer recovery with the current file and settings.</p></div></li>
+            </ol>
+            <p>Look for <strong>Recovered copy</strong> in the results and a name such as <code>Holiday - recovered.mp4</code> beside the original. ClipTurn verifies the new file. Play it through to judge the damage and keep the original AVI.</p>
+            <h3 id="export-profiles">Output profiles</h3>
+            <p>Automatic copies compatible tracks where possible. These codecs apply when encoding. Re-encoding may change quality, colour, timing, interlacing or transparency.</p>
+            <div class="manual-table-wrap data-grid" tabindex="0" role="region" aria-label="Encoding profiles">
+              <table>
+                <thead><tr><th scope="col">Output</th><th scope="col">Video encoder</th><th scope="col">Audio encoder</th><th scope="col">Use for</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">MP4</th><td>H.264 (AVC)</td><td>AAC</td><td>Phones, browsers and sharing</td></tr>
+                  <tr><th scope="row">MP4</th><td>HEVC (H.265)</td><td>AAC</td><td>Compatible TVs and supported 10-bit HDR</td></tr>
+                  <tr><th scope="row">MP4</th><td>AV1</td><td>AAC</td><td>Newer players with AV1 support</td></tr>
+                  <tr><th scope="row">WebM</th><td>VP9</td><td>Opus</td><td>Web playback</td></tr>
+                  <tr><th scope="row">MKV</th><td>FFV1</td><td>FLAC</td><td>Lossless encoding and large archives</td></tr>
+                  <tr><th scope="row">MOV</th><td>ProRes 422</td><td>24-bit PCM</td><td>Editing</td></tr>
+                  <tr><th scope="row">AVI</th><td>MPEG-4 Part 2</td><td>16-bit PCM</td><td>Older software</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><a href="formats.html#compare">Conversion lookup</a> · <a href="formats.html#examples">Conversion examples</a> · <a href="formats.html#copy">Compatible video, audio and subtitles</a></p>
+            <h3>Quality and speed</h3>
+            <p>Set quality, video bitrate or estimated size in MiB where supported. Actual size varies. Other controls include height, FPS and audio bitrate.</p>
+            <p>Run 1–8 files at once (default 2). Adaptive mode can reduce concurrency based on resolution, CPU and encoder tests. <strong>Pause</strong> holds queued files until <strong>Resume</strong>. Active jobs finish. Open <strong>Details</strong> for verified changes, elapsed time and file sizes.</p>
+            <p>Copy compatible HDR, encode supported 10-bit PQ or HLG with FFV1 or hardware HEVC, or select <strong>HDR → SDR (BT.709)</strong>. The review also identifies <strong>HDR (HLG)</strong> when a supported HEVC recording signals HLG inside the video stream.</p>
+            <p>Compatible MP4/MOV HEVC can retain single-layer Dolby Vision 8.1/8.4 or single-window HDR10+. Keep the original dimensions and frame rate. This requires 10-bit HEVC encoding and a temporary video stream under 2 GiB. ClipTurn checks metadata on each picture.</p>
             <p>
-              Recent Jobs is the first place to look after closing a progress window, selecting Stop waiting,
-              recovering from an interruption, or seeing an uncertain batch status. It reads the request and result
-              records that the worker saved locally—not a temporary message from the main window.
+              <a href="#capabilities">System Capabilities</a> shows output profiles and a small real encoding test. On x64, NVIDIA NVENC, Intel Quick Sync and AMD AMF require compatible drivers. Actual support also depends on resolution and bit depth. Kvazaar provides software HEVC on x64 and ARM64.
             </p>
+          </section>
+
+          <section class="manual-topic" id="recent-jobs">
+            <h2>Recent Jobs</h2>
+            <p>Open <strong>Recent Jobs</strong> for per-file results after closing a window, stopping a wait or running a batch.</p>
             <h3>When it updates</h3>
             <ul class="manual-check-list">
               <li>The list loads when you select the Recent Jobs tab.</li>
@@ -903,19 +901,15 @@
               <strong>The page shows the ten newest jobs.</strong>
               <p>
                 Older job records can remain in ClipTurn’s local data folder even though the interface shows only ten.
-                There is no Clear history button in version 1.0.16. Uninstalling the app removes its packaged local data;
+                There is no Clear history button in version 2.3.1. Uninstalling the app removes its packaged local data;
                 rotated files and backups remain where you saved them.
               </p>
             </div>
           </section>
 
           <section class="manual-topic" id="verification">
-            <p class="eyebrow">Exact-file evidence</p>
-            <h2>Verification receipts: proof of a verified result</h2>
-            <p class="manual-lede">
-              A receipt records what ClipTurn proved about one exact on-disk version of a video. It is local evidence,
-              not a permanent badge embedded in the media.
-            </p>
+            <h2>Verification receipts</h2>
+            <p class="manual-lede">A receipt identifies one exact file version. ClipTurn stores it locally, outside the video.</p>
             <div class="manual-screenshot">
               <button
                 class="screenshot-button"
@@ -925,8 +919,8 @@
                 aria-label="View larger: ClipTurn Video Details screenshot"
               >
                 <picture>
-                  <source type="image/avif" srcset="assets/screenshots/previews/store-08-file-details-480-5415ea1b16a7.avif 480w, assets/screenshots/previews/store-08-file-details-768-5d7833c1dc24.avif 768w, assets/screenshots/previews/store-08-file-details-1152-adae8824bd70.avif 1152w, assets/screenshots/previews/store-08-file-details-1452-14d0d38a1239.avif 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
-                  <source type="image/webp" srcset="assets/screenshots/previews/store-08-file-details-480-d395c80453a1.webp 480w, assets/screenshots/previews/store-08-file-details-768-0b42ec5f09c9.webp 768w, assets/screenshots/previews/store-08-file-details-1152-0779449a00c7.webp 1152w, assets/screenshots/previews/store-08-file-details-1452-16a1ce5457c9.webp 1452w" sizes="(min-width: 1124px) 780px, (min-width: 1001px) calc(100vw - 344px), (min-width: 820px) 780px, (min-width: 621px) calc(100vw - 40px), calc(100vw - 28px)" />
+                  <source type="image/avif" srcset="assets/screenshots/previews/store-08-file-details-480-5415ea1b16a7.avif 480w, assets/screenshots/previews/store-08-file-details-768-5d7833c1dc24.avif 768w, assets/screenshots/previews/store-08-file-details-1152-adae8824bd70.avif 1152w, assets/screenshots/previews/store-08-file-details-1452-14d0d38a1239.avif 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
+                  <source type="image/webp" srcset="assets/screenshots/previews/store-08-file-details-480-d395c80453a1.webp 480w, assets/screenshots/previews/store-08-file-details-768-0b42ec5f09c9.webp 768w, assets/screenshots/previews/store-08-file-details-1152-0779449a00c7.webp 1152w, assets/screenshots/previews/store-08-file-details-1452-16a1ce5457c9.webp 1452w" sizes="(min-width: 1276px) 870px, (min-width: 1001px) calc(87vw - 246px), (min-width: 848px) 780px, 92vw" />
                   <img width="1452" height="968" decoding="async" src="assets/screenshots/store-08-file-details.png" alt="ClipTurn Video Details with verification state and file information" loading="lazy" />
                 </picture>
                 <span class="zoom-label" aria-hidden="true">View larger</span>
@@ -974,13 +968,13 @@
           </section>
 
           <section class="manual-topic" id="capabilities">
-            <p class="eyebrow">This PC</p>
-            <h2>System Capabilities: check your Windows video codecs</h2>
-            <p>
-              The first time you select this tab, ClipTurn analyzes registered media components in a separate worker.
-              Select <strong>Analyze this PC</strong> to run it again after a codec, Windows, driver, or hardware change.
-            </p>
-            <h3>Paths reported</h3>
+            <h2>System Capabilities</h2>
+            <p>The first visit scans media components in a separate worker. Select <strong>Analyze this PC</strong> after changing codecs, Windows, drivers or hardware.</p>
+            <h3>Check a codec before you convert</h3>
+            <p>Expand <strong>Video</strong>, <strong>Audio</strong> or <strong>Subtitles</strong> under <strong>Built-in decoders</strong>. Search by name or ID. Compare <strong>ClipTurn · Decode</strong> with <strong>Windows · Decode</strong>. A dash means the Windows path was untested.</p>
+            <p><strong>Encode</strong> lists export codecs. A cross means unavailable. For H.264 and HEVC, check the encoder test. <strong>Copy report</strong> includes the codec list.</p>
+            <h3>Windows paths reported</h3>
+            <p>The Windows AV1 card covers Windows rotation. ClipTurn also includes AV1 decoding and encoding for eligible MP4 and WebM lossless copies.</p>
             <div class="manual-pill-grid" role="list" aria-label="Capability rows">
               <span role="listitem">H.264 8-bit</span><span role="listitem">HEVC Main 8-bit</span><span role="listitem">HEVC Main10 10-bit</span>
               <span role="listitem">VP8</span><span role="listitem">VP9</span><span role="listitem">AV1</span><span role="listitem">WMV7</span><span role="listitem">WMV8</span>
@@ -1011,15 +1005,8 @@
           </section>
 
           <section class="manual-topic" id="settings">
-            <p class="eyebrow">Reference</p>
             <h2>ClipTurn settings reference</h2>
-            <p>
-              Rotation settings apply to jobs started in the app and File Explorer, except for the backup switch.
-              Explorer always requests no persistent backup. Every setting saves as soon as you change it, and an
-              in-app rotation captures the values currently shown. <strong>Save rotation</strong> uses your current
-              timestamp and diagnostic choices even when you save immediately after changing them. There is no
-              separate Save settings step.
-            </p>
+            <p>Settings save immediately, including timestamps and diagnostics. Rotation settings apply in the app and File Explorer. Only in-app rotations can keep a backup.</p>
             <div class="manual-table-wrap" tabindex="0">
               <table>
                 <thead><tr><th scope="col">Setting</th><th scope="col">Default</th><th scope="col">Effect</th></tr></thead>
@@ -1070,19 +1057,14 @@
               <li>Concurrency does not weaken per-file verification; it only changes how many independent files are active.</li>
             </ul>
             <h3>Diagnostics</h3>
-            <p>
-              The Diagnostics card shows the exact local data path. Select <strong>Open ClipTurn data folder</strong> to
-              inspect settings, requests, results, recovery records, working candidates, and receipts. Do not edit or
-              delete active-job files while a worker may still be running.
-            </p>
+            <p>In Diagnostics, select <strong>Open ClipTurn data folder</strong> for settings, requests, results, recovery files and receipts. Leave active job files untouched.</p>
           </section>
 
           <section class="manual-topic" id="policies">
-            <p class="eyebrow">Quality and exactness</p>
-            <h2>Rotate without losing quality: choose a processing policy</h2>
+            <h2>Rotation quality policies</h2>
             <div class="manual-table-wrap" tabindex="0">
               <table>
-                <thead><tr><th scope="col">Policy</th><th scope="col">Fidelity requirement</th><th scope="col">Size rule</th><th scope="col">Practical coverage in 1.0.16</th></tr></thead>
+                <thead><tr><th scope="col">Policy</th><th scope="col">Fidelity requirement</th><th scope="col">Size rule</th><th scope="col">Practical coverage in 2.3.1</th></tr></thead>
                 <tbody>
                   <tr>
                     <th scope="row">Keep codec and quality <span class="manual-badge">Recommended</span></th>
@@ -1106,12 +1088,7 @@
               </table>
             </div>
             <h3>Keep codec and quality in plain language</h3>
-            <p>
-              ClipTurn targets the source picture bitrate and normally writes the turned picture in the source codec—for
-              example H.264 as H.264, VP9 as VP9, and WMV as the matching Windows Media subtype. Where an explicitly
-              supported fallback is necessary, the result names it; an eligible 8-bit HEVC source can, for example, fall
-              back to H.264 when no usable HEVC encoder exists. A 10-bit HEVC source never silently falls back to 8-bit.
-            </p>
+            <p>ClipTurn targets the original bitrate and usually keeps the source codec. It reports any fallback, such as 8-bit HEVC to H.264 when HEVC encoding is unavailable. A 10-bit source never silently drops to 8-bit.</p>
             <div class="manual-callout warning">
               <strong>Strict and Exact are not higher-quality modes for compressed phone videos.</strong>
               <p>
@@ -1135,8 +1112,7 @@
           </section>
 
           <section class="manual-topic" id="safety">
-            <p class="eyebrow">Behind every save</p>
-            <h2>How ClipTurn rotates a video without corrupting it</h2>
+            <h2>Checks before replacement</h2>
             <p class="manual-lede">
               ClipTurn treats rotation as a verified file-replacement transaction. It does not overwrite the source
               incrementally while frames are still being produced.
@@ -1165,11 +1141,7 @@
               </table>
             </div>
             <h3>Protection against two turns</h3>
-            <p>
-              Requests for the same physical file are compared across paths and processes. When overlapping requests
-              arrive, the oldest eligible request owns the turn and later requests receive a durable, non-modifying
-              refusal. This includes path aliases and hard links that resolve to the same NTFS file identity.
-            </p>
+            <p>For overlapping requests, the oldest eligible request runs. ClipTurn records a refusal for duplicates, including aliases and hard links to the same NTFS file.</p>
             <div class="manual-callout warning">
               <strong>External changes are preserved, not guessed through.</strong>
               <p>
@@ -1181,8 +1153,7 @@
           </section>
 
           <section class="manual-topic" id="backups-recovery">
-            <p class="eyebrow">When something interrupts the work</p>
-            <h2>Backups, interrupted rotations, and recovery</h2>
+            <h2>Backups and interrupted jobs</h2>
             <h3>Persistent backups</h3>
             <div class="manual-card-grid">
               <div class="manual-mini-card">
@@ -1202,12 +1173,7 @@
               </div>
             </div>
             <h3>Internal rollback is not an undo feature</h3>
-            <p>
-              Every replacement can use hidden, same-volume rollback and staging files while the transaction is active.
-              These exist so recovery can determine which bytes belong at the source path after an interruption. They
-              are normally removed after a durable success and are not a persistent copy you can restore through the UI.
-              If a saved pending request cannot be inspected safely, ClipTurn stops recovery and preserves its entries.
-            </p>
+            <p>Hidden files on the same volume allow rollback after interruption. ClipTurn normally removes them after a successful replacement. For a lasting copy, enable backups. If a pending request cannot be inspected safely, recovery stops and preserves the records.</p>
             <div class="manual-table-wrap" tabindex="0">
               <table>
                 <thead><tr><th scope="col">Interruption point</th><th scope="col">Recovery behavior</th></tr></thead>
@@ -1238,23 +1204,33 @@
           </section>
 
           <section class="manual-topic" id="formats">
-            <p class="eyebrow">At a glance</p>
-            <h2>Supported video file types</h2>
+            <h2>Supported file types and resolutions</h2>
             <p class="manual-lede">
-              File Explorer accepts the seven extensions in the table. The app also opens four MPEG program-stream extensions. The available rotation depends on the video codec, bit depth, tracks, metadata and local Windows components.
+              File Explorer offers rotation commands for the seven extensions below. Open <a href="#mpeg-files">other supported recordings</a> in the app to check which copies are available.
+            </p>
+            <h3 id="video-4k">4K video (UHD / Ultra HD)</h3>
+            <p>
+              ClipTurn can play and rotate 4K video. Support depends on the video codec and the
+              decoders and encoders available on your PC. A physical 90° turn changes a
+              <span class="nowrap">3840 × 2160</span> frame to <span class="nowrap">2160 × 3840</span>.
             </p>
             <p>
-              See the <a href="#included-codecs">codecs included with ClipTurn</a> and the
-              <a href="tested-formats.html">99 real files, codecs, profiles, and outcomes in the tested-formats matrix</a>.
-              For the MP4 family specifically, including the lossless orientation route,
-              <a href="rotate-mp4.html">read the MP4 guide</a>.
+              To check your video’s codec and resolution, open <a href="#preview-details">Details</a>
+              and look under <strong>Picture</strong>. <a href="#capabilities">System Capabilities</a>
+              lists the decoders and encoders on your PC.
+            </p>
+            <h3>File types in File Explorer</h3>
+            <p>
+              Check bit depth, tracks and metadata in <strong>Details</strong>.
+              See <a href="tested-formats.html">results for 99 test videos</a> or check the
+              <a href="#included-codecs">codecs included with ClipTurn</a>.
             </p>
             <div class="manual-table-wrap manual-format-table" tabindex="0">
               <table>
-                <thead><tr><th scope="col">Container</th><th scope="col">Extensions</th><th scope="col">Picture path in version 1.0.16</th><th scope="col">Main boundaries</th></tr></thead>
+                <thead><tr><th scope="col">Container</th><th scope="col">Extensions</th><th scope="col">How the video rotates</th><th scope="col">Options and limits</th></tr></thead>
                 <tbody>
                   <tr>
-                    <th scope="row">MP4 family</th>
+                    <th scope="row"><a href="rotate-mp4.html">MP4 family</a></th>
                     <td><code>.mp4</code> <code>.m4v</code> <code>.mov</code></td>
                     <td>Supported H.264/HEVC files rotate through Windows Media Foundation. Eligible 8-bit AV1 MP4 files can be saved as separate, lossless AV1 copies.</td>
                     <td>In-place rotation generally requires one video and at most one audio track. A display copy can retain extra tracks, including matching video tracks, and eligible compressed QuickTime headers.</td>
@@ -1281,25 +1257,40 @@
                     <th scope="row">AVI</th>
                     <td><code>.avi</code></td>
                     <td>Packed RGB and eligible Motion JPEG can rotate losslessly in place. Eligible Cinepak, DivX, Microsoft MPEG-4 v3, packed 4:2:2 and lossless AVI recordings can also become separate FFV1 Matroska copies.</td>
-                    <td>In-place AVI output must be smaller than 2 GiB. FFV1 copies require an eligible progressive picture, verifiable timing and supported audio.</td>
+                    <td>In-place AVI output must be smaller than 2 GiB. FFV1 copies require verifiable timing and supported audio. Interlaced pictures require a separate deinterlacing review.</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <h3>MPEG program streams use reviewed copies in the app</h3>
+            <h3 id="mpeg-files">Additional file types in the app</h3>
+            <p><a href="formats.html#inputs">Search all 45 input extensions</a> · <a href="formats.html#outputs">Choose an export format</a></p>
             <p>
-              <code>.mpg</code>, <code>.mpeg</code>, <code>.mod</code>, and <code>.tod</code> remain absent from File
-              Explorer's in-place commands because Windows has no matching MPEG-1/MPEG-2 encoder. The app picker,
-              drag-and-drop, and batch folder scan can accept them and offer a reviewed, physically rotated H.264 MP4
-              copy when this PC proves the required decode and encode paths. The MPEG source stays unchanged. Raw
-              elementary streams such as <code>.m2v</code>/<code>.mpv</code> and DVD objects such as <code>.vob</code>
-              retain their refusal boundaries.
+              Only the seven extensions above have File Explorer commands.
+              Open the others in the app for a separate copy. Use <strong>Convert</strong> to keep the current
+              orientation or choose a turn before saving. The original stays in place.
+            </p>
+            <ul>
+              <li><strong>QuickTime, AVI and mobile video</strong> &mdash; QT, MJ2, DIVX, XVID, 3GP, 3G2, 3GPP and 3GPP2.</li>
+              <li><strong>Camera and broadcast recordings</strong> &mdash; MPG, MPEG, MOD, TOD, TS, M2TS, MTS, MXF, DV, DIF, ASF, DVR-MS and WTV.</li>
+              <li><strong>Disc segments and raw MPEG</strong> &mdash; VOB, VRO, DAT, M2V and MPV.</li>
+              <li><strong>Older web video, portable players and animation</strong> &mdash; FLV, F4V, OGG, OGV, RM, RMVB, IVF, MJPEG, MJPG, AMV, FLI and FLC.</li>
+            </ul>
+            <p>
+              Open one unencrypted VOB or VRO segment at a time. DVD menus, disc navigation and chapters stored
+              outside the file stay on the disc. DAT requires a Video CD or MPEG program stream signature and
+              a readable video track. Raw M2V and MPV contain no audio. Changing a filename cannot convert a file.
+            </p>
+            <p>
+              A readable picture is only the first check. Broken frames, unsupported tracks, encryption or
+              inconsistent timing may prevent a verified copy. ClipTurn can identify AC-3, E-AC-3 and MPEG audio
+              in DVR-MS recordings even if the file header does not name the codec correctly. If the soundtrack
+              ends inside a frame, keep the original and choose to omit audio only if a silent copy is useful.
+              See <a href="#included-codecs">included codecs</a>.
             </p>
           </section>
 
           <section class="manual-topic" id="container-details">
-            <p class="eyebrow">Deep format reference</p>
-            <h2>Rotating MP4, MOV, MKV, WebM, WMV, and AVI files</h2>
+            <h2>Rotation limits by format</h2>
 
             <details class="manual-disclosure" open>
               <summary>MP4, M4V, and MOV</summary>
@@ -1380,14 +1371,9 @@
           </section>
 
           <section class="manual-topic" id="streams">
-            <p class="eyebrow">Beyond the picture</p>
-            <h2>What happens to audio, subtitles, and metadata</h2>
+            <h2>Audio, subtitles and metadata</h2>
             <h3>How in-place rotation preserves audio</h3>
-            <p>
-              ClipTurn does not hide an incompatible soundtrack behind a lossy AAC conversion. For an admitted path,
-              it copies original compressed packets or bytes and verifies the complete soundtrack; if that exact route
-              cannot be proved, the file is refused unchanged. Reviewed H.264 copies disclose any audio conversion or omission before approval.
-            </p>
+            <p>In-place rotation copies and verifies the full original soundtrack. If verification fails, the source stays unchanged. Reviewed H.264 copies disclose audio changes before approval. For AAC conversion, see <a href="convert-video.html#audio">AC-3 to AAC</a>.</p>
             <ul class="manual-check-list">
               <li><strong>MP4 family:</strong> at most one audio track, which must pass a disposable write/reopen and complete packet-passthrough proof.</li>
               <li><strong>MKV:</strong> all admitted audio tracks are copied packet-exactly; unusual codecs still refuse if their exact file cannot be proved.</li>
@@ -1409,27 +1395,45 @@
               </table>
             </div>
             <h3>What “preserve metadata” means</h3>
-            <p>
-              Preservation is format-specific, not a blanket promise. ClipTurn compares the source with the candidate
-              for the properties its route knows how to carry—such as timing, language, display geometry, colour/HDR
-              declarations, capture dates, camera/GPS fields, tags, IDs, attachments, or ASF attributes. If a required
-              property would be rewritten or dropped outside an explicitly disclosed exception, the file is refused.
-            </p>
+            <p>Checks depend on the format. They can include timing, language, geometry, colour, HDR, dates, camera and GPS tags, IDs, attachments and ASF attributes. ClipTurn stops if a required property changes outside the approved plan.</p>
           </section>
 
           <section class="manual-topic" id="included-codecs">
-            <p class="eyebrow">Inside the Windows package</p>
             <h2>Which codecs come with ClipTurn?</h2>
+            <p>Both x64 and ARM64 packages include local codecs. For lossless physical copies, ClipTurn compares every decoded picture sample against the rotated source and verifies retained audio packets.</p>
+            <h3>Built-in decoders</h3>
             <p>
-              ClipTurn 1.0.16 includes the following open-source components in both its x64 and ARM64 packages.
-              They run locally without a separate codec download. ClipTurn selects the encoder, rotates the picture
-              and checks the finished file. For a lossless physical copy it compares every decoded picture sample
-              with the corresponding sample in the rotated source and verifies any retained audio packets.
+              ClipTurn includes <a href="formats.html#decoders">225 video, audio and subtitle decoders</a>. Use them to open older files
+              with the seven existing <a href="#convert">conversion profiles</a> and four stream-copy targets.
+              Open <a href="#capabilities">System Capabilities</a> to see the exact list for your installation.
             </p>
+            <dl class="manual-glossary">
+              <div><dt>Old Windows and QuickTime clips</dt><dd>Microsoft Video 1, RLE, Screen 1 and 2, Apple Video (RPZA), Graphics (SMC), 8BPS and QuickDraw.</dd></div>
+              <div><dt>Screen recordings</dt><dd>TechSmith Screen Capture 1 and 2, CamStudio, Flash Screen Video 1 and 2, Fraps and ZMBV.</dd></div>
+              <div><dt>Older video, animation and editing formats</dt><dd>VP4, VP5, VP7, TrueMotion 1, 2 and 2 RT, JPEG 2000, H.261, MagicYUV, Canopus HQ/HQA and HQX, ASUS V1 and V2, AMV, SP5X and Autodesk FLIC.</dd></div>
+              <div><dt>Older music and speech formats</dt><dd>On2 Audio for Video, MACE 3 and 6, QDesign Music 1 and 2, RealAudio 14.4, 28.8 and Lossless, Nellymoser, Speex, GSM, Microsoft GSM, TrueSpeech, ATRAC1, ATRAC3, ATRAC3+, IMC, G.723.1 and G.729.</dd></div>
+            </dl>
+            <h3>What to expect from an archive file</h3>
+            <p>
+              Version 2.3.1 can decode On2 audio in VP7 clips and handle shared audio timestamps in
+              Microsoft Screen recordings. For Windows TV recordings, ClipTurn can start at the first
+              complete MPEG picture and ignore an empty cover image. A corrupt picture or incomplete
+              audio frame in a track you keep can still stop the conversion.
+            </p>
+            <p>
+              QuickDraw bitmap pictures can be read. Some older movies also contain vector drawing
+              instructions that the decoder cannot render. See the
+              <a href="tested-formats.html#archive-checks">archive test results</a> for examples.
+            </p>
+            <h3>Included components</h3>
             <dl class="manual-glossary">
               <div><dt>libvpx 1.17.0 &mdash; VP8 and VP9</dt><dd>Provides software encoding and decoding, including a fallback for VP8 and VP9 preview. Eligible progressive 8-bit VP9 Profile 1 in WebM or MKV can become a lossless VP9 copy. It keeps full-chroma RGB or YUV 4:4:4 and accepts up to one Opus track.</dd></div>
               <div><dt>libaom 3.15.3 &mdash; AV1</dt><dd>Physically rotates progressive 8-bit Main-profile AV1 (4:2:0) into a separate lossless AV1 file. MP4 accepts up to one AAC track and WebM accepts up to one Opus track.</dd></div>
-              <div><dt>FFmpeg and ffprobe 8.1.3 &mdash; archival video</dt><dd>ClipTurn ships a purpose-built FFmpeg toolset to inspect streams, decode supported recordings and encode FFV1 in Matroska. Eligible AVI sources include FFV1, HuffYUV, Lagarith, Ut Video, Cinepak, MPEG-4 Part 2 (DivX/Xvid), Microsoft MPEG-4 v3 and packed UYVY/YUY2. For eligible Microsoft MPEG-4 v3 WMV, the copy carries named markers into Matroska chapters.</dd></div>
+              <div><dt>Kvazaar 2.3.2 and zimg 3.0.6</dt><dd>Software HEVC encoding and colour conversion for HDR tone mapping. The x64 package also includes the oneVPL dispatcher for Quick Sync and support for NVENC and AMF drivers.</dd></div>
+              <div><dt>libopus 1.6.1 &mdash; Opus audio</dt><dd>Encodes audio in the WebM conversion profile.</dd></div>
+              <div><dt>FFmpeg and ffprobe 8.1.3</dt><dd>The included decoders cover AVC, HEVC, VVC, VP8, VP9, AV1, MPEG-1/2/4, H.263, Motion JPEG, ProRes, DNxHD/HR, CineForm, DV, QuickTime Animation, WMV, VC-1, FFV1, HuffYUV, Ut Video, Lagarith, Theora, RealVideo, Sorenson, Cinepak and Indeo. The worker can rotate eligible recordings into FFV1 Matroska copies. Some files need a display-only copy or cannot be rotated safely.</dd></div>
+              <div><dt>Audio tracks</dt><dd>ClipTurn checks each retained track. Eligible FFV1 copies can carry up to 16 tracks. The included audio decoders cover AAC, MP2, MP3, Opus, Vorbis, FLAC, ALAC, PCM, ADPCM, AC-3, E-AC-3, TrueHD, DTS, WMA and AMR. Track and container compatibility vary.</dd></div>
+              <div><dt>zlib 1.4</dt><dd>Reads compressed media headers.</dd></div>
               <div><dt>libjpeg-turbo 3.2.1 &mdash; Motion JPEG</dt><dd>TurboJPEG turns the JPEG coefficients in eligible baseline MJPEG AVI frames. ClipTurn checks that the inverse turn restores those coefficients and preserves the original audio before replacing the AVI.</dd></div>
             </dl>
             <p>
@@ -1441,18 +1445,13 @@
           </section>
 
           <section class="manual-topic" id="windows-codecs">
-            <p class="eyebrow">Windows dependencies</p>
             <h2>Windows codecs you may need (HEVC, VP9, AV1)</h2>
-            <p>
-              ClipTurn includes its own application runtime, but some media paths rely on codecs registered with
-              Windows. Use <strong>System Capabilities</strong> and only the exact Microsoft or manufacturer action the
-              app names. ClipTurn opens an official page; it never purchases or installs a codec for you.
-            </p>
+            <p>Some operations require Windows codecs. Follow the links in <strong>System Capabilities</strong>. ClipTurn opens the official page. You control purchases and installation.</p>
             <div class="manual-table-wrap" tabindex="0">
               <table>
                 <thead><tr><th scope="col">Missing path</th><th scope="col">Relevant action</th><th scope="col">Important limit</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">VP8 or VP9 video</th><td>ClipTurn uses its bundled video codecs when Windows cannot decode the picture.</td><td>Preview audio uses the Windows audio decoder available on this PC.</td></tr>
+                  <tr><th scope="row">VP8 or VP9 video</th><td>ClipTurn uses its bundled video codecs when Windows cannot decode the picture.</td><td>The VP8/VP9 player uses Windows audio. The extended preview can use built-in audio decoders.</td></tr>
                   <tr><th scope="row">HEVC Main 8-bit</th><td>Install a compatible Microsoft/OEM <strong>HEVC Video Extensions</strong> package if the app provides that link.</td><td>The Microsoft package can be separately priced. An eligible 8-bit source may use a named H.264 fallback; not every HEVC layout is eligible.</td></tr>
                   <tr><th scope="row">HEVC Main10 encode</th><td>Install current graphics/chipset drivers from the exact PC or GPU manufacturer, restart, and analyze again; otherwise use another capable PC.</td><td>There is no generic Store package that guarantees a Main10 hardware encoder. ClipTurn never reduces 10-bit video to 8-bit silently.</td></tr>
                   <tr><th scope="row">AV1 decode</th><td>For Windows playback or preview, install Microsoft’s free <strong>AV1 Video Extension</strong> when the app offers it.</td><td>The bundled AV1 copy path handles eligible 8-bit Main-profile MP4 and WebM independently of that extension.</td></tr>
@@ -1473,7 +1472,6 @@
           </section>
 
           <section class="manual-topic" id="refusals">
-            <p class="eyebrow">Source unchanged</p>
             <h2>What each refusal reason means</h2>
             <p class="manual-lede">
               A refusal means ClipTurn found no route that satisfies the selected policy and its preservation checks.
@@ -1487,10 +1485,10 @@
               <table>
                 <thead><tr><th scope="col">Message theme</th><th scope="col">What usually caused it</th><th scope="col">Useful response</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Unsupported extension</th><td>The suffix is outside MP4, M4V, MOV, MKV, AVI, WMV, WebM, MPG, MPEG, MOD, and TOD, or is a raw MPEG stream/DVD object the app cannot treat as one safe video.</td><td>Use a supported source container. Renaming the extension does not convert a file.</td></tr>
+                  <tr><th scope="row">Unsupported extension</th><td>The suffix is outside the <a href="#formats">supported input list</a>, or a DAT file lacks a recognized video signature.</td><td>Use a supported source container. Renaming the extension does not convert a file.</td></tr>
                   <tr><th scope="row">Cannot be rotated sample-exactly</th><td>Strict or Exact was selected for compressed video.</td><td>Choose Keep codec and quality only if one quality-preserving picture re-encode is acceptable.</td></tr>
                   <tr><th scope="row">Decoder or encoder missing</th><td>Windows has no exact media component required by this route.</td><td>Use System Capabilities and the precise official action shown; analyze again afterward.</td></tr>
-                  <tr><th scope="row">Unsupported picture layout</th><td>Examples include interlaced H.264, 10-bit MKV, WebM alpha/wider chroma, AVI chroma subsampling, non-square MP4 geometry, HLG, or a professional/lossless codec.</td><td>Changing policy usually does not help. Preserve the source or use a controlled conversion tool first.</td></tr>
+                  <tr><th scope="row">Unsupported picture layout</th><td>A recording can have conflicting HDR declarations, unsupported tracks or changing picture dimensions.</td><td>Check for a reviewed copy in the app. Keep the original if no safe option is available.</td></tr>
                   <tr><th scope="row">Audio could not be preserved</th><td>The destination writer could not copy and reopen the exact soundtrack or full-stream proof failed.</td><td>If appropriate, an MKV source can support more exact-copy audio arrangements; ClipTurn will not make a lossy audio fallback.</td></tr>
                   <tr><th scope="row">Unsupported track or container structure</th><td>Extra video/audio, chapters, subtitles, Live Photo pairing, fragmentation, DRM, scripts, attachments, or metadata that the selected route cannot carry.</td><td>Read the named structure. ClipTurn refuses rather than silently discarding it.</td></tr>
                   <tr><th scope="row">Unsafe source location</th><td>Network/removable/non-NTFS storage, a dehydrated cloud placeholder, or an unsupported reparse point.</td><td>Copy or hydrate the file onto a local fixed NTFS volume, then add the local file.</td></tr>
@@ -1513,7 +1511,6 @@
           </section>
 
           <section class="manual-topic" id="local-data">
-            <p class="eyebrow">Your device</p>
             <h2>Your videos never leave your PC</h2>
             <p>
               ClipTurn processes selected videos on your PC. It does not require an account, upload your videos to
@@ -1527,7 +1524,7 @@
                 <thead><tr><th scope="col">Local item</th><th scope="col">Purpose</th><th scope="col">Can include</th></tr></thead>
                 <tbody>
                   <tr><th scope="row"><code>settings.json</code></th><td>Your saved policy, backup, timestamp, concurrency, diagnostics, and theme preferences</td><td>Configuration values only</td></tr>
-                  <tr><th scope="row">Review reminder preferences</th><td>Decide whether an optional Store review reminder may appear</td><td>First-use date, a successful-rotation count capped at 20, reminder dates/count and your choice; all stored locally</td></tr>
+                  <tr><th scope="row">Review reminder preferences</th><td>Decide whether an optional Store review reminder may appear</td><td>First-use date, number of successful rotations and conversions (up to 20), reminder dates and count, and your choice. All stay on your PC.</td></tr>
                   <tr><th scope="row"><code>Jobs</code></th><td>Durable requests, outcomes, journals, and coordination locks</td><td>Full file paths, direction, settings snapshot, status, timestamps, and worker messages</td></tr>
                   <tr><th scope="row"><code>Queue</code> and <code>ActivationInbox</code></th><td>Safe handoff from the app and File Explorer to workers</td><td>Queued paths, request IDs, and recovery state</td></tr>
                   <tr><th scope="row"><code>Working</code></th><td>Isolated candidates and job workspaces</td><td>Temporary media; failed candidates remain only when the diagnostic setting requests it</td></tr>
@@ -1537,10 +1534,11 @@
             </div>
             <h3 id="store-reviews">Optional Microsoft Store review reminders</h3>
             <p>
-              After at least 20 successful file rotations and 30 days since first recorded use, ClipTurn may
-              offer an optional review reminder while the app is idle. It waits while work, a dialog, preview
-              playback or a visible error needs attention. There are at most two reminders across app updates,
-              and at most one per session.
+              ClipTurn may ask for a review once three days have passed since first use and you’ve
+              successfully rotated or converted at least 20 files. The reminder appears below the active
+              tab when the app is idle. You can keep working while it’s visible. ClipTurn waits until
+              playback and processing have stopped and there are no open dialogs or visible errors.
+              You’ll see at most two reminders across app updates and at most one per session.
             </p>
             <ul>
               <li><strong>Later</strong>, Escape or closing the reminder postpones it for 30 days.</li>
@@ -1574,11 +1572,10 @@
           </section>
 
           <section class="manual-topic" id="accessibility">
-            <p class="eyebrow">Use it your way</p>
             <h2>Accessibility and keyboard use</h2>
             <ul class="manual-check-list">
               <li>Use standard Windows keyboard navigation: <kbd>Tab</kbd> and <kbd>Shift</kbd>+<kbd>Tab</kbd> move between controls; <kbd>Enter</kbd> or <kbd>Space</kbd> activates the focused button or link.</li>
-              <li>Press <kbd>Ctrl</kbd>+<kbd>O</kbd> to open a video. When Batch Rotate is selected, the same shortcut adds videos to its list instead. Cancelling the picker keeps your current tab.</li>
+              <li>Press <kbd>Ctrl</kbd>+<kbd>O</kbd> to open a video. In Batch Rotate or Convert, the same shortcut adds videos to the selected list. Cancelling the picker keeps your current tab.</li>
               <li>Press <kbd>Delete</kbd> while the batch list has focus to remove selected entries. Original files are never deleted, and entries belonging to a running batch stay in the list.</li>
               <li>The selected filename is a real keyboard-accessible link. Use Enter or Space for Details, or the context-menu key/right-click for Copy full path.</li>
               <li>Progress and important status text use screen-reader live announcements without moving focus unexpectedly.</li>
@@ -1597,13 +1594,12 @@
               <strong>Buttons still work as before.</strong>
               <p>
                 Keyboard shortcuts use the same actions and safeguards as the visible buttons.
-                Ctrl+O is unavailable while a rotation, picker, or review is already open; Delete only affects the focused batch list.
+                Ctrl+O is unavailable during rotation, conversion, file selection or review. Delete only affects the focused batch list.
               </p>
             </div>
           </section>
 
           <section class="manual-topic" id="troubleshooting">
-            <p class="eyebrow">Find the symptom</p>
             <h2>Troubleshooting rotation problems</h2>
             <p>
               These answers cover ClipTurn itself. If the rotation was made in another program and did not stick, or
@@ -1642,7 +1638,7 @@
               <details>
                 <summary>Does WebM rotation need a Windows codec download?</summary>
                 <div>
-                  <p>ClipTurn bundles VP8 and VP9 codecs for eligible 8-bit WebM playback and rotation. Preview audio uses the Windows audio decoder available on your PC.</p>
+                  <p>ClipTurn bundles VP8 and VP9 codecs for eligible 8-bit WebM playback and rotation. The VP8/VP9 player uses Windows for audio. The extended preview can decode sound with the codecs included in ClipTurn.</p>
                   <p>The file can still refuse for 10-bit/profile, alpha, audio, subtitle, chapter, attachment, or multi-video limits.</p>
                 </div>
               </details>
@@ -1717,7 +1713,6 @@
           </section>
 
           <section class="manual-topic" id="glossary">
-            <p class="eyebrow">Plain language</p>
             <h2>Video rotation glossary and quick reference</h2>
             <dl class="manual-glossary">
               <div><dt>Source</dt><dd>The selected video at its original path—the file ClipTurn intends to replace only after verification.</dd></div>
@@ -1744,7 +1739,6 @@
           </section>
 
           <section class="manual-topic manual-support-topic" id="support">
-            <p class="eyebrow">Need another pair of eyes?</p>
             <h2>Contact support</h2>
             <p>
               If the exact result message and this guide do not resolve the problem, send FixQuotes enough context to
@@ -1782,8 +1776,8 @@
       <div class="shell">
         <div class="footer-grid">
           <div class="footer-brand">
-            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn" />
-            <p>A focused app for physical, verifiable video rotation on Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
             <p class="footer-copyright">
               © 2026 FixQuotes, Norway. All rights reserved.
             </p>
@@ -1794,6 +1788,7 @@
               <li><a href="/">Home</a></li>
               <li><a href="manual.html" aria-current="page">User manual</a></li>
               <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
               <li><a href="tested-formats.html">Tested formats</a></li>
               <li><a href="changelog.html">Changelog</a></li>
             </ul>
@@ -1810,15 +1805,16 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>Manual for ClipTurn 1.0.16</span>
+          <span>Manual for ClipTurn 2.3.1</span>
         </div>
       </div>
     </footer>
 
-    <dialog class="lightbox" id="image-lightbox" aria-label="Screenshot preview" aria-describedby="lightbox-caption" tabindex="-1">
+    <dialog class="lightbox" id="image-lightbox" aria-label="Screenshot preview" aria-describedby="lightbox-caption">
       <figure class="lightbox-figure">
-        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
-        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+        <div class="lightbox-stage"></div>
+        <figcaption class="lightbox-caption" id="lightbox-caption" aria-live="polite"></figcaption>
+        <button class="lightbox-close" type="button" aria-label="Close screenshot" autofocus>×</button>
       </figure>
     </dialog>
     <script src="site.js" defer></script>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to convert AC-3, DTS or WMA to AAC in a video</title>
+    <meta
+      name="description"
+      content="Check three audio-only conversions packet by packet. Keep the original picture and test whether the new audio solves silent playback."
+    />
+    <link rel="canonical" href="https://clipturn.app/convert-audio-to-aac.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to convert AC-3, DTS or WMA to AAC in a video" />
+    <meta
+      property="og:description"
+      content="Check three audio-only conversions packet by packet. Keep the original picture and test whether the new audio solves silent playback."
+    />
+    <meta property="og:url" content="https://clipturn.app/convert-audio-to-aac.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to convert AC-3, DTS or WMA to AAC in a video" />
+    <meta name="twitter:description" content="Check three audio-only conversions packet by packet. Keep the original picture and test whether the new audio solves silent playback." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to convert AC-3, DTS or WMA to AAC in a video",
+                "item": "https://clipturn.app/convert-audio-to-aac.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to convert AC-3, DTS or WMA to AAC in a video",
+            "description": "Check three audio-only conversions packet by packet. Keep the original picture and test whether the new audio solves silent playback.",
+            "url": "https://clipturn.app/convert-audio-to-aac.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Audio & subtitles"
+          },
+          {
+            "@type": "HowTo",
+            "name": "Keep the original video",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Open Convert",
+                "text": "Choose MP4 · H.264 + AAC and No rotation. Clear any resize, frame rate or video bitrate override."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Select Convert audio only",
+                "text": "Check that the review shows video copied and audio encoded as AAC. Automatic can retain compatible AC-3 in MP4."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Test the intended output",
+                "text": "Play a spoken line and check sync near the end. For surround sound, compare channel count and listen on the actual equipment."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Will converting a compressed track to AAC restore detail?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. It can improve compatibility. Keep the original for future exports, especially for multichannel sound."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to convert AC-3, DTS or WMA to AAC in a video</h1>
+          <p>If the player already shows the picture, isolate the sound problem first. ClipTurn can write a video file with new AAC audio while copying a compatible video stream.</p>
+          <div class="topic-links"><a href="#trials">Three audio-only tests</a> <a href="#settings">Keep the original video</a><a href="guides.html?category=audio#library">Audio &amp; subtitles</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#trials">Three audio-only tests</a></li>
+              <li><a href="#settings">Keep the original video</a></li>
+              <li><a href="#languages">Keep the right language</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="trials">
+            <h2>Three audio-only tests</h2>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Original</th><th scope="col">Result</th><th scope="col">Video packets unchanged</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/samples/fjord-ac3.mp4" download>MP4 · H.264 + AC-3</a></th><td><a href="assets/samples/fjord-aac.mp4" download>MP4 · H.264 + AAC</a></td><td>120 of 120</td></tr>
+                  <tr><th scope="row">MKV · H.264 + DTS</th><td>MP4 · H.264 + AAC</td><td>50 of 50</td></tr>
+                  <tr><th scope="row">MKV · H.264 + WMA v2</th><td>MP4 · H.264 + AAC</td><td>50 of 50</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>We compared SHA-256 for each encoded video packet in order. The two MKVs used generated tones. The WMA result applies to the H.264 picture in that MKV. An ordinary WMV2 picture needs encoding to fit MP4.</p>
+            <p class="plan-note"><a href="assets/quality/conversion-checks.csv" download>DTS and WMA trials</a> · <a href="assets/samples/fjord-checks.csv" download>Download the SHA-256 results (CSV)</a>.</p>
+            <div class="trial-downloads">
+              <strong>Try the same generated clips</strong>
+              <ul>
+                <li><a download href="assets/quality/inputs/dts.mkv">dts.mkv · 265 kB</a><span aria-hidden="true">→</span><a download href="assets/quality/inputs/dts-export.mp4">Verified MP4 · 121 kB</a></li>
+                <li><a download href="assets/quality/inputs/wma.mkv">wma.mkv · 104 kB</a><span aria-hidden="true">→</span><a download href="assets/quality/inputs/wma-export.mp4">Verified MP4 · 106 kB</a></li>
+              </ul>
+              <a href="convert-video.html#steps">Repeat the MP4 export</a> · <a href="assets/quality/conversion-checks.csv" download>Source and output checksums</a>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="settings">
+            <h2>Keep the original video</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Open Convert</h3><p>Choose MP4 · H.264 + AAC and No rotation. Clear any resize, frame rate or video bitrate override.</p></div></li>
+              <li><div><h3>Select Convert audio only</h3><p>Check that the review shows video copied and audio encoded as AAC. Automatic can retain compatible AC-3 in MP4.</p></div></li>
+              <li><div><h3>Test the intended output</h3><p>Play a spoken line and check sync near the end. For surround sound, compare channel count and listen on the actual equipment.</p></div></li>
+            </ol>
+          </section>
+
+          <section class="manual-topic" id="languages">
+            <h2>Keep the right language</h2>
+            <p>For multiple tracks, use Automatic and Choose tracks to set the action per soundtrack. Keep the language you need, then reopen the review. Check the default playback track after export. An audio-only conversion cannot repair an unreadable source packet.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Will converting a compressed track to AAC restore detail?</h3><p>No. It can improve compatibility. Keep the original for future exports, especially for multichannel sound.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="wmv-to-mp4.html">WMV video and WMA audio</a> · <a href="windows-tv-to-mp4.html">Check multichannel TV recordings</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to convert HDR to SDR without washed-out colours</title>
+    <meta
+      name="description"
+      content="Compare a PQ signal interpreted as SDR with a real tone-mapped export. Check transfer, colour primaries and pixel format afterwards."
+    />
+    <link rel="canonical" href="https://clipturn.app/hdr-to-sdr.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="FixQuotes" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="How to convert HDR to SDR without washed-out colours" />
+    <meta
+      property="og:description"
+      content="Compare a PQ signal interpreted as SDR with a real tone-mapped export. Check transfer, colour primaries and pixel format afterwards."
+    />
+    <meta property="og:url" content="https://clipturn.app/hdr-to-sdr.html" />
+    <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to convert HDR to SDR without washed-out colours" />
+    <meta name="twitter:description" content="Compare a PQ signal interpreted as SDR with a real tone-mapped export. Check transfer, colour primaries and pixel format afterwards." />
+    <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="site.min.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ClipTurn",
+                "item": "https://clipturn.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://clipturn.app/guides.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to convert HDR to SDR without washed-out colours",
+                "item": "https://clipturn.app/hdr-to-sdr.html"
+              }
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "How to convert HDR to SDR without washed-out colours",
+            "description": "Compare a PQ signal interpreted as SDR with a real tone-mapped export. Check transfer, colour primaries and pixel format afterwards.",
+            "url": "https://clipturn.app/hdr-to-sdr.html",
+            "inLanguage": "en",
+            "dateModified": "2026-12-15",
+            "author": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "FixQuotes",
+              "url": "https://fixquotes.com/docs/about/"
+            },
+            "articleSection": "Convert video"
+          },
+          {
+            "@type": "HowTo",
+            "name": "Choose a viewing copy",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Check Details",
+                "text": "Look at bit depth, transfer and primaries. A 10-bit picture alone does not establish HDR."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "For SDR playback",
+                "text": "In Convert choose MP4 · H.264 + AAC, an actual video encode and HDR → SDR. Review a highlight and a shadow before saving."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "For HDR playback",
+                "text": "Keep compatible video unchanged where possible, or check a supported 10-bit HEVC or FFV1 route. Read any warning about dynamic HDR data."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does a normal remux convert HDR to SDR?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. A stream copy retains the encoded picture. Tone mapping changes pixel values and requires video encoding."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-26WWFWZZMP");(function(){var sent=false;var evts=["pointerdown","keydown","scroll","touchstart"];function load(){if(sent)return;sent=true;evts.forEach(function(e){removeEventListener(e,load,{passive:true})});removeEventListener("load",load);clearTimeout(timer);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-26WWFWZZMP";document.head.appendChild(s)}var timer=setTimeout(load,1800);evts.forEach(function(e){addEventListener(e,load,{passive:true})});addEventListener("load",load)})();</script>
+  </head>
+  <body class="manual-page">
+    <a class="skip-link" href="#guide-content">Skip to the guide</a>
+
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand-link" href="/" aria-label="ClipTurn home">
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <span class="brand-name">Clip<span>Turn</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
+          <a href="guides.html" aria-current="location">Guides</a>
+          <a href="manual.html">Manual</a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="guide-content">
+      <section class="legal-hero" aria-labelledby="guide-title">
+        <div class="shell">
+          <nav class="eyebrow" aria-label="Breadcrumb">
+            <a href="/">ClipTurn</a><span aria-hidden="true">/</span><a href="guides.html">Guides</a>
+          </nav>
+          <h1 id="guide-title">How to convert HDR to SDR without washed-out colours</h1>
+          <p>A dim or grey picture can come from treating HDR values as ordinary SDR. Check the transfer function before changing contrast or exporting an entire folder.</p>
+          <div class="topic-links"><a href="#comparison">Compare two interpretations</a> <a href="#settings">Choose a viewing copy</a><a href="guides.html?category=convert#library">Convert video</a></div>
+          <p class="updated">ClipTurn 2.3.1 · Updated <time datetime="2026-12-15" data-page-updated>December 2026</time></p>
+        </div>
+      </section>
+
+      <div class="shell manual-layout">
+        <aside class="manual-sidebar" aria-label="Guide navigation">
+          <button
+            class="manual-toc-toggle"
+            id="manual-toc-toggle"
+            type="button"
+            aria-controls="manual-toc"
+            aria-expanded="true"
+          >
+            <span>On this page</span>
+            <span class="manual-toc-toggle-state">Hide sections</span>
+          </button>
+          <nav class="manual-toc" id="manual-toc" aria-label="Guide sections">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#comparison">Compare two interpretations</a></li>
+              <li><a href="#settings">Choose a viewing copy</a></li>
+              <li><a href="#verify">Test on an SDR screen</a></li>
+              <li><a href="#faq">Common questions</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <article class="manual-article">
+          <section class="manual-topic" id="comparison">
+            <h2>Compare two interpretations</h2>
+            <figure class="lab-view" data-frame-compare="[{&quot;name&quot;:&quot;Example&quot;,&quot;img&quot;:&quot;pq-fixture&quot;,&quot;label&quot;:&quot;PQ treated as SDR&quot;,&quot;options&quot;:[[&quot;Tone-mapped SDR&quot;,&quot;tone-mapped&quot;,&quot;Frame 20 of 48 · Check the red sail, snow and the reflection below the sun.&quot;]]}]">
+              <div class="lab-controls" hidden>
+                <label>Scene<select data-scene></select></label>
+                <label>Compare with<select data-version></select></label>
+                <label>Detail<select data-zoom><option value="50 50 1">Full frame</option><option value="50 50 3">Centre ×3</option><option value="22 45 3">Left ×3</option><option value="76 70 3">Right ×3</option><option value="42 88 4">Bottom ×4</option></select></label>
+              </div>
+              <div class="lab-labels"><span data-origin>PQ treated as SDR</span><span data-choice>Tone-mapped SDR</span></div>
+              <div class="lab-picture">
+                <img width="960" height="540" src="assets/quality/pq-fixture.png" alt="A muted interpretation of a PQ-encoded sailboat on a fjord." decoding="async" />
+                <div class="lab-mask"><img width="960" height="540" src="assets/quality/tone-mapped.png" alt="Processed version of the same frame" decoding="async" /></div>
+                <span class="lab-line" aria-hidden="true"></span>
+                <input hidden type="range" aria-label="Compare images. Move right to show more of the left image" min="0" max="100" value="50" />
+              </div>
+              <figcaption><span class="lab-readout" aria-live="polite">Frame 20 of 48 · Check the red sail, snow and the reflection below the sun.</span>
+                <span class="lab-files"><a data-left href="assets/quality/pq-fixture.png">Left frame</a><a data-right href="assets/quality/tone-mapped.png">Right frame</a></span>
+              </figcaption>
+              <p class="plan-note lab-help" hidden>Drag the divider or use the arrow keys. Choose a detail for a closer look.</p>
+            </figure>
+            <p>For a controlled demonstration, we converted our SDR artwork into a 10-bit PQ test signal. The left preview deliberately interprets those values as SDR. The right is a frame from ClipTurn’s H.264 export. This illustrates a signal mismatch. It cannot reproduce an HDR display or test the full range of a camera sensor.</p>
+            <div class="manual-table-wrap guide-grid" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Test file</th><th scope="col">Pixel format</th><th scope="col">Transfer and primaries</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="assets/quality/pq-fixture.mp4" download>HEVC source</a></th><td>10-bit 4:2:0</td><td>SMPTE 2084 (PQ) · BT.2020</td></tr>
+                  <tr><th scope="row"><a href="assets/quality/tone-mapped.mp4" download>H.264 output</a></th><td>8-bit 4:2:0</td><td>BT.709 · BT.709</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="manual-topic" id="settings">
+            <h2>Choose a viewing copy</h2>
+            <ol class="manual-steps compact">
+              <li><div><h3>Check Details</h3><p>Look at bit depth, transfer and primaries. A 10-bit picture alone does not establish HDR.</p></div></li>
+              <li><div><h3>For SDR playback</h3><p>In Convert choose MP4 · H.264 + AAC, an actual video encode and HDR → SDR. Review a highlight and a shadow before saving.</p></div></li>
+              <li><div><h3>For HDR playback</h3><p>Keep compatible video unchanged where possible, or check a supported 10-bit HEVC or FFV1 route. Read any warning about dynamic HDR data.</p></div></li>
+            </ol>
+            <p>For suitable BT.2020 PQ or HLG input, the conversion path linearizes the signal and uses <a href="https://ffmpeg.org/ffmpeg-filters.html#tonemap">Möbius tone mapping</a> for BT.709 output. Our visual example covers PQ.</p>
+          </section>
+
+          <section class="manual-topic" id="verify">
+            <h2>Test on an SDR screen</h2>
+            <p>Open the exported file on an SDR display. Inspect bright clouds for a flat patch, shadow detail for blocked areas and saturated objects for colour shifts. Save the HDR source for future display or grading.</p>
+          </section>
+
+          <section class="manual-topic" id="faq">
+            <h2>Common questions</h2>
+            <h3>Does a normal remux convert HDR to SDR?</h3><p>No. A stream copy retains the encoded picture. Tone mapping changes pixel values and requires video encoding.</p>
+          </section>
+          <nav class="guide-links" aria-label="Related guides"><p class="guide-next"><a href="identify-video-codec.html">Check picture details</a> · <a href="video-archive-formats.html">Keep a master</a></p></nav>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/brand/clipturn-lockup-on-dark.svg" width="1600" height="400" alt="ClipTurn – Video Converter &amp; Rotator" />
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p class="footer-copyright">
+              &copy; 2026 FixQuotes, Norway. All rights reserved.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h2>Product</h2>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="manual.html">User manual</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
+              <li><a href="tested-formats.html">Tested formats</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Legal &amp; support</h2>
+            <ul class="footer-links">
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms of use</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="media.html">Media</a></li>
+              <li><a href="https://apps.fixquotes.com/" target="_blank" rel="noopener">More apps by FixQuotes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+    <script src="manual.js" defer></script>
+    <script src="comparison.js" defer></script>
+  </body>
+</html>

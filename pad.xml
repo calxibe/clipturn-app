@@ -27,7 +27,7 @@
 
   <Program_Info>
     <!-- AppVisor, which assigned PAD 4 AppID values, is no longer available. -->
-    <Program_Name>ClipTurn</Program_Name>
+    <Program_Name>ClipTurn – Video Converter &amp; Rotator</Program_Name>
     <Program_Version>1.0.8</Program_Version>
     <Program_Release_Month>09</Program_Release_Month>
     <Program_Release_Day>08</Program_Release_Day>
@@ -55,20 +55,22 @@
 
   <Program_Descriptions>
     <English>
-      <Keywords>video rotator,rotate video,batch video rotation,physical video rotation,video orientation fixer,preserve video quality,MP4 MOV MKV rotator,Windows 11,Windows 10,File Explorer,verified rotation</Keywords>
-      <Char_Desc_45>Video rotation for Windows 11 and Windows 10.</Char_Desc_45>
-      <Char_Desc_80>Rotate videos in Explorer or ClipTurn; verify each result before replacement.</Char_Desc_80>
-      <Char_Desc_250>ClipTurn rotates videos from File Explorer or its app on Windows 11 and Windows 10. It physically turns the picture, verifies the result before replacement, and offers reviewed separate copies when faithful replacement is not possible.</Char_Desc_250>
-      <Char_Desc_450>ClipTurn brings native video rotation to Windows 11 and Windows 10. Right-click a supported video in File Explorer, preview one file, or process a batch. ClipTurn preserves supported content and independently verifies each result before replacement. If faithful replacement is impossible, it can offer a reviewed, verified copy and leave the original unchanged.</Char_Desc_450>
-      <Char_Desc_2000>Rotate a video like a photo on Windows 11 and Windows 10. ClipTurn adds Rotate video left, Rotate video right and Open in ClipTurn commands to File Explorer, plus single-video preview, Batch Rotate, Recent Jobs, file details, settings and system-capability checks in the desktop app.
+      <Keywords>video converter,video rotator,convert video,rotate video,batch conversion,MP4,WebM,MKV,MOV,AVI,HEVC,Windows 11,Windows 10,File Explorer</Keywords>
+      <Char_Desc_45>Rotate. Convert. Verify.</Char_Desc_45>
+      <Char_Desc_80>Rotate and convert videos locally on Windows. Verify each result.</Char_Desc_80>
+      <Char_Desc_250>ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify. Right-click a video in File Explorer or review a batch in the app. Change the format, rotate the picture or do both. ClipTurn checks each result locally.</Char_Desc_250>
+      <Char_Desc_450>Rotate and convert videos locally on Windows 11 and Windows 10. Export MP4, MOV, MKV, WebM or AVI. Review individual audio tracks, subtitles and chapters before saving a separate copy. ClipTurn can keep compatible streams intact, convert just the audio or rotate and encode the picture together. It verifies each result on your PC.</Char_Desc_450>
+      <Char_Desc_2000>ClipTurn – Video Converter &amp; Rotator
 
-Automatic work is preservation-first: ClipTurn physically turns the stored picture while keeping the source codec and supported audio, metadata, subtitles, extra tracks, colour, HDR and geometry whenever the active Windows media path can reproduce and verify them. A candidate is checked independently across the complete result before it can replace the source. If the contract cannot be proved, the source stays unchanged and ClipTurn explains why.
+Rotate. Convert. Verify.
 
-Some refusals can be handled as an explicit second decision. ClipTurn may offer a verified, separately named lossless display-orientation copy for MP4, M4V or MOV, or a physically rotated high-quality H.264 MP4 for an eligible SDR source. The review lists every expected change before anything is created, and the original is never overwritten by that reviewed copy.
+Right-click a video in File Explorer or open ClipTurn to review a batch. Turn a video 90 degrees left or right, rotate it 180 degrees or choose a new format. Use the Convert tab to combine rotation and conversion in one export.
 
-File Explorer commands cover MP4, M4V, MOV, MKV, WebM, WMV and supported uncompressed AVI. The app can also open MPG, MPEG, MOD and TOD program streams for a reviewed H.264 copy when the required Windows decoder and encoder are available. Exact support depends on the container, codec, track layout, metadata, installed Windows codecs, hardware and drivers.
+Choose MP4, MOV, MKV, WebM or AVI. Automatic mode copies compatible video and audio streams where possible. Compare frames, review changes to individual tracks and decide which subtitles and chapters to keep. You can also change just the audio while keeping compatible video intact.
 
-ClipTurn processes selected videos locally. It has no ClipTurn account, advertising or cloud video-processing service, and it does not upload selected videos to FixQuotes. The complete current app is free from Microsoft Store, with no ClipTurn trial timer, subscription or paid feature gate. Microsoft Store remains the source of truth for availability and pricing.</Char_Desc_2000>
+ClipTurn verifies results locally. Conversions create separate files. Rotation can replace a source only after verification. The available options depend on the file, codecs, drivers and hardware.
+
+ClipTurn runs on Windows 11 and 64-bit Windows 10. It requires no ClipTurn account and processes selected videos on the PC. Get the app and check current availability and pricing in Microsoft Store.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
 

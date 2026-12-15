@@ -3,35 +3,36 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ClipTurn Changelog: What changed in version 1.0.16</title>
+    <title>ClipTurn Changelog: What changed in version 2.3.1</title>
     <meta
       name="description"
-      content="See what is new in ClipTurn 1.0.16 and browse the changes from earlier versions."
+      content="See how ClipTurn 2.3.1 retries MP4 conversions, handles subtitles and saves a separate copy of some damaged AVI recordings. Browse earlier releases."
     />
     <link rel="canonical" href="https://clipturn.app/changelog.html" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1022" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09152b" media="(prefers-color-scheme: dark)" />
     <meta name="robots" content="index,follow" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="ClipTurn" />
-    <meta property="og:title" content="ClipTurn 1.0.16: release history" />
+    <meta property="og:site_name" content="ClipTurn – Video Converter &amp; Rotator" />
+    <meta property="og:title" content="ClipTurn 2.3.1: release history" />
     <meta
       property="og:description"
-      content="What every ClipTurn release changed, from physical rotation in the source codec to an independent check before any file is replaced."
+      content="See how ClipTurn 2.3.1 retries MP4 conversions, handles subtitles and saves a separate copy of some damaged AVI recordings. Browse earlier releases."
     />
     <meta property="og:url" content="https://clipturn.app/changelog.html" />
     <meta property="og:image" content="https://clipturn.app/og.png" />
+    <meta property="og:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
-    <meta property="og:image:alt" content="ClipTurn video rotator for Windows 11 and Windows 10" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ClipTurn 1.0.16: release history" />
+    <meta name="twitter:title" content="ClipTurn 2.3.1: release history" />
     <meta
       name="twitter:description"
-      content="What every ClipTurn release changed, from physical rotation in the source codec to an independent check before any file is replaced."
+      content="See how ClipTurn 2.3.1 retries MP4 conversions, handles subtitles and saves a separate copy of some damaged AVI recordings. Browse earlier releases."
     />
     <meta name="twitter:image" content="https://clipturn.app/og.png" />
+    <meta name="twitter:image:alt" content="ClipTurn – Video Converter &amp; Rotator. Rotate. Convert. Verify." />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -45,33 +46,20 @@
     <header class="site-header">
       <div class="shell nav-shell">
         <a class="brand-link" href="/" aria-label="ClipTurn home">
-          <img class="brand-mark" src="assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
+          <img class="brand-mark" src="/assets/brand/clipturn-mark.svg" width="40" height="40" alt="" />
           <span class="brand-name">Clip<span>Turn</span></span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Open navigation"
-        >
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
           <span class="menu-lines" aria-hidden="true"></span>
         </button>
         <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          <a href="/#how">How it works</a>
-          <a href="pricing.html">Pricing</a>
+          <a href="/#how">Rotate</a>
+          <a href="/#convert">Convert</a>
+          <a href="formats.html">Formats</a>
           <a href="guides.html">Guides</a>
           <a href="manual.html">Manual</a>
-          <a href="changelog.html" aria-current="page">Changelog</a>
-          <a
-            class="nav-download"
-            href="https://apps.microsoft.com/detail/9PGB9JVBRGLB"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            Microsoft Store
-          </a>
+          <a href="pricing.html">Pricing</a>
+          <a class="nav-download" href="https://apps.microsoft.com/detail/9PGB9JVBRGLB" target="_blank" rel="noopener"><span class="ms-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Microsoft Store</a>
         </nav>
       </div>
     </header>
@@ -81,12 +69,8 @@
         <div class="shell">
           <p class="eyebrow">Release history</p>
           <h1 id="changelog-title">Changelog</h1>
-          <p>
-            Everything ClipTurn has shipped, newest first. Because ClipTurn is distributed through
-            Microsoft Store, updates arrive the same way every other Store app updates: you do not
-            download anything from this page.
-          </p>
-          <p class="updated">Current version 1.0.16</p>
+          <p>ClipTurn updates through Microsoft Store.</p>
+          <p class="updated">Current version 2.3.1</p>
         </div>
       </section>
 
@@ -94,8 +78,144 @@
         <div class="shell">
           <article class="version-card">
             <div class="version-header">
-              <h2 class="version-number" id="v1-0-16">v1.0.16</h2>
+              <h2 class="version-number" id="v2-3-1">v2.3.1</h2>
               <span class="version-badge">Latest</span>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>Automatic conversion</h3>
+              <ul class="feature-list">
+                <li><strong>Fewer manual retries.</strong> If a track cannot be copied reliably, Automatic can encode it and check the result. Your choices to keep original codecs or audio still apply.</li>
+                <li><strong>Choose what to leave out.</strong> Review extra tracks such as iPhone camera data and approve omissions for each file. Other files can continue while you decide.</li>
+                <li><strong>Subtitles and chapters.</strong> Keep more chapter titles and convert multiple timed text tracks to MP4. Styled subtitles can still change appearance.</li>
+                <li><strong>More accurate colour and sound.</strong> ClipTurn recognises more HLG recordings and handles timing issues at the start of some AAC and WMA tracks.</li>
+              </ul>
+            </div>
+            <div class="version-section">
+              <h3>A separate copy of a damaged AVI</h3>
+              <p>For some FFV1 and Indeo 3 recordings, you can <a href="manual.html#avi-recovery">approve a recovered MP4 copy</a> after reading the damage warning. Parts of the picture may freeze or show visible errors. The original stays untouched.</p>
+            </div>
+            <div class="version-section">
+              <h3>Sound and timing in older recordings</h3>
+              <ul class="feature-list">
+                <li>Keep sound in older VP7 clips that use On2 audio. ClipTurn now detects more soundtracks in DVR-MS recordings, including AC-3.</li>
+                <li>Open more Windows TV recordings that start between pictures or have an empty cover image.</li>
+                <li>Convert Microsoft Screen recordings in which several blocks of sound share one timestamp.</li>
+              </ul>
+            </div>
+            <div class="version-section">
+              <h3>Optional Microsoft Store reviews</h3>
+              <p>After three days and 20 successful rotations or conversions, a <a href="manual.html#store-reviews">review reminder</a> can appear when ClipTurn is idle. You can keep working, postpone it or turn it off.</p>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v2-3-0">v2.3.0</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>Bring old videos back to life.</h3>
+              <ul class="feature-list">
+                <li>Open 16 more file types, including old QuickTime clips, TV recordings, unencrypted DVD segments and FLI or FLC animations. Save a separate copy with or without a turn.</li>
+                <li>Play more recordings with built-in video and audio decoders when Windows cannot display the picture.</li>
+                <li>Expand Video, Audio or Subtitles in <strong>System Capabilities</strong> to see which codecs ClipTurn includes and which ones you can use for conversion.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v2-2-2">v2.2.2</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>Rotate. Convert. Verify.</h3>
+              <ul class="feature-list">
+                <li>Look for <strong>ClipTurn – Video Converter &amp; Rotator</strong> in Windows and in the File Explorer menu. Your settings and saved profiles stay in place.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v2-2-1">v2.2.1</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>Start on the right tab</h3>
+              <ul class="feature-list">
+                <li>Open the Convert tab directly from File Explorer even when ClipTurn starts from a closed window.</li>
+                <li>Move the time slider to compare another frame before you convert.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v2-2-0">v2.2.0</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>Compare the picture and choose individual tracks</h3>
+              <ul class="feature-list">
+                <li>Open <a href="manual.html#convert">Convert</a> to compare a frame before and after processing and see estimates for size and time.</li>
+                <li>Choose audio and subtitle tracks, burn text into SDR video or save your own conversion profiles.</li>
+                <li>Pause the queue, let ClipTurn test simultaneous encoder sessions and inspect a verification report after each conversion.</li>
+                <li>Keep more camera and location tags and carry compatible Dolby Vision data through HEVC encoding.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v2-1-0">v2.1.0</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>See what will change before you convert</h3>
+              <ul class="feature-list">
+                <li>Open <a href="manual.html#convert">Convert</a> from File Explorer. Review video, audio, subtitles, chapters, date and GPS details before saving.</li>
+                <li>Let ClipTurn copy compatible tracks automatically, change only the soundtrack or keep the original audio while encoding the picture.</li>
+                <li>Export HEVC video, keep compatible 10-bit HDR or choose HDR to SDR tone mapping. Check which encoders work on your PC.</li>
+                <li>Choose quality, bitrate, estimated size, maximum height, frame rate and how many files to process at once.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v2-0-0">v2.0.0</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>Convert videos with or without a turn</h3>
+              <ul class="feature-list">
+                <li>Use the new <a href="manual.html#convert">Convert tab</a> to save one video or a list as MP4, WebM, MKV, MOV or AVI. ClipTurn checks each new file before saving it beside the original.</li>
+                <li>Choose a left, right or 180° turn to rotate and convert in one step. Leave No rotation selected to keep the current view.</li>
+                <li>Choose Keep original codecs to move compatible video and audio into another container without re-encoding.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v1-1-0">v1.1.0</h2>
+              <span class="version-date"><time datetime="2026-12">December 2026</time></span>
+            </div>
+            <div class="version-section">
+              <h3>More ways to rotate video</h3>
+              <ul class="feature-list">
+                <li>Open 18 more file types in ClipTurn, including MXF, DV, MTS, 3GP and FLV. The original stays in place when you save a separate copy.</li>
+                <li>ClipTurn can now turn the picture itself on more recordings, including eligible ProRes, DNxHD, DNxHR, CineForm and 10-bit HEVC footage. You can check the included decoders in System capabilities.</li>
+                <li>For some interlaced recordings, you can review and approve a deinterlaced copy. ClipTurn explains when it needs to estimate missing lines, expose cropped edges or omit a timecode track.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-header">
+              <h2 class="version-number" id="v1-0-16">v1.0.16</h2>
               <span class="version-date"><time datetime="2026-12">December 2026</time></span>
             </div>
             <div class="version-section">
@@ -708,10 +828,10 @@
               src="assets/brand/clipturn-lockup-on-dark.svg"
               width="1600"
               height="400"
-              alt="ClipTurn"
+              alt="ClipTurn – Video Converter &amp; Rotator"
               loading="lazy"
             />
-            <p>A focused app for physical, verifiable video rotation on Windows 11 and Windows 10. Published by FixQuotes.</p>
+            <p><strong>Rotate. Convert. Verify.</strong><br />For Windows 11 and Windows 10. Published by FixQuotes.</p>
             <p class="footer-copyright">
               © 2026 FixQuotes, Norway. All rights reserved.
             </p>
@@ -722,6 +842,7 @@
               <li><a href="/">Home</a></li>
               <li><a href="manual.html">User manual</a></li>
               <li><a href="guides.html">Guides</a></li>
+              <li><a href="formats.html">Formats and codecs</a></li>
               <li><a href="tested-formats.html">Tested formats</a></li>
               <li><a href="changelog.html">Changelog</a></li>
             </ul>
