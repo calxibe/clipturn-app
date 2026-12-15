@@ -822,7 +822,7 @@
                 <span class="zoom-label" aria-hidden="true">View larger</span>
               </button>
             </div>
-            <p>Under <strong>Choose tracks</strong> in Automatic mode, keep, convert or omit each soundtrack. Review again after edits. <strong>Burn into video</strong> renders one text subtitle on a dark background. It drops styling and fonts. Check the constant frame rate. Burn-in requires SDR, square pixels, an aligned start and even dimensions. Image subtitles are unsupported.</p>
+            <p>Under <strong>Choose tracks</strong> in Automatic mode, keep, convert or omit each soundtrack. Review again after edits. <strong>Burn into video</strong> renders one text subtitle on a dark background. It drops styling and fonts. Check the constant frame rate. Burn-in requires SDR, square pixels, an aligned start and even dimensions. Only text subtitles can be burned in.</p>
             <div class="manual-screenshot">
               <button class="screenshot-button" type="button" data-lightbox="assets/screenshots/2.3.1/store-05-tracks.png"
                 data-caption="Decide which audio tracks to keep in the new file." aria-label="View larger: Choose audio tracks">
@@ -843,12 +843,12 @@
               <li>Supported recording dates, camera identifiers and GPS tags are kept and checked by default. You can choose to remove them. File timestamps are a separate setting. Extra camera data tracks may require permission to omit them.</li>
             </ul>
             <p>When converting to MP4, check the first and last cue in each text track and the names of the chapters. ASS subtitles can lose their position or font. If you need the original styling or picture-based PGS subtitles, check the <a href="preserve-video-tracks.html#tracks">subtitle options for MKV</a> before approving any omissions.</p>
-            <h3 id="avi-recovery">Save a recovered copy of a damaged AVI</h3>
+            <h3 id="avi-recovery">Recover a damaged AVI</h3>
             <p>If you have an intact copy, use it first. ClipTurn can save a separate MP4 from some fixed-frame-rate AVI recordings with FFV1 or Indeo 3 video and either PCM sound or no audio. Missing picture detail cannot be restored.</p>
             <ol class="manual-steps compact">
-              <li><div><h4>Start with the original AVI</h4><p>In Convert, choose <strong>MP4 · H.264 + AAC</strong>, <strong>Automatic</strong> and <strong>No rotation</strong>. Leave video adjustments and individual track choices off. Select <strong>Convert</strong> to review the file.</p></div></li>
-              <li><div><h4>Read the damage warning</h4><p>With FFV1, damaged areas may freeze or show visible errors. For a missing Indeo 3 keyframe, ClipTurn repeats the last intact picture until the next keyframe, for up to one second. The review shows the affected interval. <strong>Before and after</strong> and <strong>Choose tracks</strong> are unavailable for this file.</p></div></li>
-              <li><div><h4>Decide for this file</h4><p>Check <strong>Create a recovered copy with the picture damage described above</strong> only if you accept the warning. Permission to omit tracks is separate. If the box is absent, ClipTurn cannot offer recovery with the current file and settings.</p></div></li>
+              <li><div><strong>Start with the original AVI</strong><p>In Convert, choose <strong>MP4 · H.264 + AAC</strong>, <strong>Automatic</strong> and <strong>No rotation</strong>. Leave video adjustments and individual track choices off. Select <strong>Convert</strong> to review the file.</p></div></li>
+              <li><div><strong>Read the damage warning</strong><p>With FFV1, damaged areas may freeze or show visible errors. For a missing Indeo 3 keyframe, the review shows when the last intact picture will repeat. Playback resumes at the next keyframe, within one second. <strong>Before and after</strong> and <strong>Choose tracks</strong> are unavailable for this file.</p></div></li>
+              <li><div><strong>Decide for this file</strong><p>Check <strong>Create a recovered copy with the picture damage described above</strong> only if you accept the warning. Permission to omit tracks is separate. If the box is absent, ClipTurn cannot offer recovery with the current file and settings.</p></div></li>
             </ol>
             <p>Look for <strong>Recovered copy</strong> in the results and a name such as <code>Holiday - recovered.mp4</code> beside the original. ClipTurn verifies the new file. Play it through to judge the damage and keep the original AVI.</p>
             <h3 id="export-profiles">Output profiles</h3>
